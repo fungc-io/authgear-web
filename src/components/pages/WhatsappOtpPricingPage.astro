@@ -1,5 +1,6 @@
 ---
 import { localizedPath } from '@/lib/i18n';
+import '@/styles/fonts-ibm-plex-mono.css';
 
 interface Props { locale: string }
 const { locale } = Astro.props;
@@ -264,11 +265,6 @@ const DATA = [
 
 const popularChips = DATA.filter((d) => d.popular);
 ---
-
-<link
-  rel="stylesheet"
-  href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-/>
 
 <section class="wa-hero">
   <div class="wa-hero__grid-overlay" aria-hidden="true"></div>

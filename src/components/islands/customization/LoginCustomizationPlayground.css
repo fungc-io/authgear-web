@@ -1,5 +1,4 @@
-/* Must be before any rules for PostCSS/Vite correctness. */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+/* Inter comes from the site-wide self-hosted fonts (src/styles/fonts.css). */
 
 .ag-login-play-root {
   width: 100%;
