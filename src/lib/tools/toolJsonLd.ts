@@ -17,12 +17,7 @@ interface FaqDef {
 }
 
 interface ToolJsonLdDef {
-  /** Defaults to 'DeveloperApplication'. */
-  applicationCategory?: string;
-  /** Fixed name override; defaults to metaTitle without the " | Authgear" suffix. */
-  name?: string;
-  /** Omit for tools without an FAQ section. */
-  faq?: FaqDef[];
+  faq: FaqDef[];
 }
 
 const TOOL_JSONLD_DEFS: Record<string, ToolJsonLdDef> = {
@@ -111,8 +106,6 @@ const TOOL_JSONLD_DEFS: Record<string, ToolJsonLdDef> = {
     faq: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ title: [`faq${n}Title`], body: [[`faq${n}Body`]] })),
   },
   'sms-cost-calculator': {
-    applicationCategory: 'BusinessApplication',
-    name: 'SMS Cost Calculator',
     faq: [1, 2, 3, 4, 5, 6].map((n) => ({ title: [`faq${n}Title`], body: [[`faq${n}Body`]] })),
   },
   'ssl-checker': {
@@ -145,8 +138,11 @@ const TOOL_JSONLD_DEFS: Record<string, ToolJsonLdDef> = {
 };
 
 /**
- * Build the JSON-LD object (SoftwareApplication + optional FAQPage) for a tool
- * page. Returns null for unknown slugs.
+ * Build the FAQPage JSON-LD for a tool page. Returns null for unknown slugs.
+ *
+ * No SoftwareApplication node: Google only accepts it for rich results with an
+ * aggregateRating or review, which these free tools don't have, so it showed up
+ * as a structured-data error in audits without adding anything.
  */
 export function buildToolJsonLd(locale: string, slug: string): object | null {
   const prefix = TOOL_SLUG_PREFIX[slug];
@@ -154,32 +150,16 @@ export function buildToolJsonLd(locale: string, slug: string): object | null {
   if (!prefix || !def) return null;
 
   const msg = (key: string) => t(locale, `Tools.${prefix}.${key}`);
-  const name = def.name ?? msg('metaTitle').replace(/\s*\|\s*Authgear\s*$/, '');
-
-  const graph: object[] = [
-    {
-      '@type': 'SoftwareApplication',
-      name,
-      applicationCategory: def.applicationCategory ?? 'DeveloperApplication',
-      operatingSystem: 'Web',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      description: msg('metaDescription'),
-    },
-  ];
-
-  if (def.faq && def.faq.length > 0) {
-    graph.push({
-      '@type': 'FAQPage',
-      mainEntity: def.faq.map((q) => ({
-        '@type': 'Question',
-        name: q.title.map(msg).join(' '),
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: q.body.map((paragraph) => paragraph.map(msg).join('')).join('\n'),
-        },
-      })),
-    });
-  }
-
-  return { '@context': 'https://schema.org', '@graph': graph };
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: def.faq.map((q) => ({
+      '@type': 'Question',
+      name: q.title.map(msg).join(' '),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: q.body.map((paragraph) => paragraph.map(msg).join('')).join('\n'),
+      },
+    })),
+  };
 }
