@@ -35,10 +35,10 @@ const PASSKEYS_ENTERPRISE_CARDS = [
 ] as const;
 
 const PASSKEYS_HOW_TO_IMAGES = [
-  '/images/features-passkeys-howtocreate-01-01.svg',
+  '/images/features-passkeys-howtocreate-01-01.webp',
   '/images/features-passkeys-howtocreate-02-01.svg',
-  '/images/features-passkeys-howtocreate-03-01.svg',
-  '/images/features-passkeys-howtocreate-04-01.svg',
+  '/images/features-passkeys-howtocreate-03-01.webp',
+  '/images/features-passkeys-howtocreate-04-01.webp',
 ] as const;
 ---
 <section class="ds-hero-banner--gradient">
@@ -177,6 +177,7 @@ const PASSKEYS_HOW_TO_IMAGES = [
       tabLabels={[t(locale, 'Passkeys.tab1Title'), t(locale, 'Passkeys.tab2Title'), t(locale, 'Passkeys.tab3Title'), t(locale, 'Passkeys.tab4Title')] as [string, string, string, string]}
       tabDescriptions={[t(locale, 'Passkeys.tab1Desc'), t(locale, 'Passkeys.tab2Desc'), t(locale, 'Passkeys.tab3Desc'), t(locale, 'Passkeys.tab4Desc')] as [string, string, string, string]}
       imageSources={PASSKEYS_HOW_TO_IMAGES as unknown as [string, string, string, string]}
+      imageSize={{ width: 624, height: 624 }}
       ariaLabel={t(locale, 'Passkeys.passkeysHowToTabsAriaLabel')}
     />
   </div>

@@ -14,6 +14,8 @@ type Props = {
   /** Optional per-tab description shown underneath the selected tab label. */
   tabDescriptions?: readonly [string, string, string, string];
   ariaLabel?: string;
+  /** CSS size of every image. Needed for raster (2x) images, which would otherwise render at their pixel size. */
+  imageSize?: { width: number; height: number };
 };
 
 export default function MfaOptionsTabs({
@@ -21,6 +23,7 @@ export default function MfaOptionsTabs({
   imageSources = DEFAULT_IMAGE_SOURCES,
   tabDescriptions,
   ariaLabel = 'MFA options',
+  imageSize,
 }: Props) {
   const [active, setActive] = useState(0);
 
@@ -60,7 +63,7 @@ export default function MfaOptionsTabs({
             aria-hidden={active !== i}
             className={`ds-mfa-options__panel${active === i ? ' ds-mfa-options__panel--active' : ''}`}
           >
-            <img loading={i === 0 ? 'eager' : 'lazy'} src={src} alt="" />
+            <img loading={i === 0 ? 'eager' : 'lazy'} src={src} width={imageSize?.width} height={imageSize?.height} alt="" />
           </div>
         ))}
       </div>
