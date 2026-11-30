@@ -133,7 +133,7 @@ All CMS data lives in the repo as local files. Each collection has a zod schema 
 ### `integrations` + `integration-categories` (content + data)
 
 - Integration: `name`, `excerpt`, `icon`, `website (url)`, `category?`, `publishedAt?`
-- Category (JSON): `name`, `slug`
+- Category (JSON): `name`, `slug`. Used only as the category label on integration pages; there are no category listing pages (`/integration-category/*` redirects to `/integrations/`).
 - Detail page has an external CTA button + a "More integrations" related grid.
 
 ## Migration scripts

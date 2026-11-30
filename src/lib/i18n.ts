@@ -50,8 +50,8 @@ const PARTIAL_LOCALE_PATH_PREFIXES = ['/tools/'] as const;
 
 /**
  * Pages with no Traditional Chinese twin (`src/pages/zh-hant/`), the only
- * full-coverage locale besides English: legal pages, the ONCE license, the
- * integration categories and pages aimed at UK/EU buyers. zh-Hant links to, and advertises, the English page instead of a
+ * full-coverage locale besides English: legal pages, the ONCE license and
+ * pages aimed at UK/EU buyers. zh-Hant links to, and advertises, the English page instead of a
  * prefixed URL that would 404. A partial locale can still translate such a
  * page through `PARTIAL_LOCALE_EXTRA_PATHS`. Keep in sync with `src/pages/`;
  * `i18n.test.ts` checks each entry against disk.
@@ -67,7 +67,7 @@ export const NO_ZH_HANT_PATHS: readonly string[] = [
 ];
 
 /** Like `NO_ZH_HANT_PATHS`, for every page under a prefix (a dynamic route). */
-export const NO_ZH_HANT_PATH_PREFIXES: readonly string[] = ['/integration-category/'];
+export const NO_ZH_HANT_PATH_PREFIXES: readonly string[] = [];
 
 function hasNoZhHantPage(path: string): boolean {
   return NO_ZH_HANT_PATHS.includes(path) || NO_ZH_HANT_PATH_PREFIXES.some((prefix) => path.startsWith(prefix));
