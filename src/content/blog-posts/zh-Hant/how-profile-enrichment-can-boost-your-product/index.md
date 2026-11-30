@@ -34,11 +34,11 @@ Profile enrichment 如名稱所示，代表透過加入**外部來源**的資訊
 
 ## 如何透過 Authgear 啟用 profile enrichment？
 
-若要在 Authgear 中進行 profile enrichment，你可以建立一個 <a href="https://docs.authgear.com/integrate/events-hooks/denohooks" target="_blank">Hook</a>，呼叫像 <a href="https://www.fullcontact.com/" target="_blank">FullContact</a>、<a href="https://clearbit.com/" target="_blank">Clearbit</a> 這類外部 API 以擷取資料，接著把額外資訊寫入每位透過 Authgear 註冊的使用者 User Profile。你也可以把這些資料整合到既有使用者的 profile custom attributes 中，特別是對那些正在登入但缺少特定資訊的使用者。
+若要在 Authgear 中進行 profile enrichment，你可以建立一個 <a href="https://docs.authgear.com/customization/events-hooks/denohooks" target="_blank">Hook</a>，呼叫像 <a href="https://www.fullcontact.com/" target="_blank">FullContact</a>、<a href="https://clearbit.com/" target="_blank">Clearbit</a> 這類外部 API 以擷取資料，接著把額外資訊寫入每位透過 Authgear 註冊的使用者 User Profile。你也可以把這些資料整合到既有使用者的 profile custom attributes 中，特別是對那些正在登入但缺少特定資訊的使用者。
 
-Hooks 是以 **JavaScript / TypeScript** 撰寫的程式碼片段，會在身分流程中的特定 <a href="https://docs.authgear.com/integrate/events-hooks/event-list" target="_blank">Events</a> 觸發，例如使用者登入、註冊帳號，或更新個人檔案時都會觸發新事件。
+Hooks 是以 **JavaScript / TypeScript** 撰寫的程式碼片段，會在身分流程中的特定 <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events" target="_blank">Events</a> 觸發，例如使用者登入、註冊帳號，或更新個人檔案時都會觸發新事件。
 
-預設情況下，Authgear 提供了 <a href="https://docs.authgear.com/integrate/user-profile#standard-attributes" target="_blank">standard attributes</a>，在 <a href="https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims" target="_blank">OIDC specification</a> 預先定義的欄位中包含姓名、Email、最近一次登入時間戳等基本資訊。你可以在 <a href="https://docs.authgear.com/integrate/user-profile#standard-attributes" target="_blank">這裡</a> 查看完整欄位清單。你可以用<a href="https://docs.authgear.com/how-to-guide/integration/access-user-profiles" target="_blank">不同方式</a>存取使用者檔案，也可以在 <a href="https://portal.authgear.com/" target="_blank">Authgear</a> 介面和透過 Hooks 程式化地在 custom attributes 區段<a href="https://docs.authgear.com/integrate/user-profile#add-new-attributes" target="_blank">新增新欄位</a>。
+預設情況下，Authgear 提供了 <a href="https://docs.authgear.com/integration/user-profiles#standard-attributes" target="_blank">standard attributes</a>，在 <a href="https://openid.net/specs/openid-connect-core-1_0.html#StandardClaims" target="_blank">OIDC specification</a> 預先定義的欄位中包含姓名、Email、最近一次登入時間戳等基本資訊。你可以在 <a href="https://docs.authgear.com/integration/user-profiles#standard-attributes" target="_blank">這裡</a> 查看完整欄位清單。你可以用<a href="https://docs.authgear.com/integration/user-profiles/access-user-profiles" target="_blank">不同方式</a>存取使用者檔案，也可以在 <a href="https://portal.authgear.com/" target="_blank">Authgear</a> 介面和透過 Hooks 程式化地在 custom attributes 區段<a href="https://docs.authgear.com/integration/user-profiles#add-new-attributes" target="_blank">新增新欄位</a>。
 
 <!--FIGURE-->
 ![](./figure-2.webp)
@@ -46,7 +46,7 @@ Hooks 是以 **JavaScript / TypeScript** 撰寫的程式碼片段，會在身分
 
 ## 使用 Authgear 進行 profile enrichment 的範例
 
-假設你希望取得比使用者初次註冊時提供的基本資訊更細緻的資料。在這種情況下，你可以使用 Hook。這個 Hook 可以在使用者建立帳號後立刻執行（使用 <a href="https://docs.authgear.com/integrate/events-hooks/event-list#user.pre_create" target="_blank">user.pre_create</a> event），並串接地理位置資料 API 來蒐集更多人口統計資訊：城市、國家與時區。接著，Hook 會把這些額外資訊寫入**使用者檔案 custom attributes**。以下是實作步驟：
+假設你希望取得比使用者初次註冊時提供的基本資訊更細緻的資料。在這種情況下，你可以使用 Hook。這個 Hook 可以在使用者建立帳號後立刻執行（使用 <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events#user.pre_create" target="_blank">user.pre_create</a> event），並串接地理位置資料 API 來蒐集更多人口統計資訊：城市、國家與時區。接著，Hook 會把這些額外資訊寫入**使用者檔案 custom attributes**。以下是實作步驟：
 
 Step 1. 請先確認你有 Authgear 帳號。若還沒有，可到 Authgear 官網<a href="https://portal.authgear.com/" target="_blank">免費建立</a>。接著登入你的 <a href="https://portal.authgear.com/" target="_blank">Authgear dashboard</a>，這是你管理 App 驗證功能的控制中心。
 

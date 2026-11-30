@@ -120,7 +120,7 @@ draft: false
 
 若要自行打造能支援多種驗證方式的系統，工程量通常很大。將驗證系統外包可加速開發、降低資料外洩風險，並讓團隊聚焦核心業務。
 
-Authgear 提供應用程式所需的完整功能，例如無密碼與生物辨識、SSO 與社群登入、密碼政策管理、雙因素驗證等。若要啟用生物辨識，你只需在 Portal 中開啟設定，並依照我們的[文件](https://docs.authgear.com/strategies/biometric)在行動 SDK 啟用生物辨識登入。
+Authgear 提供應用程式所需的完整功能，例如無密碼與生物辨識、SSO 與社群登入、密碼政策管理、雙因素驗證等。若要啟用生物辨識，你只需在 Portal 中開啟設定，並依照我們的[文件](https://docs.authgear.com/authentication-and-access/authentication/biometric)在行動 SDK 啟用生物辨識登入。
 
 <!--FIGURE-->
 ![](./figure-3.webp)

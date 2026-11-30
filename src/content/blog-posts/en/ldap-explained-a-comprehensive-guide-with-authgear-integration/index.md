@@ -219,8 +219,8 @@ Understanding the challenges associated with LDAP, it's evident that implementin
 - **Strong Password Policies:** Enforce strict password requirements to prevent weak or easily guessable passwords.
 - [**Multi-Factor Authentication (MFA)**](/post/what-is-multi-factor-authentication-mfa)**:** Add an extra layer of security by requiring users to provide multiple forms of verification, such as a password and a code from a time-based one-time password (TOTP) app.
 - **Single Sign-On (SSO):** Allow users to log in once and access multiple applications with a single set of credentials, reducing the risk of password fatigue and improving user experience.
-- **Adaptive Authentication:** Dynamically adjust the level of security based on risk factors, such as user behavior, device type, and location.[](/features/identity-security)
-- [**Advanced Threat Protection**](/features/identity-security)**:** Protect against common security threats like phishing, password spraying, and brute-force attacks.
+- **Adaptive Authentication:** Dynamically adjust the level of security based on risk factors, such as user behavior, device type, and location.[](/features/attack-protection/)
+- [**Advanced Threat Protection**](/features/attack-protection/)**:** Protect against common security threats like phishing, password spraying, and brute-force attacks.
 
 By integrating LDAP with Authgear, you can leverage these advanced security features to enhance the protection of your directory information and reduce the risk of unauthorized access.
 

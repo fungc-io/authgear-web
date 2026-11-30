@@ -92,7 +92,7 @@ OIDC 驗證不只是技術升級，更是對企業未來的策略投資。以下
 
 在身分管理領域，OIDC 驗證與 SAML 都很重要，但定位不同。OIDC 驗證基於 OAuth 2.0，採用較輕量、JSON 導向的模式，特別適合現代 Web 與行動應用。相對地，SAML 採用 XML Assertion，常見於企業既有系統與傳統聯邦身分場景。這也說明了 OIDC 驗證為何在整合效率與使用體驗上通常更有優勢，而 SAML 仍在重度傳統環境中有其價值。
 
-OIDC 驗證與 SAML 各有優缺點。OIDC 驗證在需要敏捷、可擴展、快速導入的場景表現突出，特別適合推動數位轉型的企業。SAML 則在大型企業 [單一登入（SSO）](https://docs.authgear.com/how-to-guide/single-sign-on) 場景具備成熟實績，但對新技術整合可能較繁瑣。企業在兩者間選擇時，應回到自身架構與業務需求。
+OIDC 驗證與 SAML 各有優缺點。OIDC 驗證在需要敏捷、可擴展、快速導入的場景表現突出，特別適合推動數位轉型的企業。SAML 則在大型企業 [單一登入（SSO）](https://docs.authgear.com/authentication-and-access/single-sign-on) 場景具備成熟實績，但對新技術整合可能較繁瑣。企業在兩者間選擇時，應回到自身架構與業務需求。
 
 若你想更深入了解，推薦閱讀這篇文章：[OIDC 與 SAML 比較：如何選擇最適合的 SSO 架構](/zh-hant/post/oidc-vs-saml)。文中更詳細分析 OIDC 驗證與 SAML 的差異，並說明為何 OIDC 驗證常是現代敏捷企業的優先選擇。
 

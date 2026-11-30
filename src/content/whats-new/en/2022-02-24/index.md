@@ -22,7 +22,7 @@ You can change the **Grace Period** of how long the account will be deactivated 
 
 ![](./figure-3.webp)
 
-Alternatively, if you opt to implement your own **Delete Account** button, you can initiate deletion from the [Admin API](https://docs.authgear.com/integrate/account-deletion#initiate-deletion-from-admin-api) in your backend server.
+Alternatively, if you opt to implement your own **Delete Account** button, you can initiate deletion from the [Admin API](https://docs.authgear.com/admin-and-operations/user-management/account-deletion#initiate-deletion-from-admin-api) in your backend server.
 
 ## New Webhook Events
 

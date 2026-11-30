@@ -17,7 +17,7 @@ draft: false
 
 ## **為什麼是 Authgear？**
 
-**Authgear** 是一個身分即服務（IDaaS）平台，支援多種驗證方式，例如 <a href="/features/social-login" target="_blank">社群登入</a>、<a href="/features/passwordless-authentication" target="_blank">無密碼驗證</a>、<a href="/features/biometric-authentication" target="_blank">生物辨識登入</a>、透過 SMS/WhatsApp 的 <a href="/features/whatsapp-otp" target="_blank">一次性密碼（OTP）</a> 等等。它也內建可客製化的登入頁，你不需要花時間設計 UI 或實作複雜的驗證流程。Authgear 以開發者友善為核心，並提供可回應不同使用者事件的 <a href="https://docs.authgear.com/how-to-guide/events-hooks/denohooks" target="_blank">Hooks</a>。Authgear 也提供瀏覽器內程式碼編輯器，讓你撰寫 **JavaScript/Typescript code**，把額外邏輯部署在 Authgear 維運的無伺服器基礎架構上執行。接下來我們就會使用這項能力，在新使用者註冊後傳送 Slack 訊息。
+**Authgear** 是一個身分即服務（IDaaS）平台，支援多種驗證方式，例如 <a href="/features/social-login" target="_blank">社群登入</a>、<a href="/features/passwordless-authentication" target="_blank">無密碼驗證</a>、<a href="/features/biometric-authentication" target="_blank">生物辨識登入</a>、透過 SMS/WhatsApp 的 <a href="/features/whatsapp-otp" target="_blank">一次性密碼（OTP）</a> 等等。它也內建可客製化的登入頁，你不需要花時間設計 UI 或實作複雜的驗證流程。Authgear 以開發者友善為核心，並提供可回應不同使用者事件的 <a href="https://docs.authgear.com/customization/events-hooks/denohooks" target="_blank">Hooks</a>。Authgear 也提供瀏覽器內程式碼編輯器，讓你撰寫 **JavaScript/Typescript code**，把額外邏輯部署在 Authgear 維運的無伺服器基礎架構上執行。接下來我們就會使用這項能力，在新使用者註冊後傳送 Slack 訊息。
 
 ## Prerequisites
 
@@ -86,7 +86,7 @@ draft: false
 
 ## Integrating Authgear with Slack Webhook
 
-拿到 Slack Webhook URL 後，你就可以設定 Authgear Hook，讓它回應 <a href="https://docs.authgear.com/how-to-guide/events-hooks/event-list#user.created" target="_blank">user.created</a> 這個 <a href="https://docs.authgear.com/how-to-guide/events-hooks#non-blocking-events" target="_blank">non-blocking</a> 類型事件。
+拿到 Slack Webhook URL 後，你就可以設定 Authgear Hook，讓它回應 <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events#user.created" target="_blank">user.created</a> 這個 <a href="https://docs.authgear.com/customization/events-hooks#non-blocking-events" target="_blank">non-blocking</a> 類型事件。
 
 ### Writing a Hook Function
 
@@ -163,7 +163,7 @@ export default async function(e: EventUserCreated): Promise<void> {
 
 ## Summary
 
-Authgear 的 Hooks 提供了可客製化的方式來回應使用者相關事件。整合 Slack 後，你可以在偏好的頻道中即時收到新使用者註冊更新。也別忘了探索其他 <a href="https://docs.authgear.com/how-to-guide/events-hooks/event-list" target="_blank">events</a>，並依你的需求延伸整合！
+Authgear 的 Hooks 提供了可客製化的方式來回應使用者相關事件。整合 Slack 後，你可以在偏好的頻道中即時收到新使用者註冊更新。也別忘了探索其他 <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events" target="_blank">events</a>，並依你的需求延伸整合！
 
 ### Related resources
 

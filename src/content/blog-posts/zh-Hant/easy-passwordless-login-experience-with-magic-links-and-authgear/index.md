@@ -17,7 +17,7 @@ draft: false
 1. 他們不想為密碼保護付費。
 1. 他們不信任密碼管理軟體。
 
-不過，還有另一種替代方案叫做 **magic links**，可以省去記密碼的負擔。透過 <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">magic links</a>，你只需要輸入 Email、在收件匣收到連結、點一下，登入就完成了。這篇文章會介紹**什麼是 magic links**，以及你在使用 <a href="/" target="_blank">Authgear</a> 為使用者建立 Email 驅動登入流程時**需要了解的重點**。
+不過，還有另一種替代方案叫做 **magic links**，可以省去記密碼的負擔。透過 <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">magic links</a>，你只需要輸入 Email、在收件匣收到連結、點一下，登入就完成了。這篇文章會介紹**什麼是 magic links**，以及你在使用 <a href="/" target="_blank">Authgear</a> 為使用者建立 Email 驅動登入流程時**需要了解的重點**。
 
 ## 什麼是 magic links?
 
@@ -73,7 +73,7 @@ Magic links 可用在多種情境，從登入應用程式到存取受保護資�
 
 **2. Guaranteed Email delivery**
 
-Magic links 的成效取決於你用來寄信的**Email 服務**。若信件遺失或延遲到達，使用者就無法順利登入。Email 寄送過慢會讓使用者挫折，並讓他們在登入流程中分心。Authgear **使用可信賴的 Email（SMTP）供應商**，確保 magic links 能送達目的地，並降低連結進垃圾信匣的機率。你也可以使用<a href="https://docs.authgear.com/customize/custom-email-provider" target="_blank">自訂 Email 供應商</a>管理、監控與排除信件問題，同時客製 Email 模板。
+Magic links 的成效取決於你用來寄信的**Email 服務**。若信件遺失或延遲到達，使用者就無法順利登入。Email 寄送過慢會讓使用者挫折，並讓他們在登入流程中分心。Authgear **使用可信賴的 Email（SMTP）供應商**，確保 magic links 能送達目的地，並降低連結進垃圾信匣的機率。你也可以使用<a href="https://docs.authgear.com/customization/custom-email-provider" target="_blank">自訂 Email 供應商</a>管理、監控與排除信件問題，同時客製 Email 模板。
 
 **3. 提供 one-time-use links**
 
@@ -101,15 +101,15 @@ Authgear 透過將 magic links 設為**僅可使用一次**，確保其安全性
 
 **7. Customize branding**
 
-你可以調整終端使用者看到的登入頁面，並<a href="https://docs.authgear.com/customize/branding" target="_blank">客製化外觀</a>來符合你的品牌識別。
+你可以調整終端使用者看到的登入頁面，並<a href="https://docs.authgear.com/customization/built-in-ui/branding" target="_blank">客製化外觀</a>來符合你的品牌識別。
 
 **8. Customer Support Link**
 
-同樣重要的是，你可以讓終端使用者在登入流程中需要協助時，透過<a href="https://docs.authgear.com/customize/customer-support-link" target="_blank">聯絡客服</a>取得幫助，並把這個支援連結放在 magic links 相關流程中。
+同樣重要的是，你可以讓終端使用者在登入流程中需要協助時，透過<a href="https://docs.authgear.com/customization/built-in-ui/customer-support-link" target="_blank">聯絡客服</a>取得幫助，並把這個支援連結放在 magic links 相關流程中。
 
 ## 如何把 magic link 流程整合到你的 App
 
-乍看之下，自建 magic link 流程似乎很簡單，但它其實伴隨一系列挑戰。常見困難包括安全性、Email 送達率、錯誤處理、維護成本，以及與其他 Email 供應商的整合。你可以考慮使用 Authgear 這類成熟的驗證工具。這裡有一份<a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">更詳細的教學</a>，協助你開始把 **magic links** 整合進 App。
+乍看之下，自建 magic link 流程似乎很簡單，但它其實伴隨一系列挑戰。常見困難包括安全性、Email 送達率、錯誤處理、維護成本，以及與其他 Email 供應商的整合。你可以考慮使用 Authgear 這類成熟的驗證工具。這裡有一份<a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">更詳細的教學</a>，協助你開始把 **magic links** 整合進 App。
 
 Authgear 能卸載大量與驗證相關的複雜度，讓你專注在為應用程式打造**更具價值的功能**。它可整合到各種類型的應用中，從**單頁 Web App**、**行動應用程式**到**後端服務**都適用。
 

@@ -99,7 +99,7 @@
     "heroTrust3": "Open Source",
     "heroTrust4": "Self-Hosting oder Private Cloud",
     "microCard4Title": "Auth für KI-Agenten und MCP-Server",
-    "microCard4Desc": "Stellen Sie Authgear als OAuth-Autorisierungsserver vor Ihren MCP-Server. Agenten registrieren sich per <a href=\"https://docs.authgear.com/integration/client-id-metadata-document\" target=\"_blank\" rel=\"noopener noreferrer\">CIMD</a> oder <a href=\"https://docs.authgear.com/integration/dynamic-client-registration\" target=\"_blank\" rel=\"noopener noreferrer\">Dynamic Client Registration</a>. Nutzer erteilen Scopes auf einem Zustimmungsbildschirm, sodass ein Agent nie mehr erhält, als der Nutzer hat, und nie mehr, als der Nutzer genehmigt hat.",
+    "microCard4Desc": "Stellen Sie Authgear als OAuth-Autorisierungsserver vor Ihren MCP-Server. Agenten registrieren sich per <a href=\"https://docs.authgear.com/get-started/auth-for-mcp/client-id-metadata-document\" target=\"_blank\" rel=\"noopener noreferrer\">CIMD</a> oder <a href=\"https://docs.authgear.com/get-started/auth-for-mcp/dynamic-client-registration\" target=\"_blank\" rel=\"noopener noreferrer\">Dynamic Client Registration</a>. Nutzer erteilen Scopes auf einem Zustimmungsbildschirm, sodass ein Agent nie mehr erhält, als der Nutzer hat, und nie mehr, als der Nutzer genehmigt hat.",
     "heroKv": {
       "welcome": "Willkommen",
       "loginTo": "Bei SuperApp anmelden",

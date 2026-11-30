@@ -33,7 +33,7 @@ You can change the **Grace Period** of how long the account will be deactivated 
 ![](./figure-3.webp)
 <!--/FIGURE-->
 
-Alternatively, if you opt to implement your own **Delete Account** button, you can initiate deletion from the <a href="https://docs.authgear.com/integrate/account-deletion#initiate-deletion-from-admin-api" target="_blank">Admin API</a> in your backend server.
+Alternatively, if you opt to implement your own **Delete Account** button, you can initiate deletion from the <a href="https://docs.authgear.com/admin-and-operations/user-management/account-deletion#initiate-deletion-from-admin-api" target="_blank">Admin API</a> in your backend server.
 
 ## New Webhook Events
 
@@ -41,4 +41,4 @@ Deleting the account is not only removing the data on Authgear, it’s expected 
 
 <p>This update also introduces useful webhook events like <code>user.disabled</code>, <code>user.deletion_scheduled</code> and <code>user.deleted</code> to help you integrate with other parts of your system.</p>
 
-Learn more about the integration details by reading <a href="https://docs.authgear.com/integrate/account-deletion" target="_blank">the documentation of Account Deletion</a>.
+Learn more about the integration details by reading <a href="https://docs.authgear.com/admin-and-operations/user-management/account-deletion" target="_blank">the documentation of Account Deletion</a>.

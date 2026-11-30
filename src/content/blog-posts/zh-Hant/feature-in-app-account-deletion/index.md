@@ -33,7 +33,7 @@ draft: true
 ![](./figure-3.webp)
 <!--/FIGURE-->
 
-若你選擇自行實作 **Delete Account** 按鈕，也可在後端透過 <a href="https://docs.authgear.com/integrate/account-deletion#initiate-deletion-from-admin-api" target="_blank">Admin API</a> 發起刪除流程。
+若你選擇自行實作 **Delete Account** 按鈕，也可在後端透過 <a href="https://docs.authgear.com/admin-and-operations/user-management/account-deletion#initiate-deletion-from-admin-api" target="_blank">Admin API</a> 發起刪除流程。
 
 ## 新增 Webhook 事件
 
@@ -41,4 +41,4 @@ draft: true
 
 <p>這次更新也加入了多個實用 webhook 事件，例如 <code>user.disabled</code>、<code>user.deletion_scheduled</code> 與 <code>user.deleted</code>，讓你可更容易與其他系統整合資料刪除流程。</p>
 
-更多整合細節，請參考 <a href="https://docs.authgear.com/integrate/account-deletion" target="_blank">Account Deletion 官方文件</a>。
+更多整合細節，請參考 <a href="https://docs.authgear.com/admin-and-operations/user-management/account-deletion" target="_blank">Account Deletion 官方文件</a>。

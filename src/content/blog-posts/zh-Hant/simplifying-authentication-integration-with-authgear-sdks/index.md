@@ -42,27 +42,27 @@ Authgear SDK 可以輕鬆整合到您的應用程式中，無論是**單頁應�
       <tr>
         <td>Angular</td>
         <td>Add authentication to your Angular application</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/angular" target="_blank">https://docs.authgear.com/tutorials/spa/angular</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/angular" target="_blank">https://docs.authgear.com/get-started/single-page-app/angular</a></td>
       </tr>
       <tr>
         <td>Flutter</td>
         <td>Integrating Authgear with a Flutter app</td>
-        <td><a href="https://docs.authgear.com/get-started/flutter" target="_blank">https://docs.authgear.com/get-started/flutter</a></td>
+        <td><a href="https://docs.authgear.com/get-started/native-mobile-app/flutter" target="_blank">https://docs.authgear.com/get-started/native-mobile-app/flutter</a></td>
       </tr>
       <tr>
         <td>JavaScript</td>
         <td>Integrate Authgear to your website with the Web SDK</td>
-        <td><a href="https://docs.authgear.com/get-started/website" target="_blank">https://docs.authgear.com/get-started/website</a></td>
+        <td><a href="https://docs.authgear.com/get-started/start-building" target="_blank">https://docs.authgear.com/get-started/start-building</a></td>
       </tr>
       <tr>
         <td>React</td>
         <td>Add user logins to your React apps</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/react" target="_blank">https://docs.authgear.com/tutorials/spa/react</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/react" target="_blank">https://docs.authgear.com/get-started/single-page-app/react</a></td>
       </tr>
       <tr>
         <td>Vue</td>
         <td>Add authentication to your Vue application</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/vue" target="_blank">https://docs.authgear.com/tutorials/spa/vue</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/vue" target="_blank">https://docs.authgear.com/get-started/single-page-app/vue</a></td>
       </tr>
     </tbody>
   </table>
@@ -113,11 +113,11 @@ Authgear SDK 可以輕鬆整合到您的應用程式中，無論是**單頁應�
 
 ## 後端服務和API認證
 
-If your API or backend service needs authentication, you can validate the JWT token in your application server code. You can find <a href="https://docs.authgear.com/get-started/backend-integration/jwt#decode-user-from-an-access-token" target="_blank">step-by-step examples</a> for **Python, Go, and Node.js** to verify and decode the JWT token from the Authorization header of an incoming HTTP request. For other programming languages, you can use Authgear Authentication APIs to configure OIDC authentication.
+If your API or backend service needs authentication, you can validate the JWT token in your application server code. You can find <a href="https://docs.authgear.com/get-started/backend-api/jwt#decode-user-from-an-access-token" target="_blank">step-by-step examples</a> for **Python, Go, and Node.js** to verify and decode the JWT token from the Authorization header of an incoming HTTP request. For other programming languages, you can use Authgear Authentication APIs to configure OIDC authentication.
 
 ## 常規網路應用程式
 
-If you have a traditional web application like **Java EE, Express, PHP, GO, Laravel, or**<a href="http://ASP.NET" target="_blank">**ASP.NET**</a>**Core MVC** and you want to integrate authentication features, you can use a <a href="https://docs.authgear.com/get-started/authentication-approach/cookie-based" target="_blank">Cookie-based</a> authentication method.
+If you have a traditional web application like **Java EE, Express, PHP, GO, Laravel, or**<a href="http://ASP.NET" target="_blank">**ASP.NET**</a>**Core MVC** and you want to integrate authentication features, you can use a <a href="https://docs.authgear.com/get-started/start-building" target="_blank">Cookie-based</a> authentication method.
 
 <!--FIGURE-->
 ![](./figure-3.webp)
@@ -125,11 +125,11 @@ If you have a traditional web application like **Java EE, Express, PHP, GO, Lara
 
 ## 管理介面
 
-If you need to programmatically perform Authgear administrative tasks like managing users or anything that can be done through the Authgear Portal’s dashboard can also be done through this API, you use <a href="https://docs.authgear.com/apis/admin-api" target="_blank">Admin API</a> REST or GraphqQL endpoints.
+If you need to programmatically perform Authgear administrative tasks like managing users or anything that can be done through the Authgear Portal’s dashboard can also be done through this API, you use <a href="https://docs.authgear.com/reference/apis/admin-api" target="_blank">Admin API</a> REST or GraphqQL endpoints.
 
 ### 事件和掛鉤
 
-Yet another cool feature of Authgear is <a href="https://docs.authgear.com/integrate/events-hooks" target="_blank">Events and Hooks</a> where you can easily customize the authentication pipeline. Hooks are secure, self-contained functions that allow you to customize the behavior of Auhgear. Authgear invokes hooks during runtime to execute your custom [JavaScript](https://docs.authgear.com/integrate/events-hooks/denohooks) code. For instance, you can add logic to assign roles to new users, trigger actions after login, block suspicious activity, and more.
+Yet another cool feature of Authgear is <a href="https://docs.authgear.com/customization/events-hooks" target="_blank">Events and Hooks</a> where you can easily customize the authentication pipeline. Hooks are secure, self-contained functions that allow you to customize the behavior of Auhgear. Authgear invokes hooks during runtime to execute your custom [JavaScript](https://docs.authgear.com/customization/events-hooks/denohooks) code. For instance, you can add logic to assign roles to new users, trigger actions after login, block suspicious activity, and more.
 
 ## Authgear 入門
 
@@ -137,7 +137,7 @@ Authgear 可讓您根據程式語言、您正在使用的框架或從上述部�
 
 **Step 1. Create an Authgear account** Signup for a free Authgear Portal account at <a href="https://portal.authgear.com/" target="_blank">https://portal.authgear.com/</a>.
 
-Or you can use your self-deployed (using <a href="https://docs.authgear.com/deploy-on-your-cloud/local" target="_blank">Docker</a> or <a href="https://docs.authgear.com/deploy-on-your-cloud/helm" target="_blank">Helm chart</a>) Authgear.
+Or you can use your self-deployed (using <a href="https://docs.authgear.com/deployment/local" target="_blank">Docker</a> or <a href="https://docs.authgear.com/deployment/helm" target="_blank">Helm chart</a>) Authgear.
 
 **步驟 2. 在入口網站中建立應用程式**
 
@@ -147,7 +147,7 @@ Or you can use your self-deployed (using <a href="https://docs.authgear.com/depl
 - 選擇適當的應用程式類型（例如，傳統 Web 應用程式、單頁應用程式或本機應用程式）並為您的應用程式提供名稱。
 - 點擊“儲存”並保留**客戶端 ID**。透過 Authgear SDK 初始化連線時您將需要它。
 
-Every application in Authgear is assigned an alphanumeric, unique client ID that your application code will use to call Authgear APIs through the SDK. Learn more about <a href="https://docs.authgear.com/integrate/using-sdk-to-call-your-application-server" target="_blank">how to call your application server</a> using SDKs.
+Every application in Authgear is assigned an alphanumeric, unique client ID that your application code will use to call Authgear APIs through the SDK. Learn more about <a href="https://docs.authgear.com/get-started/backend-api/using-sdk-to-call-your-application-server" target="_blank">how to call your application server</a> using SDKs.
 
 **步驟 3. 設定應用程式**
 

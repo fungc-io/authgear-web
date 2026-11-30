@@ -17,7 +17,7 @@ There are many low-code tools to achieve this like <a href="https://zapier.com/"
 
 ## **Why Authgear?**
 
-As **Authgear** is an identity-as-a-service (IDaaS) platform that supports various authentication methods like <a href="/features/social-login" target="_blank">social logins</a>, <a href="/features/passwordless-authentication" target="_blank">passwordless</a>, <a href="/features/biometric-authentication" target="_blank">biometrics logins</a>, <a href="/features/whatsapp-otp" target="_blank">one-time-password (OTP)</a> with SMS/WhatsApp, and more.  It has built-in customizable login pages, you do not have to spend time designing UI and implementing complex authentication flows. It's designed to be developer-friendly and has <a href="https://docs.authgear.com/how-to-guide/events-hooks/denohooks" target="_blank">Hooks</a> to react to different user-related events. Authgear offers an in-browser code editor where you can write **JavaScript/Typescript code** to add extra logic that is stored and runs on serverless infrastructure maintained by Authgear. We are going to use this capability to send Slack message after a new user sign up.
+As **Authgear** is an identity-as-a-service (IDaaS) platform that supports various authentication methods like <a href="/features/social-login" target="_blank">social logins</a>, <a href="/features/passwordless-authentication" target="_blank">passwordless</a>, <a href="/features/biometric-authentication" target="_blank">biometrics logins</a>, <a href="/features/whatsapp-otp" target="_blank">one-time-password (OTP)</a> with SMS/WhatsApp, and more.  It has built-in customizable login pages, you do not have to spend time designing UI and implementing complex authentication flows. It's designed to be developer-friendly and has <a href="https://docs.authgear.com/customization/events-hooks/denohooks" target="_blank">Hooks</a> to react to different user-related events. Authgear offers an in-browser code editor where you can write **JavaScript/Typescript code** to add extra logic that is stored and runs on serverless infrastructure maintained by Authgear. We are going to use this capability to send Slack message after a new user sign up.
 
 ## Prerequisites
 
@@ -86,7 +86,7 @@ Scroll down and click on "Add New Webhook to Workspace." Select the channel wher
 
 ## Integrating Authgear with Slack Webhook
 
-With the Slack Webhook URL in hand, you can now set up the Authgear Hook to respond to the <a href="https://docs.authgear.com/how-to-guide/events-hooks/event-list#user.created" target="_blank">user.created</a> event of <a href="https://docs.authgear.com/how-to-guide/events-hooks#non-blocking-events" target="_blank">non-blocking</a> type.
+With the Slack Webhook URL in hand, you can now set up the Authgear Hook to respond to the <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events#user.created" target="_blank">user.created</a> event of <a href="https://docs.authgear.com/customization/events-hooks#non-blocking-events" target="_blank">non-blocking</a> type.
 
 ### Writing a Hook Function
 
@@ -163,7 +163,7 @@ After you sign up with an email, Slack message will be sent:
 
 ## Summary
 
-Authgear's Hooks provides a customizable way to respond to user-related events. By integrating with Slack, you can receive real-time updates on user sign-ups directly in your preferred channel. Make sure to explore other <a href="https://docs.authgear.com/how-to-guide/events-hooks/event-list" target="_blank">events</a> and tailor the integration to your specific needs!
+Authgear's Hooks provides a customizable way to respond to user-related events. By integrating with Slack, you can receive real-time updates on user sign-ups directly in your preferred channel. Make sure to explore other <a href="https://docs.authgear.com/customization/events-hooks/non-blocking-events" target="_blank">events</a> and tailor the integration to your specific needs!
 
 ### Related resources
 

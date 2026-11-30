@@ -121,7 +121,7 @@ There are still other physiological and behavioral characteristics, such as vein
 
 Developing an authentication system to provide all kinds of authentication methods in your applications or websites can be a lot of work. Outsourcing your auth system can actually speed up your development process, reduce risks of data breach, and allow your developers to focus on their core tasks.
 
-Authgear provides all features needed for your applications such as passwordless & biometrics, SSO & social login, password policy management, two-factor authentication, etc. In order to enable biometric authentication for your app, you simply have to enable it in your portal and also follow the steps in our [documentation](https://docs.authgear.com/strategies/biometric) to enable biometric login in mobile SDK.
+Authgear provides all features needed for your applications such as passwordless & biometrics, SSO & social login, password policy management, two-factor authentication, etc. In order to enable biometric authentication for your app, you simply have to enable it in your portal and also follow the steps in our [documentation](https://docs.authgear.com/authentication-and-access/authentication/biometric) to enable biometric login in mobile SDK.
 
 <!--FIGURE-->
 ![](./figure-3.webp)

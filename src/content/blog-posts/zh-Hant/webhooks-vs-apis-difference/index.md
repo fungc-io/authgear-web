@@ -270,7 +270,7 @@ API 通常有 rate limit 以防濫用、保護基礎建設。客戶端應處理 
 - 帳戶變更時撤銷工作階段或通知使用者  
 - 將驗證事件送入稽核或 SIEM  
 
-[Authgear 的 webhook／事件系統](https://docs.authgear.com/integrate/events-hooks) 會在註冊、登入、MFA 完成、刪帳等事件**當下**送到你的端點，無需在輪詢間隔後才追上狀態。
+[Authgear 的 webhook／事件系統](https://docs.authgear.com/customization/events-hooks) 會在註冊、登入、MFA 完成、刪帳等事件**當下**送到你的端點，無需在輪詢間隔後才追上狀態。
 
 ## 結論
 
@@ -278,7 +278,7 @@ API 與 webhooks 是**互補**工具，非二選一。API 讓你的系統主控�
 
 身分整合中 webhook 特別有價值——身分事件具時效，輪詢無法擴展。以驗證活動建置事件驅動流程，系統會更即時、更有效率。
 
-若要了解 Authgear 的 webhook 傳送、事件類型與簽章驗證，見 [Authgear 事件與 Hooks 文件](https://docs.authgear.com/integrate/events-hooks)。或[開始使用 Authgear](https://portal.authgear.com/)，為應用加入驗證事件 webhook。
+若要了解 Authgear 的 webhook 傳送、事件類型與簽章驗證，見 [Authgear 事件與 Hooks 文件](https://docs.authgear.com/customization/events-hooks)。或[開始使用 Authgear](https://portal.authgear.com/)，為應用加入驗證事件 webhook。
 
 ## 常見問題
 

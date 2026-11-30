@@ -203,7 +203,7 @@ Universal Login 是大多數團隊低估的部分。登入頁面是 Auth0 替你
 
 先在 Portal 宣告 `auth0_user_id` 這個自訂屬性，過渡期間你的後端就能用舊 ID 查到使用者。匯入是以 job 執行，每一筆紀錄都有自己的結果，所以一筆壞資料不會讓整批失敗。第二次執行時帶上 `upsert: true`，可以套用第一次匯出到凍結之間發生的個人資料變更。
 
-**Session 可以延續。** Authgear 的[零停機遷移](https://docs.authgear.com/migration/zero-downtime-migration)就是第七步「讓使用者保持登入」的文件化版本：你的 App 驗證 Auth0 token，為對應的 Authgear 使用者呼叫 Admin API 的 `createSession`，再把 Authgear session 交回去。如果可以接受登出，[批次遷移](https://docs.authgear.com/admin-and-operations/migration/bulk-migration)的指南更短。
+**Session 可以延續。** Authgear 的[零停機遷移](https://docs.authgear.com/admin-and-operations/migration/zero-downtime-migration)就是第七步「讓使用者保持登入」的文件化版本：你的 App 驗證 Auth0 token，為對應的 Authgear 使用者呼叫 Admin API 的 `createSession`，再把 Authgear session 交回去。如果可以接受登出，[批次遷移](https://docs.authgear.com/admin-and-operations/migration/bulk-migration)的指南更短。
 
 **社群登入會接到匯入的使用者上。** 把 `https://<your-authgear-endpoint>/sso/oauth2/callback/google` 加進 Auth0 正在用的同一個 Google OAuth client，然後把[帳號連結](https://docs.authgear.com/authentication-and-access/social-enterprise-login-providers/account-linking)設成 `action: login_and_link`，Email 符合某個匯入使用者的 Google 登入，就會在一次性確認後併入該帳號。
 

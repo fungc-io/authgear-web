@@ -306,7 +306,7 @@ Without webhooks, your app would have to poll for identity state changes — an 
 - Revoke sessions or notify users when account changes occur
 - Feed authentication events into audit logs or SIEMs
 
-[Authgear's webhook system](https://docs.authgear.com/integrate/events-hooks) delivers identity events — signups, logins, MFA completions, account deletions — to your endpoint as they happen, so your application can respond instantly rather than catching up on a polling interval.
+[Authgear's webhook system](https://docs.authgear.com/customization/events-hooks) delivers identity events — signups, logins, MFA completions, account deletions — to your endpoint as they happen, so your application can respond instantly rather than catching up on a polling interval.
 
 ## Bottom Line
 
@@ -314,7 +314,7 @@ APIs and webhooks are complementary tools, not alternatives. APIs give your syst
 
 For authentication integrations, webhooks are particularly valuable — identity events are time-sensitive, and polling for them doesn't scale. Building event-driven workflows around authentication activity produces more responsive, efficient systems.
 
-To explore how Authgear handles webhook delivery, event types, and signature verification, see the [Authgear events and hooks documentation](https://docs.authgear.com/integrate/events-hooks). Or [get started with Authgear](/) to add authentication event webhooks to your application today.
+To explore how Authgear handles webhook delivery, event types, and signature verification, see the [Authgear events and hooks documentation](https://docs.authgear.com/customization/events-hooks). Or [get started with Authgear](/) to add authentication event webhooks to your application today.
 
 ## FAQs
 

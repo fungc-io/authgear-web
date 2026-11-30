@@ -35,7 +35,7 @@ The following screenshot shows the welcome screen with the login button mentione
 ![](./figure-1.webp)
 <!--/FIGURE-->
 
-Under the hood, Authgear uses [OpenID Connect](https://docs.authgear.com/how-to-guide/authenticate/oidc-provider) (OIDC) authentication protocol. As a result, during authentication, a user is redirected to an authorization page and then redirected back to the client application (your React Native application) once authorization is complete.
+Under the hood, Authgear uses [OpenID Connect](https://docs.authgear.com/get-started/oidc-provider) (OIDC) authentication protocol. As a result, during authentication, a user is redirected to an authorization page and then redirected back to the client application (your React Native application) once authorization is complete.
 
 Below is a flowchart that explains how OIDC works.
 
@@ -289,4 +289,4 @@ Authgear offers pre-built login and registration screens called AuthUI. Also, yo
 
 There’s so much more you can do with Authgear Portal to customize your application and manage your users.
 
-Finally, Authgear has APIs, and login methods (such as [biometric](https://docs.authgear.com/how-to-guide/authenticate/biometric), OTP, TOTP, and more) that allow developers to build more custom experiences. To learn more about Authgear, check out our [official documentation](https://docs.authgear.com/) or join our [discord server](https://discord.com/invite/Kdn5vcYwAS) to ask questions and get answers from our community of developers passionate about authentication.
+Finally, Authgear has APIs, and login methods (such as [biometric](https://docs.authgear.com/authentication-and-access/authentication/biometric), OTP, TOTP, and more) that allow developers to build more custom experiences. To learn more about Authgear, check out our [official documentation](https://docs.authgear.com/) or join our [discord server](https://discord.com/invite/Kdn5vcYwAS) to ask questions and get answers from our community of developers passionate about authentication.

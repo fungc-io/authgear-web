@@ -322,6 +322,6 @@ You can follow the same steps in this tutorial to add social login to your Larav
 
 ## What's Next?
 
-You can continue learning more about Authgear and how to use it to add multiple social login providers without implementing separate codes for each provider. For example, after adding Authgear as your provider, you can add other providers like Facebook, Twitter, and Google in the Authgear Portal without updating your Laravel code. Check out the [official documentation for Authgear](https://docs.authgear.com/get-started) to learn more.
+You can continue learning more about Authgear and how to use it to add multiple social login providers without implementing separate codes for each provider. For example, after adding Authgear as your provider, you can add other providers like Facebook, Twitter, and Google in the Authgear Portal without updating your Laravel code. Check out the [official documentation for Authgear](https://docs.authgear.com/get-started/5-minute-guide) to learn more.
 
 Also see our hands-on video guide on [how to add social login to a Laravel application using any provider](https://www.youtube.com/watch?v=dWsxWeyHw-A).

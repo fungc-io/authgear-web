@@ -42,27 +42,27 @@ You need to protect a JavaScript SPA application that runs entirely in a browser
       <tr>
         <td>Angular</td>
         <td>Add authentication to your Angular application</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/angular" target="_blank">https://docs.authgear.com/tutorials/spa/angular</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/angular" target="_blank">https://docs.authgear.com/get-started/single-page-app/angular</a></td>
       </tr>
       <tr>
         <td>Flutter</td>
         <td>Integrating Authgear with a Flutter app</td>
-        <td><a href="https://docs.authgear.com/get-started/flutter" target="_blank">https://docs.authgear.com/get-started/flutter</a></td>
+        <td><a href="https://docs.authgear.com/get-started/native-mobile-app/flutter" target="_blank">https://docs.authgear.com/get-started/native-mobile-app/flutter</a></td>
       </tr>
       <tr>
         <td>JavaScript</td>
         <td>Integrate Authgear to your website with the Web SDK</td>
-        <td><a href="https://docs.authgear.com/get-started/website" target="_blank">https://docs.authgear.com/get-started/website</a></td>
+        <td><a href="https://docs.authgear.com/get-started/start-building" target="_blank">https://docs.authgear.com/get-started/start-building</a></td>
       </tr>
       <tr>
         <td>React</td>
         <td>Add user logins to your React apps</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/react" target="_blank">https://docs.authgear.com/tutorials/spa/react</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/react" target="_blank">https://docs.authgear.com/get-started/single-page-app/react</a></td>
       </tr>
       <tr>
         <td>Vue</td>
         <td>Add authentication to your Vue application</td>
-        <td><a href="https://docs.authgear.com/tutorials/spa/vue" target="_blank">https://docs.authgear.com/tutorials/spa/vue</a></td>
+        <td><a href="https://docs.authgear.com/get-started/single-page-app/vue" target="_blank">https://docs.authgear.com/get-started/single-page-app/vue</a></td>
       </tr>
     </tbody>
   </table>
@@ -113,11 +113,11 @@ Token-based Authentication approach you can use for your single page and mobile 
 
 ## Backend Service and API Authentication
 
-If your API or backend service needs authentication, you can validate the JWT token in your application server code. You can find <a href="https://docs.authgear.com/get-started/backend-integration/jwt#decode-user-from-an-access-token" target="_blank">step-by-step examples</a> for **Python, Go, and Node.js** to verify and decode the JWT token from the Authorization header of an incoming HTTP request. For other programming languages, you can use Authgear Authentication APIs to configure OIDC authentication.
+If your API or backend service needs authentication, you can validate the JWT token in your application server code. You can find <a href="https://docs.authgear.com/get-started/backend-api/jwt#decode-user-from-an-access-token" target="_blank">step-by-step examples</a> for **Python, Go, and Node.js** to verify and decode the JWT token from the Authorization header of an incoming HTTP request. For other programming languages, you can use Authgear Authentication APIs to configure OIDC authentication.
 
 ## Regular Web Application
 
-If you have a traditional web application like **Java EE, Express, PHP, GO, Laravel, or**<a href="http://ASP.NET" target="_blank">**ASP.NET**</a>**Core MVC** and you want to integrate authentication features, you can use a <a href="https://docs.authgear.com/get-started/authentication-approach/cookie-based" target="_blank">Cookie-based</a> authentication method.
+If you have a traditional web application like **Java EE, Express, PHP, GO, Laravel, or**<a href="http://ASP.NET" target="_blank">**ASP.NET**</a>**Core MVC** and you want to integrate authentication features, you can use a <a href="https://docs.authgear.com/get-started/start-building" target="_blank">Cookie-based</a> authentication method.
 
 <!--FIGURE-->
 ![](./figure-3.webp)
@@ -125,11 +125,11 @@ If you have a traditional web application like **Java EE, Express, PHP, GO, Lara
 
 ## Admin API
 
-If you need to programmatically perform Authgear administrative tasks like managing users or anything that can be done through the Authgear Portal’s dashboard can also be done through this API, you use <a href="https://docs.authgear.com/apis/admin-api" target="_blank">Admin API</a> REST or GraphqQL endpoints.
+If you need to programmatically perform Authgear administrative tasks like managing users or anything that can be done through the Authgear Portal’s dashboard can also be done through this API, you use <a href="https://docs.authgear.com/reference/apis/admin-api" target="_blank">Admin API</a> REST or GraphqQL endpoints.
 
 ### Events and Hooks
 
-Yet another cool feature of Authgear is <a href="https://docs.authgear.com/integrate/events-hooks" target="_blank">Events and Hooks</a> where you can easily customize the authentication pipeline. Hooks are secure, self-contained functions that allow you to customize the behavior of Auhgear. Authgear invokes hooks during runtime to execute your custom [JavaScript](https://docs.authgear.com/integrate/events-hooks/denohooks) code. For instance, you can add logic to assign roles to new users, trigger actions after login, block suspicious activity, and more.
+Yet another cool feature of Authgear is <a href="https://docs.authgear.com/customization/events-hooks" target="_blank">Events and Hooks</a> where you can easily customize the authentication pipeline. Hooks are secure, self-contained functions that allow you to customize the behavior of Auhgear. Authgear invokes hooks during runtime to execute your custom [JavaScript](https://docs.authgear.com/customization/events-hooks/denohooks) code. For instance, you can add logic to assign roles to new users, trigger actions after login, block suspicious activity, and more.
 
 ## Getting started with Authgear
 
@@ -137,7 +137,7 @@ Authgear allows you to add authentication depending on the programming language,
 
 **Step 1. Create an Authgear account** Signup for a free Authgear Portal account at <a href="https://portal.authgear.com/" target="_blank">https://portal.authgear.com/</a>.
 
-Or you can use your self-deployed (using <a href="https://docs.authgear.com/deploy-on-your-cloud/local" target="_blank">Docker</a> or <a href="https://docs.authgear.com/deploy-on-your-cloud/helm" target="_blank">Helm chart</a>) Authgear.
+Or you can use your self-deployed (using <a href="https://docs.authgear.com/deployment/local" target="_blank">Docker</a> or <a href="https://docs.authgear.com/deployment/helm" target="_blank">Helm chart</a>) Authgear.
 
 **Step 2. Create an application in the Portal**
 
@@ -147,7 +147,7 @@ To use Authgear services, you’ll need to have an application set up in the Aut
 - Choose an appropriate application type (e.g., Traditional Web Application, Single Page Application, or Native App) and provide a name for your application.
 - Click "Save" and keep the **Client ID**. You will need it when initializing the connection through Authgear SDK.
 
-Every application in Authgear is assigned an alphanumeric, unique client ID that your application code will use to call Authgear APIs through the SDK. Learn more about <a href="https://docs.authgear.com/integrate/using-sdk-to-call-your-application-server" target="_blank">how to call your application server</a> using SDKs.
+Every application in Authgear is assigned an alphanumeric, unique client ID that your application code will use to call Authgear APIs through the SDK. Learn more about <a href="https://docs.authgear.com/get-started/backend-api/using-sdk-to-call-your-application-server" target="_blank">how to call your application server</a> using SDKs.
 
 **Step 3. Configure the application**
 

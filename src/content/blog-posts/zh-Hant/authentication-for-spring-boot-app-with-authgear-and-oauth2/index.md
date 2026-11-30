@@ -35,7 +35,7 @@ draft: false
 1. 用戶在 **Spring 應用程式**中選擇 **登入**。
 1. **Spring Security** 將使用者重新導向至 **Authgear 授權伺服器**（/oauth2/authorize 端點）。
 1. **Authgear** 將使用者重新導向至登入頁面和授權提示。
-1. 使用者使用配置之一進行身份驗證 <a href="https://docs.authgear.com/strategies/user-identity-and-authenticator" target="_blank">登入選項</a> （例如，透過電子郵件）。
+1. 使用者使用配置之一進行身份驗證 <a href="https://docs.authgear.com/concepts/user-identity-and-authenticator" target="_blank">登入選項</a> （例如，透過電子郵件）。
 1. **Authgear** 使用一次性授權代碼將使用者重新導向回應用程式。
 1. **Spring OAuth2** 用戶端將授權程式碼、應用程式的用戶端 ID 和應用程式的憑證（例如用戶端金鑰）傳送至 **Authgear** （/oauth2/token 端點）。
 1. **Authgear** 驗證授權代碼、應用程式的用戶端 ID 和應用程式的憑證。
@@ -229,4 +229,4 @@ public class HomeController {
 
 ## 後續步驟
 
-您可以使用 Authgear 做更多事情。探索其他登入方法，例如使用 <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">魔法連結</a> 在電子郵件中， <a href="https://docs.authgear.com/strategies/how-to-setup-sso-integrations" target="_blank">社群登入</a>， 或者 <a href="https://docs.authgear.com/strategies/whatsapp-otp-login" target="_blank">WhatsApp 免洗密碼</a>。對於當前應用程序，您還可以 <a href="https://docs.authgear.com/strategies/user-identity-and-authenticator" target="_blank">新增更多用戶</a> 來自 Authgear 入口網站。
+您可以使用 Authgear 做更多事情。探索其他登入方法，例如使用 <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">魔法連結</a> 在電子郵件中， <a href="https://docs.authgear.com/authentication-and-access/social-enterprise-login-providers" target="_blank">社群登入</a>， 或者 <a href="https://docs.authgear.com/authentication-and-access/authentication/whatsapp-otp-login" target="_blank">WhatsApp 免洗密碼</a>。對於當前應用程序，您還可以 <a href="https://docs.authgear.com/concepts/user-identity-and-authenticator" target="_blank">新增更多用戶</a> 來自 Authgear 入口網站。

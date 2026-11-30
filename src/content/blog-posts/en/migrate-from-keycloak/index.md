@@ -177,7 +177,7 @@ The rest of the plan above still applies:
 
 - Authgear is an OIDC provider and can act as a SAML identity provider, so clients move by configuration.
 - You customise the login pages with CSS and HTML.
-- Authgear's docs describe a [zero-downtime migration](https://docs.authgear.com/migration/zero-downtime-migration) for apps where users should stay signed in through the move.
+- Authgear's docs describe a [zero-downtime migration](https://docs.authgear.com/admin-and-operations/migration/zero-downtime-migration) for apps where users should stay signed in through the move.
 - It's open source under Apache-2.0. You can self-host it with every feature, or we run a private cloud for you in the region you choose, including the UK and the EU. See [data sovereignty](/solutions/data-sovereignty/) for how that works.
 
 To try it before you plan anything, [run Authgear locally in 10 minutes](/post/self-hosted-authentication-docker-kubernetes/) with Docker Compose. Production runs on Kubernetes with the Helm chart.

@@ -29,7 +29,7 @@ Authgear 目前內建支援這些欄位：Name、Given Name、Family Name、Midd
 
 ### 透過預建前端快速上線
 
-在 [User Settings](https://docs.authgear.com/integrate/auth-ui) 頁面，新增了可供使用者管理個人檔案的區塊。是的，前端已為你預建完成，你不需要另外撰寫程式即可在最終產品提供此功能。
+在 [User Settings](https://docs.authgear.com/customization/built-in-ui/user-settings) 頁面，新增了可供使用者管理個人檔案的區塊。是的，前端已為你預建完成，你不需要另外撰寫程式即可在最終產品提供此功能。
 
 <!--FIGURE-->
 ![](./figure-2.webp)
@@ -37,10 +37,10 @@ Authgear 目前內建支援這些欄位：Name、Given Name、Family Name、Midd
 
 ### 如何讀取使用者檔案
 
-你可以在伺服器端透過 Admin API 存取使用者檔案，或在客戶端透過 [SDK 與 `userinfo` endpoint](https://docs.authgear.com/integrate/user-profile#userinfo-endpoint) 取得資料。
+你可以在伺服器端透過 Admin API 存取使用者檔案，或在客戶端透過 [SDK 與 `userinfo` endpoint](https://docs.authgear.com/integration/user-profiles#userinfo-endpoint) 取得資料。
 
 ### **從社群平台帶入基本資訊**
 
 許多開發者使用 Authgear 串接社群登入。當使用者以社群帳號註冊時，平台通常會回傳基礎個資；Authgear 會將這些資訊同步到使用者檔案，讓首次使用時即可自動填入。
 
-想了解更多整合方式，請參考[官方文件](https://docs.authgear.com/integrate/user-profile)。
+想了解更多整合方式，請參考[官方文件](https://docs.authgear.com/integration/user-profiles)。

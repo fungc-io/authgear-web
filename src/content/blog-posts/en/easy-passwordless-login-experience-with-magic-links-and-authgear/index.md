@@ -17,7 +17,7 @@ Nowadays, our daily activities, such as communication, financial transactions, s
 1. They do not want to pay for password protection.
 1. They do not trust password management software.
 
-However, there is an alternative called **magic links** that eliminates the need for remembering passwords. With <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">magic links</a>, all you need to do is enter your email address, receive a link in your inbox, click on it, and presto! You gain instant access. This post explores **what magic links are** and **what you need to know** to implement an email-powered login flow for your users with <a href="/" target="_blank">Authgear</a>.
+However, there is an alternative called **magic links** that eliminates the need for remembering passwords. With <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">magic links</a>, all you need to do is enter your email address, receive a link in your inbox, click on it, and presto! You gain instant access. This post explores **what magic links are** and **what you need to know** to implement an email-powered login flow for your users with <a href="/" target="_blank">Authgear</a>.
 
 ## What are magic links?
 
@@ -73,7 +73,7 @@ By using Authgear, email verification services are provided out of the box. By d
 
 **2. Guaranteed Email delivery**
 
-The success of magic links relies on the **email service** you use to send them. If emails get lost or take a long time to arrive, users won't be able to log in properly. Slow email delivery can frustrate users and distract them from the login process. Authgear **uses trusted email (SMTP) providers** to make sure that magic links reach destinations and prevent links from ending up in the spam folder. You can also use your <a href="https://docs.authgear.com/customize/custom-email-provider" target="_blank">custom email provider</a> to manage, monitor, and troubleshoot your email communications, and customize email templates.
+The success of magic links relies on the **email service** you use to send them. If emails get lost or take a long time to arrive, users won't be able to log in properly. Slow email delivery can frustrate users and distract them from the login process. Authgear **uses trusted email (SMTP) providers** to make sure that magic links reach destinations and prevent links from ending up in the spam folder. You can also use your <a href="https://docs.authgear.com/customization/custom-email-provider" target="_blank">custom email provider</a> to manage, monitor, and troubleshoot your email communications, and customize email templates.
 
 **3. Provides one-time-use links**
 
@@ -101,15 +101,15 @@ Assume that you have a case where you send **magic links to a few users** and al
 
 **7. Customize branding**
 
-You can change how the end-users see the login pages and <a href="https://docs.authgear.com/customize/branding" target="_blank">customize the look</a> to match your branding..
+You can change how the end-users see the login pages and <a href="https://docs.authgear.com/customization/built-in-ui/branding" target="_blank">customize the look</a> to match your branding..
 
 **8. Customer Support Link**
 
-Just as importantly, you can allow end-users <a href="https://docs.authgear.com/customize/customer-support-link" target="_blank">contact customer support</a> in case they need help in the login process and include this support link under magic links.
+Just as importantly, you can allow end-users <a href="https://docs.authgear.com/customization/built-in-ui/customer-support-link" target="_blank">contact customer support</a> in case they need help in the login process and include this support link under magic links.
 
 ## How to integrate a magic link flow into your app
 
-Building your own magic link process seems easy at first glance, however, it comes with its own set of challenges. Some common difficulties you might encounter are security, email delivery, error handling, maintenance, and integration with other email providers. It may be worth exploring established authentication tools such as Authgear. Here’s a <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">more detailed walkthrough</a> to start **integrating magic links** into your app.
+Building your own magic link process seems easy at first glance, however, it comes with its own set of challenges. Some common difficulties you might encounter are security, email delivery, error handling, maintenance, and integration with other email providers. It may be worth exploring established authentication tools such as Authgear. Here’s a <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">more detailed walkthrough</a> to start **integrating magic links** into your app.
 
 Authgear offloads much of the complexity associated with authentication so that you can focus on creating **value-added features** for your application. It is possible to integrate Authgear into various types of applications - from **single-page web apps;** **mobile applications** to **backend services**.
 

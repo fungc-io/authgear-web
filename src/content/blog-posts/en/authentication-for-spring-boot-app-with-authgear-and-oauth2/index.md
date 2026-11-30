@@ -35,7 +35,7 @@ Before diving into implementation, let’s understand first the <a href="https:/
 1. User selects **Login** within the **Spring application**.
 1. **Spring Security** redirects the user to **Authgear Authorization Server** (/oauth2/authorize endpoint).
 1. **Authgear** redirects the user to the login page and authorization prompt.
-1. The user authenticates using one of the configured <a href="https://docs.authgear.com/strategies/user-identity-and-authenticator" target="_blank">login options</a> (for example, by Email).
+1. The user authenticates using one of the configured <a href="https://docs.authgear.com/concepts/user-identity-and-authenticator" target="_blank">login options</a> (for example, by Email).
 1. **Authgear** redirects the user back to the application with a single-use authorization code.
 1. **Spring OAuth2** client sends the authorization code, application's client ID, and application's credentials, such as a client secret, to **Authgear** (/oauth2/token endpoint).
 1. **Authgear** verifies the authorization code, the application's client ID, and the application's credentials.
@@ -229,4 +229,4 @@ You have successfully configured a Spring Boot application to use Authgear for a
 
 ## Next steps
 
-There is so much more you can do with Authgear. Explore other means of login methods such as using <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">Magic links</a> in an email, <a href="https://docs.authgear.com/strategies/how-to-setup-sso-integrations" target="_blank">social logins</a>, or <a href="https://docs.authgear.com/strategies/whatsapp-otp-login" target="_blank">WhatsApp OTP</a>. For the current application, you can also <a href="https://docs.authgear.com/strategies/user-identity-and-authenticator" target="_blank">add more users</a> from the Authgear portal.
+There is so much more you can do with Authgear. Explore other means of login methods such as using <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">Magic links</a> in an email, <a href="https://docs.authgear.com/authentication-and-access/social-enterprise-login-providers" target="_blank">social logins</a>, or <a href="https://docs.authgear.com/authentication-and-access/authentication/whatsapp-otp-login" target="_blank">WhatsApp OTP</a>. For the current application, you can also <a href="https://docs.authgear.com/concepts/user-identity-and-authenticator" target="_blank">add more users</a> from the Authgear portal.

@@ -219,8 +219,8 @@ LDAP（輕量級目錄存取協定）和 Active Directory (AD) 都是廣泛使�
 - **強密碼原則：** 執行嚴格的密碼要求，以防止弱密碼或容易猜到的密碼。
 - [**Multi-Factor Authentication (MFA)**](/zh-hant/post/what-is-multi-factor-authentication-mfa)**：** 透過要求使用者提供多種形式的驗證（例如來自基於時間的一次性密碼 (TOTP) 應用程式的密碼和代碼）來新增額外的安全層。
 - **單一登入 (SSO)：** 允許使用者登入一次並使用一組憑證存取多個應用程序，從而降低密碼疲勞的風險並改善使用者體驗。
-- **自適應身分驗證：** 根據風險因素（例如使用者行為、裝置類型和位置）動態調整安全等級。 [****](/zh-hant/features/identity-security)
-- [**Advanced Threat Protection**](/zh-hant/features/identity-security)**：** 防範常見的安全性威脅，例如網路釣魚、密碼噴灑和暴力攻擊。
+- **自適應身分驗證：** 根據風險因素（例如使用者行為、裝置類型和位置）動態調整安全等級。 [****](/zh-hant/features/attack-protection/)
+- [**Advanced Threat Protection**](/zh-hant/features/attack-protection/)**：** 防範常見的安全性威脅，例如網路釣魚、密碼噴灑和暴力攻擊。
 
 透過將 LDAP 與 Authgear 集成，您可以利用這些高級安全功能來增強對目錄資訊的保護並降低未經授權存取的風險。
 

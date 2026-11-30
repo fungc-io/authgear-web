@@ -22,16 +22,16 @@ In the user detail page on the Portal, you will find a new tab called "Profile".
 
 ### Ship fast with the pre-built frontend
 
-In the [User Settings](https://docs.authgear.com/integrate/auth-ui) page, there is a new section where the users can manage their profile. Yes, the front-end is pre-built for you. You don't need to write any code for your final app to ship this feature.
+In the [User Settings](https://docs.authgear.com/customization/built-in-ui/user-settings) page, there is a new section where the users can manage their profile. Yes, the front-end is pre-built for you. You don't need to write any code for your final app to ship this feature.
 
 ![](./figure-2.webp)
 
 ### Accessing the profile
 
-The user profile can be access through the Admin API on your server, or [the SDK and the `userinfo` endpoint](https://docs.authgear.com/integrate/user-profile#userinfo-endpoint) on the client.
+The user profile can be access through the Admin API on your server, or [the SDK and the `userinfo` endpoint](https://docs.authgear.com/integration/user-profiles#userinfo-endpoint) on the client.
 
 ### **Pulling basic info from Social Media**
 
 Many developers utilize Authgear to connect their apps with social media logins. Upon signup with social media, these platforms also return the information about the users. Authgear will copy these information into the user profiles. So the profile will be automatically populated when the users first use your app!
 
-Learn more about integrating this feature into your apps by reading [the docs](https://docs.authgear.com/integrate/user-profile).
+Learn more about integrating this feature into your apps by reading [the docs](https://docs.authgear.com/integration/user-profiles).

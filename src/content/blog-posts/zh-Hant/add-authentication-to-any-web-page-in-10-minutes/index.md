@@ -23,7 +23,7 @@ draft: false
 
 當您的使用者登入時，Authgear 會建立一個特殊的 **ID Token**，並將其發送回您的應用程式：
 
-1. 當使用者點擊客戶端應用程式中的「登入」按鈕或連結時，您的應用程式會將他們發送到 Authgear 登入頁面。您還可以 <a href="https://docs.authgear.com/how-to-guide/customize/branding" target="_blank">客製化</a> 此頁。
+1. 當使用者點擊客戶端應用程式中的「登入」按鈕或連結時，您的應用程式會將他們發送到 Authgear 登入頁面。您還可以 <a href="https://docs.authgear.com/customization/built-in-ui/branding" target="_blank">客製化</a> 此頁。
 1. 使用者使用您設定的登入選項之一（例如使用者名稱/密碼、社群媒體登入、無密碼或電子郵件魔術連結）登入 Authgear。
 1. 使用者通過身份驗證後，您的應用程式會要求使用者提供 ID Token。
 1. 然後，Authgear 將使用者的 ID Token 傳回給您的應用程式。
@@ -325,7 +325,7 @@ Let’s breakdown down app.js code in the previous section and understand how au
 
 **Login flow**
 
-login: The login function is called by the **Login** button previously defined in the HTML page. It performs the login action by calling *authgearClient.startAuthentication* Authgear’s function.  It redirects the user to the Auhthgear login page. After the user logs in successfully, they will be redirected back to the same page we set in redirectURI. Run the project and click the **Login** button. You should be taken to the **Authgear Login Page** configured for your application. Go ahead and create a new user or log in using an email (we specified the Passwordless Email login method in the first part). When you try to log in with your email, you should receive a <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">magic link</a> to your email box to confirm login operation.
+login: The login function is called by the **Login** button previously defined in the HTML page. It performs the login action by calling *authgearClient.startAuthentication* Authgear’s function.  It redirects the user to the Auhthgear login page. After the user logs in successfully, they will be redirected back to the same page we set in redirectURI. Run the project and click the **Login** button. You should be taken to the **Authgear Login Page** configured for your application. Go ahead and create a new user or log in using an email (we specified the Passwordless Email login method in the first part). When you try to log in with your email, you should receive a <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">magic link</a> to your email box to confirm login operation.
 
 <!--FIGURE-->
 ![](./figure-6.webp)

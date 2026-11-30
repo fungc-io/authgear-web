@@ -322,6 +322,6 @@ return redirect('/dashboard');
 
 ## 接下來是什麼？
 
-您可以繼續了解有關 Authgear 的更多信息，以及如何使用它來添加多個社交登入提供者，而無需為每個提供者實施單獨的程式碼。例如，在新增 Authgear 作為您的提供者後，您可以在 Authgear 入口網站中新增 Facebook、Twitter 和 Google 等其他供應商，而無需更新 Laravel 程式碼。查看 [Authgear 的官方文件](https://docs.authgear.com/get-started) 以了解更多資訊。
+您可以繼續了解有關 Authgear 的更多信息，以及如何使用它來添加多個社交登入提供者，而無需為每個提供者實施單獨的程式碼。例如，在新增 Authgear 作為您的提供者後，您可以在 Authgear 入口網站中新增 Facebook、Twitter 和 Google 等其他供應商，而無需更新 Laravel 程式碼。查看 [Authgear 的官方文件](https://docs.authgear.com/get-started/5-minute-guide) 以了解更多資訊。
 
 另請參閱我們的實踐影片指南 [如何使用任何提供者將社交登錄新增至 Laravel 應用程式](https://www.youtube.com/watch?v=dWsxWeyHw-A)。

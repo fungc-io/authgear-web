@@ -23,7 +23,7 @@ If you use Authgear in your apps, it's like sending the sign-in process to one m
 
 When your user logs in, Authgear creates a special **ID Token** that gets sent back to your app:
 
-1. When the user hits your "login" button or links in your client app, your app sends them to the Authgear sign-in page. You can also <a href="https://docs.authgear.com/how-to-guide/customize/branding" target="_blank">customize</a> this page.
+1. When the user hits your "login" button or links in your client app, your app sends them to the Authgear sign-in page. You can also <a href="https://docs.authgear.com/customization/built-in-ui/branding" target="_blank">customize</a> this page.
 1. The user logs into Authgear using one of the log in options you've set up (like username/password, social media log-in, passwordless, or email magic link).
 1. After the user is authenticated, your app asks for the user's ID Token.
 1. Authgear then gives the user's ID Token back to your app.
@@ -325,7 +325,7 @@ Let’s breakdown down app.js code in the previous section and understand how au
 
 **Login flow**
 
-login: The login function is called by the **Login** button previously defined in the HTML page. It performs the login action by calling *authgearClient.startAuthentication* Authgear’s function.  It redirects the user to the Auhthgear login page. After the user logs in successfully, they will be redirected back to the same page we set in redirectURI. Run the project and click the **Login** button. You should be taken to the **Authgear Login Page** configured for your application. Go ahead and create a new user or log in using an email (we specified the Passwordless Email login method in the first part). When you try to log in with your email, you should receive a <a href="https://docs.authgear.com/strategies/email-login-link" target="_blank">magic link</a> to your email box to confirm login operation.
+login: The login function is called by the **Login** button previously defined in the HTML page. It performs the login action by calling *authgearClient.startAuthentication* Authgear’s function.  It redirects the user to the Auhthgear login page. After the user logs in successfully, they will be redirected back to the same page we set in redirectURI. Run the project and click the **Login** button. You should be taken to the **Authgear Login Page** configured for your application. Go ahead and create a new user or log in using an email (we specified the Passwordless Email login method in the first part). When you try to log in with your email, you should receive a <a href="https://docs.authgear.com/authentication-and-access/authentication/add-email-magic-link-login" target="_blank">magic link</a> to your email box to confirm login operation.
 
 <!--FIGURE-->
 ![](./figure-6.webp)
