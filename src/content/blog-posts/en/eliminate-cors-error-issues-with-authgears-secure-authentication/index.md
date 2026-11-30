@@ -5,7 +5,7 @@ excerpt: "Struggling with cors error challenges? Discover how Authgear’s secur
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "How to Fix \"strict-origin-when-cross-origin\" Referrer Policy | CORS Error"
+metaTitle: "Fix the strict-origin-when-cross-origin CORS Error"
 metaDescription: "To fix the strict-origin-when-cross-origin status, update your Referrer-Policy to no-referrer-when-downgrade or configure server CORS headers."
 publishedAt: 2025-03-14T09:47:09.074Z
 updatedAt: 2026-02-16T12:35:35.782Z

@@ -5,7 +5,7 @@ excerpt: "What IDOR is, how it happens in web & APIs, real-world examples, and a
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Insecure Direct Object Reference (IDOR): Examples & Prevention (with API tips)"
+metaTitle: "IDOR (Insecure Direct Object Reference): Examples & Fixes"
 metaDescription: "What IDOR is, how it happens in web & APIs, real-world examples, and a practical checklist to prevent object-level authZ bugs (BOLA)."
 publishedAt: 2025-09-09T12:14:50.221Z
 updatedAt: 2026-02-12T02:35:14.222Z

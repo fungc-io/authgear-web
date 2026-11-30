@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 metaTitle: "What is Customer SSO and How Does It Work?"
-metaDescription: "Customer SSO is an authentication method allowing users to access multiple apps with one set of credentials. It improves UX, reduces password fatigue, and centralizes security."
+metaDescription: "Customer SSO lets users access multiple apps with one login. Learn how it works and how it improves UX, cuts password fatigue and centralizes security."
 publishedAt: 2023-03-02T05:32:25.324Z
 updatedAt: 2026-02-28T12:51:35.509Z
 draft: false

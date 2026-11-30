@@ -5,7 +5,7 @@ excerpt: "Learn how AI-driven adaptive authentication detects anomalies, reduces
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "AI-Powered Adaptive Authentication: Using Machine Learning to Fight Fraud"
+metaTitle: "AI-Powered Adaptive Authentication: Fighting Fraud with ML"
 metaDescription: "Learn how AI-driven adaptive authentication detects anomalies, reduces fraud, and secures logins. See how machine learning adapts to evolving threats."
 publishedAt: 2025-04-22T08:21:32.475Z
 updatedAt: 2026-02-12T02:33:17.646Z

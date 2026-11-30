@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 metaTitle: "Top Open-Source MFA Solutions for Enterprise Applications (2026)"
-metaDescription: "Compare the leading open-source MFA solutions for enterprise internal applications. Discover self-hosted authentication platforms that support modern MFA for financial institutions, government organizations, and businesses."
+metaDescription: "Compare the leading open-source MFA solutions for enterprise apps and the self-hosted platforms that bring modern MFA to internal tools."
 publishedAt: 2026-02-11T08:46:00.164Z
 updatedAt: 2026-02-12T02:36:33.475Z
 draft: false

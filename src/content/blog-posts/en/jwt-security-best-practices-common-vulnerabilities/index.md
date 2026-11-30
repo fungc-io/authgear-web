@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "JWT Security Explained: Best Practices and Common Vulnerabilities"
-metaDescription: "Learn how JWT works, understand the most common security vulnerabilities, and apply proven best practices to protect tokens in production authentication systems."
+metaDescription: "Learn how JWTs work, the most common JWT security vulnerabilities, and proven best practices to protect tokens in production systems."
 publishedAt: 2026-02-24T06:41:01.586Z
 updatedAt: 2026-02-24T10:20:31.244Z
 draft: false

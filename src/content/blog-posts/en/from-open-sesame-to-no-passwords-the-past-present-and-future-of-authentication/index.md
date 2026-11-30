@@ -4,7 +4,7 @@ excerpt: "From \"Open Sesame\" to passkeys, explore how authentication has evolv
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "From \"Open Sesame\" to No Passwords: The Past, Present, and Future of Authentication"
+metaTitle: "From \"Open Sesame\" to Passkeys: A History of Authentication"
 metaDescription: "From \"Open Sesame\" to passkeys, explore how authentication has evolved, where it's heading, and why passwordless is the future."
 publishedAt: 2025-04-29T03:16:48.793Z
 updatedAt: 2026-02-12T02:33:54.760Z

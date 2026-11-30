@@ -5,8 +5,8 @@ excerpt: "What 2025:A10 Mishandling of Exceptional Conditions means, how unpredi
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "OWASP Top 10 2025: A10—Mishandling of Exceptional Conditions (Beginner's Guide)"
-metaDescription: "What 2025:A10 Mishandling of Exceptional Conditions means, how unpredictable errors can turn into vulnerabilities, and best practices for robust error handling and fail-safe design."
+metaTitle: "OWASP 2025 A10: Mishandling of Exceptional Conditions"
+metaDescription: "What OWASP 2025 A10, Mishandling of Exceptional Conditions, means, how errors become vulnerabilities, and best practices for fail-safe error handling."
 publishedAt: 2025-11-13T14:44:32.260Z
 updatedAt: 2026-02-12T02:35:14.223Z
 draft: false

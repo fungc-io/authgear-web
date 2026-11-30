@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 metaTitle: "WhatsApp API Pricing Explained (2026) | Authgear"
-metaDescription: "How WhatsApp Business API pricing works in 2026: per-message rates by category and country, a cost breakdown for OTP/authentication messages, and how to cut costs."
+metaDescription: "How WhatsApp Business API pricing works in 2026: per-message rates by category and country, OTP message costs, and how to cut them."
 publishedAt: 2026-07-09
 updatedAt: 2026-07-09
 draft: false

@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "How to Generate and Verify HMAC Signatures in Python, Node.js, and Go"
-metaDescription: "Learn how to generate and verify HMAC signatures in Python, Node.js, and Go. Secure your API with practical examples, code snippets, and a free online HMAC generator."
+metaDescription: "Generate and verify HMAC signatures in Python, Node.js and Go, with code examples for securing your API and a free online HMAC tool."
 publishedAt: 2025-10-06T17:17:15.892Z
 updatedAt: 2026-02-12T02:33:54.766Z
 draft: false

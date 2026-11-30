@@ -5,8 +5,8 @@ excerpt: "Discover how behavioral biometrics enhances authentication security th
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Beyond Fingerprints: How Behavioral Biometrics Are Changing Authentication"
-metaDescription: "Discover how behavioral biometrics enhances authentication security through unique user behavior analysis, ensuring seamless and secure user experiences across industries."
+metaTitle: "Behavioral Biometrics: Authentication Beyond Fingerprints"
+metaDescription: "Learn how behavioral biometrics analyze the way users type, swipe and move to verify identity, adding security without extra steps at login."
 publishedAt: 2025-04-22T08:25:59.213Z
 updatedAt: 2026-02-12T02:33:17.675Z
 draft: false

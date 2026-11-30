@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "What is Salting in Security? Password Hashing and Salting Explained"
-metaDescription: "Salting is the practice of adding unique, random data (a \"salt\") to a password before it is hashed, ensuring distinct hashes and neutralizing rainbow table attacks."
+metaDescription: "Salting adds unique, random data to a password before hashing, so identical passwords get different hashes and rainbow table attacks fail."
 publishedAt: 2022-02-24T02:51:02.195Z
 updatedAt: 2026-05-05T00:00:00.000Z
 draft: false

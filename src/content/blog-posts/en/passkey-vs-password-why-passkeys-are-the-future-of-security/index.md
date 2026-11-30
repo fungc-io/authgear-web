@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: industry
 featured: true
 metaTitle: "Passkey vs Password: Are Passkeys Safer? (2026 Guide)"
-metaDescription: "Passkey vs password comparison: passkeys use public-key cryptography so they can't be phished, guessed, or breached. See how they compare, 2026 adoption data, and how to add passkey support to your app."
+metaDescription: "Passkeys use public-key cryptography, so they can't be phished, guessed or leaked. Compare passkeys and passwords, with 2026 adoption data."
 publishedAt: 2024-07-30T10:09:33.187Z
 updatedAt: 2026-06-03T00:00:00.000Z
 draft: false

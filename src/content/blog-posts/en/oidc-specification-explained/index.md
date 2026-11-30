@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "OIDC Specification Explained: Key Concepts Developers Need"
-metaDescription: "Understand the OIDC specification with a practical breakdown of flows, tokens, claims, scopes, and endpoints. Learn the key concepts developers actually need to implement secure authentication."
+metaDescription: "A practical breakdown of the OIDC specification: flows, tokens, claims, scopes and endpoints, and the key concepts you need to implement it securely."
 publishedAt: 2026-01-09T15:46:15.698Z
 updatedAt: 2026-02-12T02:35:14.214Z
 draft: false

@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 metaTitle: "CLOUD Act : quel impact sur votre fournisseur d'identité ?"
-metaDescription: "Le CLOUD Act vise aussi les fournisseurs d'identité. Ce que dit la loi, pourquoi un datacenter en Europe ne suffit pas et comment garder vos données souveraines."
+metaDescription: "Le CLOUD Act vise aussi les fournisseurs d'identité : ce que dit la loi, pourquoi un datacenter en Europe ne suffit pas, et comment rester souverain."
 publishedAt: 2026-09-28
 draft: false
 faq:

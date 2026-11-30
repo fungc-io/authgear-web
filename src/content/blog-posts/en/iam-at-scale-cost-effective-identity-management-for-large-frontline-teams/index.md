@@ -4,7 +4,7 @@ excerpt: "Learn how to implement cost-effective IAM solutions at scale for large
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "IAM at Scale: Cost-Effective Identity Management for Large Frontline Teams"
+metaTitle: "IAM at Scale: Cost-Effective Identity for Frontline Teams"
 metaDescription: "Learn how to implement cost-effective IAM solutions at scale for large frontline teams, focusing on security, efficiency, and automation."
 publishedAt: 2026-01-20T17:08:31.155Z
 updatedAt: 2026-02-12T02:35:14.206Z

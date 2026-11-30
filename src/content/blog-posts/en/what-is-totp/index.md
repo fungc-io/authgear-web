@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "What is TOTP? A short guide for developers (RFC 6238 explained)"
-metaDescription: "What is TOTP (Time-based One-Time Password)? A concise RFC 6238 explanation for developers with code examples (Node, Python, Go), troubleshooting tips, and a free online TOTP tool."
+metaDescription: "What is TOTP? A short RFC 6238 guide for developers with Node, Python and Go examples, troubleshooting tips and a free online TOTP tool."
 publishedAt: 2025-08-27T18:26:20.647Z
 updatedAt: 2026-05-05T00:00:00.000Z
 draft: false

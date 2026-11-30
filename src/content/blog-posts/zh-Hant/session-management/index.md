@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "什麼是會話管理：威脅和最佳實踐"
-metaDescription: "Session management is the process of handling interactions between a user and a web application. To understand its importance, consider that HTTP, the protocol underlying the web, is stateless. This means each request from a user is treated independently, and the server has no inherent way to remember or track a user's actions across multiple requests. Session management addresses this by creating a session—a series of related user interactions within a specific timeframe. By managing sessions effectively, web applications can maintain user state, personalize experiences, and enhance security. In this article, we'll delve into the complexities of session management, explore potential threats, and provide best practices to safeguard your web application."
+metaDescription: "了解什麼是會話管理、為何無狀態的 HTTP 需要它、會話劫持等主要威脅，以及確保會話安全的最佳實踐。"
 publishedAt: 2023-01-15T12:54:26.800Z
 updatedAt: 2026-02-12T04:16:20.582Z
 draft: false

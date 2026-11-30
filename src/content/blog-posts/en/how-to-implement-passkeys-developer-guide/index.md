@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "How to Implement Passkeys with WebAuthn: Developer Guide"
-metaDescription: "Learn how passkey authentication works and how to implement it using the WebAuthn API. Includes registration and login code examples, best practices, and testing tips."
+metaDescription: "Learn how passkeys work and how to implement them with the WebAuthn API, with registration and login code examples, best practices and testing tips."
 publishedAt: 2026-03-13T17:35:55.681Z
 updatedAt: 2026-05-06T00:00:00.000Z
 draft: false

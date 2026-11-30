@@ -5,8 +5,8 @@ excerpt: "Discover how Authgear’s ISO 27001 and SOC 2 Type 2 compliance ensure
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Level Up Your Security with Authgear: ISO 27001 and SOC 2 Type 2 Certified"
-metaDescription: "Discover how Authgear's ISO 27001 and SOC 2 Type 2 compliance ensures top-tier security and privacy for your data. Learn what this milestone means for you and your business."
+metaTitle: "Authgear Is ISO 27001 and SOC 2 Type 2 Certified"
+metaDescription: "Authgear is ISO 27001 and SOC 2 Type 2 certified. See what these certifications cover and what they mean for the security of your users' data."
 publishedAt: 2024-11-19T06:36:03.312Z
 updatedAt: 2026-02-12T02:33:17.673Z
 draft: false

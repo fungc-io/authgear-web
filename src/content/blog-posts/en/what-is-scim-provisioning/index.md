@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "What Is SCIM? SCIM Provisioning Explained | Authgear"
-metaDescription: "SCIM (System for Cross-domain Identity Management) automates user provisioning between IdPs and SaaS apps. Learn how SCIM 2.0 endpoints, schemas, and sync flows work."
+metaDescription: "SCIM automates user provisioning between identity providers and SaaS apps. Learn how SCIM 2.0 endpoints, schemas and sync flows work."
 publishedAt: 2025-12-01T14:57:25.419Z
 updatedAt: 2026-06-03T00:00:00.000Z
 draft: false

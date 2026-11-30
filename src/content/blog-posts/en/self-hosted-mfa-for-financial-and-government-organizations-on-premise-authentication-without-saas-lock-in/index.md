@@ -7,7 +7,7 @@ category: industry
 featured: false
 readTime: 6
 metaTitle: "Self-Hosted MFA for Financial and Government Organizations"
-metaDescription: "Compare the leading open-source MFA solutions for enterprise internal applications. Discover self-hosted authentication platforms that support modern MFA for financial institutions, government organizations, and businesses."
+metaDescription: "Self-hosted MFA for banks and government agencies: why SaaS auth falls short in regulated industries, and how to keep full control of your identity data."
 publishedAt: 2026-03-13T13:48:18.471Z
 updatedAt: 2026-03-13T17:55:26.691Z
 draft: false

@@ -5,7 +5,7 @@ excerpt: "What 2025:A03 Software Supply Chain Failures means, how attacks happen
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "OWASP Top 10 2025: A03—Software Supply Chain Failures (Beginner's Guide)"
+metaTitle: "OWASP 2025 A03: Software Supply Chain Failures Explained"
 metaDescription: "What 2025:A03 Software Supply Chain Failures means, how attacks happen, and a practical checklist to secure your pipeline"
 publishedAt: 2025-11-12T16:37:01.972Z
 updatedAt: 2026-02-12T02:35:14.209Z

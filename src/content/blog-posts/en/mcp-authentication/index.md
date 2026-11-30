@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "MCP Authentication: OAuth 2.1 in MCP Explained | Authgear"
-metaDescription: "How MCP authentication works: the OAuth 2.1 authorization spec, PKCE, RFC 9728 protected resource metadata, resource indicators, and the full auth flow with examples."
+metaDescription: "How MCP authentication works: the OAuth 2.1 spec, PKCE, protected resource metadata (RFC 9728), resource indicators and the full flow with examples."
 publishedAt: 2026-06-03T00:00:00.000Z
 draft: false
 faq:

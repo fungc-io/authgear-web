@@ -5,8 +5,8 @@ excerpt: "Discover how attribute-based access control enhances your software's s
 coverImage: ./cover.webp
 category: highlight
 featured: false
-metaTitle: "Unlock Ultimate Security: Master Attribute-Based Access Control with Authgear"
-metaDescription: "Discover how attribute-based access control enhances your software's security. Learn implementation steps, benefits, and a comparison with RBAC in our comprehensive Authgear guide."
+metaTitle: "Attribute-Based Access Control (ABAC) Guide | Authgear"
+metaDescription: "Learn how attribute-based access control (ABAC) improves security, how to implement it, and how it compares with RBAC, in this Authgear guide."
 publishedAt: 2025-03-10T07:42:58.703Z
 updatedAt: 2026-02-12T02:35:14.213Z
 draft: false

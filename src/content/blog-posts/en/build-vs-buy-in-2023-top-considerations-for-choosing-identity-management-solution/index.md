@@ -4,8 +4,8 @@ excerpt: "Choosing between building or buying an identity management solution is
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Build vs Buy in 2023: Top Considerations for Choosing Identity Management Solution"
-metaDescription: "Choosing between building or buying an identity management solution is not a straightforward decision. In this article, we'll dive into the key considerations that can guide this decision."
+metaTitle: "Build vs Buy: Choosing an Identity Management Solution"
+metaDescription: "Should you build or buy identity management? The key considerations, from cost and security to maintenance, to guide your decision."
 publishedAt: 2023-09-13T18:10:13.253Z
 updatedAt: 2026-02-12T02:33:17.618Z
 draft: false

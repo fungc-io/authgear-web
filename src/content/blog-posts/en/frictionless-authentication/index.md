@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 metaTitle: "Frictionless Authentication: What Is It & How To Implement It?"
-metaDescription: "Learn more about frictionless authentication and how to achieve it with passwordless innovations, practical strategies, and forward-thinking approaches to enhance user experience and security."
+metaDescription: "Learn what frictionless authentication is and how to achieve it with passwordless login and practical strategies that improve both UX and security."
 publishedAt: 2023-05-15T03:27:15.290Z
 updatedAt: 2026-02-12T02:33:54.746Z
 draft: false

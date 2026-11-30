@@ -4,8 +4,8 @@ excerpt: "Learn more about identity as a service and how cloud-based IAM can pro
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "What Is Identity as a Service (IdaaS) And Why Does Your Business Need It?"
-metaDescription: "Learn more about identity as a service and how cloud-based IAM can provider better scalability, streamline access management, and deliver smoother user experience."
+metaTitle: "What Is Identity as a Service (IdaaS) and Why Use It?"
+metaDescription: "Learn what identity as a service (IdaaS) is and how cloud-based IAM improves scalability, simplifies access management and smooths the user experience."
 publishedAt: 2023-06-13T06:41:29.160Z
 updatedAt: 2026-02-12T02:36:33.490Z
 draft: false

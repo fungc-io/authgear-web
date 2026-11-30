@@ -5,7 +5,7 @@ excerpt: "Learn what session hijacking is, how it works, and the best defenses a
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "What is Session Hijacking? Session Hijacking Examples and How to Prevent it"
+metaTitle: "What Is Session Hijacking? Examples and Prevention"
 metaDescription: "Session hijacking is a cyberattack where a malicious actor steals an authorized user's session token to bypass MFA and gain unauthorized account access."
 publishedAt: 2024-12-29T06:24:37.185Z
 updatedAt: 2026-02-28T12:53:04.971Z

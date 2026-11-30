@@ -5,7 +5,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: false
 metaTitle: "Password Hashing: How to Pick the Right Hashing Function"
-metaDescription: "Almost all popular online services use some form of hash technique to store passwords securely. In this post we cover the different hashing functions, best practices and how to pick the best one for your application and organisation."
+metaDescription: "Learn how password hashing works, the main hashing functions, best practices, and how to pick the right one for your application."
 publishedAt: 2024-07-23T10:59:38.140Z
 updatedAt: 2026-02-12T02:36:01.247Z
 draft: false

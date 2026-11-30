@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: engineering
 featured: true
 metaTitle: "How Does Biometric Authentication Work? Unlock the Future of Security"
-metaDescription: "Discover how biometric authentication works, from fingerprints to facial recognition. Explore the technology, benefits, challenges, and its role in shaping the future of secure identity verification."
+metaDescription: "Learn how biometric authentication works, from fingerprints to facial recognition, plus its benefits, challenges and role in secure identity."
 publishedAt: 2024-07-30T08:14:36.003Z
 updatedAt: 2026-05-05T00:00:00.000Z
 draft: false

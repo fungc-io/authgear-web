@@ -4,8 +4,8 @@ excerpt: "In today's digital world, our online identities are more important tha
 coverImage: ./cover.webp
 category: industry
 featured: true
-metaTitle: "Ditch the Password, Secure Your Accounts with YubiKey: The Future of Authentication is Here"
-metaDescription: "In today's digital world, our online identities are more important than ever. Protecting them with strong passwords feels like a constant, uphill battle. But what if there was a better way? Enter the YubiKey, a powerful hardware authentication device that offers unmatched security and convenience."
+metaTitle: "Ditch the Password: Secure Your Accounts with YubiKey"
+metaDescription: "Learn how a YubiKey hardware security key works, why it beats passwords against phishing and account takeover, and where you can use one."
 publishedAt: 2024-02-09T08:04:21.849Z
 updatedAt: 2026-02-12T02:33:54.741Z
 draft: false

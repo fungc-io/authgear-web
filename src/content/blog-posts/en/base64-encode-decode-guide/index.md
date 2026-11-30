@@ -5,7 +5,7 @@ excerpt: "Learn how Base64 encoding works, why it’s used, and how to encode or
 coverImage: ./cover.webp
 category: engineering
 featured: false
-metaTitle: "Base64 Made Easy: How to Encode and Decode Data (Plus Free Online Tool)"
+metaTitle: "Base64 Encoding and Decoding Explained (Free Tool)"
 metaDescription: "Learn how Base64 encoding works, why it's used, and how to encode or decode data safely. Includes practical examples and a free online Base64 tool."
 publishedAt: 2025-12-03T19:25:11.735Z
 updatedAt: 2026-02-12T02:33:17.659Z

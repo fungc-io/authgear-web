@@ -5,8 +5,8 @@ excerpt: "Learn everything you need to know about PKCE, a security extension for
 coverImage: ./cover.webp
 category: engineering
 featured: false
-metaTitle: "PKCE in OAuth 2.0: How to Protect Your API from Authorization Code Grant Attacks"
-metaDescription: "Learn everything you need to know about PKCE, a security extension for OAuth 2.0 that helps protect your API from authorization code interception and other attacks. Discover how PKCE works, its benefits, and best practices for implementation."
+metaTitle: "PKCE in OAuth 2.0: Stop Authorization Code Attacks"
+metaDescription: "Learn how PKCE protects OAuth 2.0 apps from authorization code interception, how it works, and best practices for implementing it."
 publishedAt: 2024-11-13T02:49:21.557Z
 updatedAt: 2026-02-12T02:35:14.229Z
 draft: false

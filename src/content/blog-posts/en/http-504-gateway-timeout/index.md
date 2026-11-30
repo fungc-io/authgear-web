@@ -4,7 +4,7 @@ excerpt: "A 504 Gateway Timeout means a proxy waited too long for a response fro
 coverImage: ./cover.webp
 category: engineering
 featured: false
-metaTitle: "HTTP 504 Gateway Timeout: Causes & Fixes (Nginx, Cloudflare, AWS) | Authgear"
+metaTitle: "504 Gateway Timeout: Fixes for Nginx, Cloudflare, AWS"
 metaDescription: "504 Gateway Timeout: your proxy waited too long for the upstream. Learn the causes, how it differs from 502, and how to fix it on Nginx, Cloudflare, AWS."
 publishedAt: 2026-05-06T00:00:00.000Z
 updatedAt: 2026-05-06T00:00:00.000Z
