@@ -103,11 +103,13 @@ export const solutionsSideImage: {
   path: string;
   src: string;
   width: number;
+  height: number;
   alt: Record<string, string>;
 } = {
   path: '/migrate-to-authgear',
   src: '/images/nav_solutions_migrate2x.webp',
   width: 810,
+  height: 600,
   alt: { en: '', 'zh-Hant': '', ja: '', es: '', de: '', fr: '' },
 };
 
