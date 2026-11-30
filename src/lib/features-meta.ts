@@ -24,11 +24,6 @@ const en: Record<string, FeatureMeta> = {
     description:
       "Biometric login provides a convenient method to authorize access to private content within your app. Authgear helps you seamlessly integrate biometric login into your apps, featuring the strongest industry encryption standard and architecture.",
   },
-  'biometric-login': {
-    title: 'Biometric Login',
-    description:
-      "Easily eliminate authentication friction for your users with Authgear's passwordless authentication solution. It only takes minutes to integrate your apps with Authgear.",
-  },
   customization: {
     title: 'Authentication Customization & Branding | Authgear',
     description:
@@ -116,11 +111,6 @@ const zhHant: Record<string, FeatureMeta> = {
     title: '為應用程式加入生物辨識登入 - Authgear',
     description:
       '生物辨識登入是授權使用者存取應用程式私密內容的便利方式。Authgear 採用業界最高加密標準與架構，協助您將生物辨識登入無縫整合至應用程式。',
-  },
-  'biometric-login': {
-    title: '生物辨識登入',
-    description:
-      '透過 Authgear 的無密碼身份驗證方案，輕鬆消除使用者登入時的摩擦。只需數分鐘即可完成應用程式整合。',
   },
   customization: {
     title: '身份驗證客製化與品牌設計 | Authgear',

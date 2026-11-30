@@ -90,6 +90,8 @@
 /zh-hant/once                                                                       /zh-hant/                                                                                                               301
 /integration-category/*                                                             /integrations/                                                                                                          301
 /zh-hant/integration-category/*                                                     /zh-hant/integrations/                                                                                                  301
+/features/biometric-login                                                           /features/biometric-authentication/                                                                                     301
+/zh-hant/features/biometric-login                                                   /zh-hant/features/biometric-authentication/                                                                             301
 
 # Pages that exist only in English: redirect /zh-hant/* to the English route so
 # the BaseLayout-emitted zh-Hant hreflang alternate resolves rather than 404s.

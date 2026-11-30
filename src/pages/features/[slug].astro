@@ -8,7 +8,6 @@ import AttackProtectionPage from '@/components/pages/features/AttackProtectionPa
 import AuthenticationPage from '@/components/pages/features/AuthenticationPage.astro';
 import AuthorizationPage from '@/components/pages/features/AuthorizationPage.astro';
 import BiometricAuthenticationPage from '@/components/pages/features/BiometricAuthenticationPage.astro';
-import BiometricLoginPage from '@/components/pages/features/BiometricLoginPage.astro';
 import CustomizationPage from '@/components/pages/features/CustomizationPage.astro';
 import ExtensibilityPage from '@/components/pages/features/ExtensibilityPage.astro';
 import MachineToMachineTokenPage from '@/components/pages/features/MachineToMachineTokenPage.astro';
@@ -28,7 +27,6 @@ const pageMap = {
   authentication: AuthenticationPage,
   authorization: AuthorizationPage,
   'biometric-authentication': BiometricAuthenticationPage,
-  'biometric-login': BiometricLoginPage,
   customization: CustomizationPage,
   extensibility: ExtensibilityPage,
   'machine-to-machine-token': MachineToMachineTokenPage,
@@ -50,7 +48,6 @@ export function getStaticPaths() {
     'authentication',
     'authorization',
     'biometric-authentication',
-    'biometric-login',
     'customization',
     'extensibility',
     'machine-to-machine-token',

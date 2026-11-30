@@ -5,7 +5,6 @@ const SLUGS = [
   'authentication',
   'authorization',
   'biometric-authentication',
-  'biometric-login',
   'customization',
   'extensibility',
   'identity-security',
