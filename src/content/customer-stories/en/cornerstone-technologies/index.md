@@ -1,6 +1,7 @@
 ---
 title: "Cornerstone Charges Forward with Secure and Scalable Authentication using Authgear"
 excerpt: "Cornerstone Technologies used Authgear to rapidly launch a secure, scalable CPO portal, supporting global EV charging expansion."
+metaTitle: "Cornerstone Scales EV Charging Login with Authgear"
 customerName: "Cornerstone Technologies"
 companyIndustry: Technology
 companyLocation: "Hong Kong"

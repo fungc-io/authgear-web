@@ -1,7 +1,7 @@
 export const jwtJwe = {
   metaTitle: 'JWT & JWE Debugger — Decode, Verify, Encrypt & Decrypt | Authgear',
   metaDescription:
-    'Decode and verify JWTs, encrypt to JWE, decrypt JWEs, and inspect claims. JWT debugger for developers — supports jwk/jwks, signature verification, and encryption.',
+    'Decode and verify JWTs, encrypt and decrypt JWEs, and inspect claims. Free JWT debugger with JWK/JWKS support and signature verification.',
   heroTitle: 'JWT & JWE Debugger',
   heroDescription:
     'Decode, verify, sign, encrypt, and decrypt JSON Web Tokens. Our JWT debugger helps you inspect JWT headers and claims, verify signatures, and convert tokens to/from encrypted JWE form.',

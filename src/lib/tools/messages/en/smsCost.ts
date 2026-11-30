@@ -1,7 +1,7 @@
 export const smsCost = {
   metaTitle: 'SMS Cost Calculator — Estimate SMS OTP Costs by Country | Authgear',
   metaDescription:
-    'Free SMS cost calculator: estimate what you spend on SMS OTP per country and provider (Twilio, Bird, Plivo), and see how much WhatsApp OTP with SMS fallback saves you.',
+    'Estimate SMS OTP costs by country and provider (Twilio, Bird, Plivo), and see how much WhatsApp OTP with SMS fallback could save you.',
   heroTitle: 'SMS Cost Calculator',
   heroDescription:
     'See what your SMS OTP really costs across countries and providers — and how much you would save moving high-cost verification traffic to WhatsApp OTP with SMS fallback.',

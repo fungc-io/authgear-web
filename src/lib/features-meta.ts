@@ -22,7 +22,7 @@ const en: Record<string, FeatureMeta> = {
   'biometric-authentication': {
     title: 'Login with Biometrics on Your Apps - Authgear',
     description:
-      "Biometric login provides a convenient method to authorize access to private content within your app. Authgear helps you seamlessly integrate biometric login into your apps, featuring the strongest industry encryption standard and architecture.",
+      'Let users sign in with Face ID, Touch ID or fingerprint. Authgear makes biometric login easy to add to your apps, built on strong industry encryption.',
   },
   customization: {
     title: 'Authentication Customization & Branding | Authgear',
@@ -30,7 +30,7 @@ const en: Record<string, FeatureMeta> = {
       'Customize authentication to match your brand. Style prebuilt login and account pages in minutes to deliver consistent, conversion-focused user experiences.',
   },
   extensibility: {
-    title: 'Extensibility',
+    title: 'Extend Authentication with APIs and Hooks | Authgear',
     description:
       'Extend and customize authentication with APIs and Hooks. Authgear lets developers tailor auth flows, validate inputs, and enrich tokens to fit any product.',
   },
@@ -55,9 +55,9 @@ const en: Record<string, FeatureMeta> = {
       'Eliminate passwords for your users with a single click. Authgear allows developers to easily integrate passkey login into their apps without any hassle.',
   },
   'passwordless-authentication': {
-    title: 'Passwordless Authentication - What Is It and Why Do You Need It? - Authgear',
+    title: 'Passwordless Authentication: What It Is and Why You Need It',
     description:
-      'Discover passwordless authentication and understand how you can leverage this security approach to streamline the sign-in process and minimize the risk of attacks. It only takes minutes to integrate your apps with Authgear.',
+      'Learn what passwordless authentication is, how it streamlines sign-in and reduces attack risk, and how to add it to your apps with Authgear in minutes.',
   },
   'self-serve-settings-page': {
     title: 'Self-Serve Account Management & Security | Authgear',
@@ -67,22 +67,22 @@ const en: Record<string, FeatureMeta> = {
   'single-sign-on': {
     title: 'Effortless SSO Login: Secure Your App with Authgear',
     description:
-      "Simplify user experience and boost security with Authgear's OIDC-based SSO login solution. Learn how to implement SSO, understand its benefits, and start your free trial today.",
+      'Add OIDC-based single sign-on with Authgear to simplify login and strengthen security. Learn how SSO works, its benefits, and start a free trial.',
   },
   'sms-pumping-fraud': {
     title: 'SMS Pumping Fraud | Authgear',
     description:
-      "Safeguard your SMS authentication channels from costly fraud with Authgear's advanced SMS Pumping Detection. Our intelligent system identifies suspicious patterns and stops attacks before they drain your budget.",
+      'Stop SMS pumping fraud before it drains your budget. Authgear detects suspicious OTP traffic patterns and blocks attacks on your SMS channels.',
   },
   'social-login': {
     title: 'Simplify User Signups with Secure Social Login | Authgear',
     description:
-      'Boost user growth and improve user experience with secure social login from Authgear. Easy integration, all major providers supported (Google, Facebook, Apple), and developer-friendly. Streamline registration and watch your user base soar.',
+      'Add secure social login with Google, Facebook, Apple and other major providers. Authgear makes integration easy, so sign-ups are faster for your users.',
   },
   'user-management': {
-    title: 'Master User Access Management with Authgear | Comprehensive User Management Solution',
+    title: 'User Access Management Made Simple | Authgear',
     description:
-      "Simplify user management with Authgear's powerful platform. From user migration and customization to advanced analytics, we offer a comprehensive solution for effective user access management.",
+      'Manage users in one place with Authgear: migrate existing accounts, customize profiles, and track sign-ins with built-in analytics.',
   },
   'whatsapp-otp': {
     title: 'WhatsApp OTP Verification API for App Logins | Authgear',

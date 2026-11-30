@@ -1,6 +1,7 @@
 ---
 title: "MTR Corporation Simplifies Part‑Time Hiring Login with Authgear"
 excerpt: "See how MTR integrated Azure AD for managers and WhatsApp OTP for part‑time applicants—launching secure, mobile‑friendly authentication with fewer password issues and faster onboarding."
+metaDescription: "See how MTR combined Azure AD for managers with WhatsApp OTP for part-time applicants, giving secure mobile login with fewer password issues."
 customerName: "HongKong MTR"
 companyIndustry: "Public transport & operations"
 companyLocation: "Hong Kong"

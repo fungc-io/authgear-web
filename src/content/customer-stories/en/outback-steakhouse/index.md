@@ -1,6 +1,8 @@
 ---
 title: "Outback Steakhouse Streamlines Membership Access with Authgear Passwordless"
 excerpt: "See how Outback Steakhouse used Authgear to launch SMS login, reduce duplicate accounts, and streamline loyalty access—improving sign-ups and support efficiency."
+metaTitle: "Outback Steakhouse Goes Passwordless with Authgear"
+metaDescription: "See how Outback Steakhouse used Authgear to launch SMS login, cut duplicate accounts, and simplify loyalty access, lifting sign-ups and support efficiency."
 customerName: "Outback Steakhouse"
 companyIndustry: "Food & Beverage"
 companyLocation: "Hong Kong"

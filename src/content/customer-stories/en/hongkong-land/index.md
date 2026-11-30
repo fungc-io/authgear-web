@@ -1,6 +1,7 @@
 ---
 title: "Hongkong Land Streamlines Staff & Partner Access with Authgear"
 excerpt: "Discover how Hongkong Land launched a dual‑audience authentication system, delivered in weeks, reducing IT overhead while meeting enterprise security requirements."
+metaDescription: "See how Hongkong Land launched login for two audiences in weeks, cutting IT overhead while meeting enterprise security requirements."
 customerName: "Hongkong Land"
 companyIndustry: "Property investment, management & development"
 companyLogo: ./logo.webp

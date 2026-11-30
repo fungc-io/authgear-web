@@ -1,7 +1,7 @@
 export const hmac = {
   metaTitle: 'HMAC Generator & Verifier — SHA-256, SHA-384, SHA-512 | Authgear',
   metaDescription:
-    'Generate and verify HMAC-SHA256, SHA-384, and SHA-512 signatures with Hex or Base64 output. Runs entirely in your browser — your secret key never leaves your device.',
+    'Generate and verify HMAC-SHA256, SHA-384 and SHA-512 signatures in Hex or Base64. Runs in your browser, so your secret key never leaves your device.',
   heroTitle: 'HMAC Signature Generator/Verifier',
   heroDescription:
     'Generate and verify HMAC-SHA256, SHA-384, and SHA-512 signatures with Hex or Base64 output. All computation happens locally in your browser — your secret key and payload never leave your device.',

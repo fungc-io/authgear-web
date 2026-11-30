@@ -1,7 +1,7 @@
 export const passwordHash = {
-  metaTitle: 'Password Hash Generator and Verifier (Argon2id, bcrypt, scrypt, PBKDF2) — 2026',
+  metaTitle: 'Password Hash Generator: Argon2id, bcrypt, scrypt, PBKDF2',
   metaDescription:
-    'Free Password Hash Generator & Verifier with 2026 OWASP / NIST parameter presets. Create and verify Argon2id, bcrypt, scrypt, PBKDF2 hashes with salts and live timing — entirely client-side, nothing leaves your browser.',
+    'Generate and verify Argon2id, bcrypt, scrypt and PBKDF2 hashes with 2026 OWASP/NIST presets. Free, and runs entirely in your browser.',
   heroLine1: 'Password Hash Generator and Verifier',
   heroLine2: '(Argon2id, bcrypt, scrypt, PBKDF2 — 2026 OWASP defaults)',
   heroDescription:

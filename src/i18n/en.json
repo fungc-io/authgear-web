@@ -34,7 +34,7 @@
     "noContentYet": "No content yet."
   },
   "LoginGalleryIndex": {
-    "metaTitle": "Login Gallery",
+    "metaTitle": "Login Page Gallery: Real Authgear Login Designs",
     "metaDescription": "Build login experiences that match your brand and convert better. Browse beautiful, secure login UI examples built with Authgear.",
     "eyebrow": "Login Gallery",
     "heroTitleLine1": "Make Login Page Truly Yours.",
@@ -260,7 +260,7 @@
   },
   "About": {
     "title": "About Authgear — open-source CIAM built to last",
-    "description": "Authgear is the open-source CIAM platform built for teams who can't afford to re-platform their auth stack every time a vendor gets acquired. Built in the UK by Skymakers Digital, trusted by enterprises since 2009.",
+    "description": "Authgear is the open-source CIAM platform for teams that can't afford to re-platform auth when a vendor is acquired. Built in the UK by Skymakers Digital.",
     "heroTitle": "Authentication is infrastructure. We treat it that way.",
     "heroSubhead": "Authgear is the open-source CIAM platform built for teams who can't afford to re-platform their auth stack every time a vendor gets acquired.",
     "heroCta1": "Get a Demo",
@@ -309,7 +309,7 @@
   },
   "MigrateToAuthgear": {
     "title": "Migrate to Authgear: Get 6 Months Free & Worry-Free Migration",
-    "description": "Stop struggling with your current authentication system. Migrate to Authgear for a seamless and secure experience. Get 6 months free to see the difference, with full support from our expert team.",
+    "description": "Switch from your current authentication system to Authgear. Get 6 months free and full migration support from our expert team.",
     "heroSmallTitle": "Migrate to Authgear",
     "heroTitle": "Migrate to Authgear: Get 6 Months Free & Worry-Free Migration",
     "heroDescription": "Stop struggling with your current authentication system. Migrate to Authgear for a seamless and secure experience. Get 6 months free to see the difference, with full support from our expert team.",
@@ -343,7 +343,7 @@
   },
   "Promises": {
     "title": "Authgear Promises",
-    "description": "The commitments we make to every Authgear customer.",
+    "description": "Authgear's promises to every customer: you own your code and data, you're never locked in, and when we miss 100% uptime, we explain why.",
     "heroTitle": "Authgear Promises",
     "item1": "You own your code and data, not us.",
     "item2": "We won't lock you in from other vendors.",
@@ -391,7 +391,7 @@
   },
   "Security": {
     "title": "Security - Authgear",
-    "description": "Security assessments and compliance for Authgear services. ISO 27001 and SOC 2 Type II certified, with built-in DDoS protection, encryption at rest, and continuous monitoring."
+    "description": "Authgear security and compliance: ISO 27001 and SOC 2 Type II certified, with DDoS protection, encryption at rest, and continuous monitoring."
   },
   "Sla": {
     "title": "Service Level Agreement - Authgear",

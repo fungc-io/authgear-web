@@ -1,6 +1,7 @@
 ---
 title: "K11 Unifies Login Across Lifestyle Apps with Authgear"
 excerpt: "Discover how K11 / New World Development used Authgear to unify login across apps with SSO, MFA, magic links, and SMS OTPs, enabling secure authentication and faster product updates."
+metaDescription: "See how K11 / New World Development unified login across its apps with Authgear SSO, MFA, magic links and SMS OTP, and shipped updates faster."
 customerName: K11
 companyIndustry: "Luxury retail, property & lifestyle"
 companyLocation: "Hong Kong"

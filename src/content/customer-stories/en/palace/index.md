@@ -1,6 +1,8 @@
 ---
 title: "Palace Studios: Phone Number OTP Revolutionizes Fitness Marketplace Sign-Ups and Simplifies Multi-Platform Access"
 excerpt: "Palace Studio's adoption of Authgear's phone number OTP and multi-platform capabilities exemplifies a commitment to providing a secure, user-friendly, and scalable platform. "
+metaTitle: "Palace Studios Simplifies Sign-Ups with Phone OTP"
+metaDescription: "Palace Studios uses Authgear phone number OTP to give its fitness marketplace a secure, easy sign-up that works across web and mobile."
 customerName: "Palace Studios"
 companyIndustry: Fitness
 companyLocation: "Hong Kong"

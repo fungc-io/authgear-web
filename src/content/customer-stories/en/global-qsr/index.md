@@ -1,6 +1,7 @@
 ---
 title: "Global QSR Streamlines Frontline Login with Authgear"
 excerpt: "See how a top global fast‑food brand used Authgear to enable SSO, 2FA, and biometric login—meeting strict security mandates while reducing friction and IT support for thousands of frontline employees."
+metaDescription: "See how a top global fast-food brand rolled out SSO, 2FA and biometric login for thousands of frontline staff while meeting strict security mandates."
 customerName: "Global Quick-Service Restaurant"
 companyIndustry: "Global food & beverage (QSR)"
 coverImage: ./cover.webp

@@ -1,7 +1,7 @@
 export const uuidV7 = {
-  metaTitle: 'UUID v7 / UUIDv7 Generator & Timestamp Extractor — Free Online Tool (RFC 9562)',
+  metaTitle: 'UUID v7 Generator & Timestamp Extractor (RFC 9562)',
   metaDescription:
-    'Free online UUID v7 (UUIDv7) generator and timestamp extractor. Generate, inspect, and copy time-ordered UUIDs in your browser, decode the embedded Unix timestamp, and batch-generate up to 10 IDs. Standardised in RFC 9562.',
+    'Generate, inspect and copy UUID v7 (RFC 9562) IDs in your browser, extract the embedded timestamp, and batch-generate up to 10 at once. Free.',
   heroTitle: 'UUID v7 (UUIDv7) Generator & Timestamp Extractor — RFC 9562',
   heroDescription:
     'UUID v7 — also written UUIDv7 — is a 128-bit identifier standardised in RFC 9562 that embeds a millisecond Unix timestamp, so the IDs sort by creation time while staying globally unique. Use this free tool to generate UUIDv7 values, decode the timestamp from an existing one, and inspect every field — all in your browser, with nothing sent to a server.',
