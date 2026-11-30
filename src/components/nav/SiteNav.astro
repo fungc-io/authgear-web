@@ -148,7 +148,18 @@ const sideAlt = solutionsSideImage.alt[locale] ?? solutionsSideImage.alt['en'] ?
       </div>
       <div class="nav-menu-dropdown-column image">
         <a href={sideHref}>
-          <img src={solutionsSideImage.src} loading="eager" width={solutionsSideImage.width} alt={sideAlt} />
+          {/* Lazy: the panel is display:none (desktop) or a 0-height clipped box in the
+              mobile drawer until Solutions opens, so the browser defers this 70 KB
+              image until then instead of fetching it on every page view. */}
+          <img
+            src={solutionsSideImage.src}
+            loading="lazy"
+            decoding="async"
+            width={solutionsSideImage.width}
+            height={solutionsSideImage.height}
+            alt={sideAlt}
+            class="nav-solutions-side-image"
+          />
         </a>
       </div>
     </NavDropdown>
@@ -270,6 +281,12 @@ const sideAlt = solutionsSideImage.alt[locale] ?? solutionsSideImage.alt['en'] ?
 </div>
 
 <style is:global>
+  /* The side image carries width/height attributes so its box is reserved
+     before it loads; height:auto keeps the 810x600 ratio when max-width
+     shrinks it to the column. */
+  .nav-solutions-side-image {
+    height: auto;
+  }
   /* Mobile drawer: replaces Webflow's w-nav behavior. At >=992px the
      nav renders inline as today; at <=991px it collapses behind the
      hamburger and animates open on tap. `is:global` is needed because
