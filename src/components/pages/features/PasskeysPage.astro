@@ -40,6 +40,12 @@ const PASSKEYS_HOW_TO_IMAGES = [
   '/images/features-passkeys-howtocreate-03-01.webp',
   '/images/features-passkeys-howtocreate-04-01.webp',
 ] as const;
+// The raster how-to images ship 800/1080/1440 px variants (see scripts/svg-bitmaps-to-webp.mjs).
+const PASSKEYS_HOW_TO_SRCSETS = PASSKEYS_HOW_TO_IMAGES.map((src) =>
+  src.endsWith('.webp')
+    ? `${src.replace(/\.webp$/, '-p-800.webp')} 800w, ${src.replace(/\.webp$/, '-p-1080.webp')} 1080w, ${src} 1440w`
+    : undefined,
+);
 ---
 <section class="ds-hero-banner--gradient">
   <div class="ds-container ds-container--gradient-hero-shell">
@@ -178,6 +184,8 @@ const PASSKEYS_HOW_TO_IMAGES = [
       tabDescriptions={[t(locale, 'Passkeys.tab1Desc'), t(locale, 'Passkeys.tab2Desc'), t(locale, 'Passkeys.tab3Desc'), t(locale, 'Passkeys.tab4Desc')] as [string, string, string, string]}
       imageSources={PASSKEYS_HOW_TO_IMAGES as unknown as [string, string, string, string]}
       imageSize={{ width: 624, height: 624 }}
+      imageSrcsets={PASSKEYS_HOW_TO_SRCSETS}
+      imageSrcsetSizes="(max-width: 1023px) 100vw, 624px"
       ariaLabel={t(locale, 'Passkeys.passkeysHowToTabsAriaLabel')}
     />
   </div>

@@ -16,6 +16,9 @@ type Props = {
   ariaLabel?: string;
   /** CSS size of every image. Needed for raster (2x) images, which would otherwise render at their pixel size. */
   imageSize?: { width: number; height: number };
+  /** Optional `srcset` per tab (undefined for SVGs), with one `sizes` value for all of them. */
+  imageSrcsets?: readonly (string | undefined)[];
+  imageSrcsetSizes?: string;
 };
 
 export default function MfaOptionsTabs({
@@ -24,6 +27,8 @@ export default function MfaOptionsTabs({
   tabDescriptions,
   ariaLabel = 'MFA options',
   imageSize,
+  imageSrcsets,
+  imageSrcsetSizes,
 }: Props) {
   const [active, setActive] = useState(0);
 
@@ -63,7 +68,10 @@ export default function MfaOptionsTabs({
             aria-hidden={active !== i}
             className={`ds-mfa-options__panel${active === i ? ' ds-mfa-options__panel--active' : ''}`}
           >
-            <img loading={i === 0 ? 'eager' : 'lazy'} src={src} width={imageSize?.width} height={imageSize?.height} alt="" />
+            <img loading={i === 0 ? 'eager' : 'lazy'} src={src}
+              srcSet={imageSrcsets?.[i]}
+              sizes={imageSrcsets?.[i] ? imageSrcsetSizes : undefined}
+              width={imageSize?.width} height={imageSize?.height} alt="" />
           </div>
         ))}
       </div>

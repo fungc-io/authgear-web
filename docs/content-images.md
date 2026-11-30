@@ -1,6 +1,6 @@
 # Content collection images
 
-Guidelines for images under `src/content/` (blog posts, login gallery, customer stories, what's new).
+Guidelines for images under `src/content/` (blog posts, login gallery, customer stories, what's new). For format choice, `srcset` and markup rules that apply to every image, see [`images.md`](images.md).
 
 ## Format and size
 

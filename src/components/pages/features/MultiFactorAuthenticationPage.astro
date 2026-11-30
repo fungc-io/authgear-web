@@ -60,6 +60,8 @@ const { locale } = Astro.props;
       <div class="ds-split-row__media">
         <img
           src="/images/features-mfa-whatis-mfa.webp"
+          srcset="/images/features-mfa-whatis-mfa-p-800.webp 800w, /images/features-mfa-whatis-mfa-p-1080.webp 1080w, /images/features-mfa-whatis-mfa.webp 1440w"
+          sizes="(max-width: 1023px) 100vw, 624px"
           loading="lazy"
           width="624"
           height="468"

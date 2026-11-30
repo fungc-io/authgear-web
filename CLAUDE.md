@@ -54,6 +54,11 @@ None required for the contact form — submissions are handled by Netlify Forms 
 
 - **Blog posts**: `src/content/blog-posts/{locale}/{slug}/index.md`. See [`docs/blog-authoring.md`](docs/blog-authoring.md) for the full frontmatter reference, body conventions, FAQ handling, and SEO fields.
 - **Customer stories**, **login gallery**, **what's new**, **integrations**: same pattern under `src/content/{collection}/`. Schemas in `src/content/config.ts`.
+- **Images**: follow [`docs/images.md`](docs/images.md) for every image you add. Files in `public/images/` are sent to visitors byte for byte (no CDN resizing) and cached for a year, so:
+  - WebP for photos, screenshots and soft-shadow art. Real-vector SVG for logos and icons. Never an SVG that wraps a base64 bitmap. PNG/JPG only for OG/social images and favicons.
+  - Size the file to the largest CSS width it renders at × 2, checking tablet widths, where split rows go full width. Add `-p-800`/`-p-1080` variants with `srcset` + an accurate `sizes` for anything wider than ~800 px.
+  - Always set `width`/`height`. Use `loading="lazy"` below the fold and inside hidden menus/tabs.
+  - Give a changed file a new name rather than overwriting it.
 - Initial data for each collection was pulled from the live Webflow CMS via `scripts/webflow-to-markdown-*.mjs` one-shot scripts. Those scripts remain as an audit trail; they are not run on every build.
 
 ## Docs
@@ -62,6 +67,8 @@ None required for the contact form — submissions are handled by Netlify Forms 
 |---|---|
 | [`docs/ARCHITECTURE-ASTRO.md`](docs/ARCHITECTURE-ASTRO.md) | Full architecture overview — routing, rendering, SEO, i18n, deployment. Start here. |
 | [`docs/blog-authoring.md`](docs/blog-authoring.md) | Authoring a new blog post — frontmatter schema, body conventions, FAQ handling, SEO fields. |
+| [`docs/images.md`](docs/images.md) | Adding images — format per situation (WebP / SVG / PNG for OG), pixel sizing, `srcset` + `sizes`, lazy loading, cache-safe naming, encoding scripts. |
+| [`docs/content-images.md`](docs/content-images.md) | Per-collection size limits for `src/content/` images and the `zh-Hant` symlink rule. |
 | [`docs/tool-pages.md`](docs/tool-pages.md) | Adding or migrating a `/tools/<slug>` page — iframe-embedded vs self-hosted React island, CSS prefix-scoping script, Webflow collision resets, crypto-library guidance. |
 | [`docs/plausible-tagging-plan.md`](docs/plausible-tagging-plan.md) | Inventory of custom Plausible events and the naming convention they follow. |
 | [`docs/superpowers/specs/`](docs/superpowers/specs/) | Design specs for each Astro-migration slice (historical, useful when revisiting a migrated subsystem). |
