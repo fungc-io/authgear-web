@@ -2934,7 +2934,7 @@ figcaption {
 }
 
 .footer-form-section {
-  background-image: url('../images/form_bg_pc2x.jpg');
+  background-image: url('../images/form_bg_pc2x.webp');
   background-position: 50%;
   background-size: cover;
 }
@@ -7673,7 +7673,7 @@ figcaption {
   }
 
   .footer-form-section {
-    background-image: url('../images/form_bg_m2x.jpg');
+    background-image: url('../images/form_bg_m2x.webp');
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
