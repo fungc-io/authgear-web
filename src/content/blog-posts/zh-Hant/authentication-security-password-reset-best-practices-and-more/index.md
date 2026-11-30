@@ -127,7 +127,7 @@ faq:
 
 ### 不要忘記設定 Access Token 的有效期
 
-許多身份驗證系統中的一個關鍵監督是 Access Token 沒有過期時間。如果沒有定義的生命週期，受損的 Token 可以授予攻擊者對使用者帳號的無限期存取權限（[Token 端劫持](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html#token-sidejacking)）。
+許多身份驗證系統中的一個關鍵監督是 Access Token 沒有過期時間。如果沒有定義的生命週期，受損的 Token 可以授予攻擊者對使用者帳號的無限期存取權限（[Token 端劫持](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html)）。
 
 想像攻擊者獲得了有效的 Access Token。由於沒有過期時間，他們可以無限期地利用該 Token 進行惡意目的。這種情況比您想像的更常見 - 您的瀏覽器可能儲存多個 Access Token，為攻擊者提供了潛在的目標。
 

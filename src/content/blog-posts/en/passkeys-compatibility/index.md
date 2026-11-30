@@ -13,7 +13,7 @@ draft: false
 
 Apple previewed iOS 16, which was released in September 2022, during its developer conference. One fascinating feature of iOS 16 is Passkeys, which are digital credentials that can potentially eliminate passwords once and for all.
 
-Passkeys is a marketing term for “<a href="https://fidoalliance.org/multi-device-fido-credentials/" target="_blank">multi-device FIDO credentials</a>.” It allows users to create a credential (encryption key) on a device to sign up for a service, such as an e-commerce site. The encryption key is also backed up to the user’s Google Account or Apple ID to be used on another device.
+Passkeys is a marketing term for “<a href="https://fidoalliance.org/passkeys/" target="_blank">multi-device FIDO credentials</a>.” It allows users to create a credential (encryption key) on a device to sign up for a service, such as an e-commerce site. The encryption key is also backed up to the user’s Google Account or Apple ID to be used on another device.
 
 It is very similar to how one would use password managers today to securely sign up and log in to a website, which is far more secure as the server only has a public key instead of a password.
 

@@ -390,7 +390,7 @@ function verifyTOTPSecure(secret, code, userId, {
 
 💡 **Production note:** Replace the in-memory `Set` and `Map` with Redis so state persists across server restarts and works in multi-instance deployments. Set a TTL on used codes of ~60 seconds (2 time steps) to keep memory usage bounded.
 
-Don't want to implement this from scratch? [Authgear]() handles TOTP enrollment, verification, replay protection, and rate limiting out of the box. [See how Authgear implements TOTP](https://docs.authgear.com/concepts/authenticator-and-identity/totp).
+Don't want to implement this from scratch? [Authgear](/) handles TOTP enrollment, verification, replay protection, and rate limiting out of the box. [See how Authgear implements TOTP](https://docs.authgear.com/authentication-and-access/authentication/enable-two-factor-authentication-2fa).
 
 ## Bonus Checklist: Quick Fix for "Invalid TOTP Code"
 

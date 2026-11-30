@@ -390,7 +390,7 @@ function verifyTOTPSecure(secret, code, userId, {
 
 💡 **正式環境提醒：** 以 Redis 取代記憶體內 `Set` 與 `Map`，才能跨重啟與多實例持久化。對已使用碼設約 60 秒 TTL（2 個時間步進）可控制記憶體使用。
 
-不想從零做？[Authgear](/zh-Hant) 已內建 TOTP 註冊、驗證、重放保護與限速。可參考 [Authgear 如何實作 TOTP](https://docs.authgear.com/concepts/authenticator-and-identity/totp)。
+不想從零做？[Authgear](/zh-hant/) 已內建 TOTP 註冊、驗證、重放保護與限速。可參考 [Authgear 如何實作 TOTP](https://docs.authgear.com/authentication-and-access/authentication/enable-two-factor-authentication-2fa)。
 
 ## 加碼清單：快速排查「Invalid TOTP Code」
 

@@ -52,7 +52,7 @@ Before iOS 16, the <a href="https://www.w3.org/TR/webauthn-2/#enum-attachment" t
 ![](./figure-2.webp)
 <!--/FIGURE-->
 
-With Passkeys support on iOS16, Safari creates <a href="https://fidoalliance.org/multi-device-fido-credentials/#faq" target="_blank">multi-device FIDO credentials</a> stored in iCloud Keychain. Multi-device FIDO credentials are also known as **Passkeys**. The passkeys are still considered to have <a href="https://www.w3.org/TR/webauthn-2/#enum-attachment" target="_blank">platform attachment</a>s, but these passkeys are synced across the end-user devices. Therefore, the passkeys are available on all devices the end-user owns and will not be cleared with the browsing history. This characteristic is also the key point of making passkeys usable among consumers.
+With Passkeys support on iOS16, Safari creates <a href="https://fidoalliance.org/passkeys/" target="_blank">multi-device FIDO credentials</a> stored in iCloud Keychain. Multi-device FIDO credentials are also known as **Passkeys**. The passkeys are still considered to have <a href="https://www.w3.org/TR/webauthn-2/#enum-attachment" target="_blank">platform attachment</a>s, but these passkeys are synced across the end-user devices. Therefore, the passkeys are available on all devices the end-user owns and will not be cleared with the browsing history. This characteristic is also the key point of making passkeys usable among consumers.
 
 <!--FIGURE-->
 ![](./figure-3.webp)

@@ -52,7 +52,7 @@ draft: false
 ![](./figure-2.webp)
 <!--/FIGURE-->
 
-借助 iOS16 上的密鑰支持，Safari 創建了 <a href="https://fidoalliance.org/multi-device-fido-credentials/#faq" target="_blank">多裝置 FIDO 憑證</a> 儲存在 iCloud 鑰匙圈中。多裝置 FIDO 憑證也稱為 **金鑰**。密鑰仍然被認為具有 <a href="https://www.w3.org/TR/webauthn-2/#enum-attachment" target="_blank">平台附件</a>s，但這些金鑰在最終用戶設備之間同步。因此，通行密鑰在最終用戶擁有的所有設備上都可用，並且不會隨瀏覽歷史記錄一起清除。這項特性也是讓通行密鑰可供消費者使用的關鍵點。
+借助 iOS16 上的密鑰支持，Safari 創建了 <a href="https://fidoalliance.org/passkeys/" target="_blank">多裝置 FIDO 憑證</a> 儲存在 iCloud 鑰匙圈中。多裝置 FIDO 憑證也稱為 **金鑰**。密鑰仍然被認為具有 <a href="https://www.w3.org/TR/webauthn-2/#enum-attachment" target="_blank">平台附件</a>s，但這些金鑰在最終用戶設備之間同步。因此，通行密鑰在最終用戶擁有的所有設備上都可用，並且不會隨瀏覽歷史記錄一起清除。這項特性也是讓通行密鑰可供消費者使用的關鍵點。
 
 <!--FIGURE-->
 ![](./figure-3.webp)

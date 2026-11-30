@@ -35,7 +35,7 @@ draft: false
 
 隨後，歐洲法院於 2014 年確認了刪除權。自此，搜尋引擎允許用戶對其數位足跡擁有更多控制權。其他利益相關方也相應調整。例如，Apple 宣布，所有允許用戶建立帳號的應用程式也應允許其在應用程式內發起帳號刪除請求。此要求原定於 2022 年 1 月 31 日生效，但為讓開發者有更充裕的準備時間，延期至 2022 年 6 月 30 日。
 
-如前所述，資料控制者必須在滿足特定條件時才需遵循<a href="https://ico.org.uk/your-data-matters/your-right-to-get-your-data-deleted/#:~:text=The%20right%20to%20get%20your%20data%20deleted%20is%20also%20known,'right%20to%20be%20forgotten'." target="_blank">刪除權</a>。根據 GDPR，資料主體在以下情況下有權行使此權利：
+如前所述，資料控制者必須在滿足特定條件時才需遵循<a href="https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/#:~:text=The%20right%20to%20get%20your%20data%20deleted%20is%20also%20known,'right%20to%20be%20forgotten'." target="_blank">刪除權</a>。根據 GDPR，資料主體在以下情況下有權行使此權利：
 
 - 個人資料不再符合其收集或處理時的目的
 - 資料主體撤回同意，且沒有其他合法處理依據

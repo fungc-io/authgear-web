@@ -13,7 +13,7 @@ draft: false
 
 Apple 在開發者大會上預覽了 2022 年 9 月推出的 iOS 16。iOS 16 其中一項引人矚目的功能是 **Passkeys（通行密鑰）**：這類數位憑證有機會從根本取代傳統密碼。
 
-Passkeys 是「<a href="https://fidoalliance.org/multi-device-fido-credentials/" target="_blank">multi-device FIDO credentials（多重裝置 FIDO 憑證）</a>」的行銷名稱。使用者可在裝置上建立憑證（加密金鑰）以註冊服務（例如電商網站），金鑰也會備份到使用者的 Google 帳戶或 Apple ID，以便在其他裝置上使用。
+Passkeys 是「<a href="https://fidoalliance.org/passkeys/" target="_blank">multi-device FIDO credentials（多重裝置 FIDO 憑證）</a>」的行銷名稱。使用者可在裝置上建立憑證（加密金鑰）以註冊服務（例如電商網站），金鑰也會備份到使用者的 Google 帳戶或 Apple ID，以便在其他裝置上使用。
 
 這與今日透過密碼管理員安全註冊、登入網站的概念非常接近，但安全性更高：伺服器端只保存公開金鑰，而不是密碼。
 

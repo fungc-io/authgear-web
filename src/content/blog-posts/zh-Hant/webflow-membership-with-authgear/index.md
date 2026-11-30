@@ -24,8 +24,6 @@ draft: false
 - 於受保護區塊顯示標準與自訂使用者資訊。
 - 建立並管理僅限已登入使用者可見的內容。
 
-你可以在[這裡](https://authgear-webflow.webflow.io/)查看本教學的成品，也可以在[這裡](https://webflow.com/made-in-webflow/website/authgear-webflow)複製 Webflow 專案。
-
 ### 先備條件
 
 - 一個可用的 **Authgear 帳號**。若尚未註冊，可前往[免費註冊](https://portal.authgear.com/)。

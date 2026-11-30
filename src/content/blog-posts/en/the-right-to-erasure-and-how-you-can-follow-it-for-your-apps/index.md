@@ -35,7 +35,7 @@ The General Data Protection Regulation is a body whose mandate is to govern how 
 
 Consequently, the European Court of Justice acknowledged the right to erasure in 2014. Ever since, search engines have allowed users to take more control over their digital footprint. Other stakeholders have also adjusted accordingly. For instance, Apple announced that all apps allowing users to create accounts should also allow them to initiate account deletion within the applications. This requirement was initially scheduled to be effective on January 31, 2022, but was extended to June 30, 2022 for developers to better prepare for it.
 
-As we mentioned earlier, some conditions must be met for the data controller to comply with the <a href="https://ico.org.uk/your-data-matters/your-right-to-get-your-data-deleted/#:~:text=The%20right%20to%20get%20your%20data%20deleted%20is%20also%20known,'right%20to%20be%20forgotten'." target="_blank">right to erasure</a>. Under GDPR, a data subject is entitled to this right if:
+As we mentioned earlier, some conditions must be met for the data controller to comply with the <a href="https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/#:~:text=The%20right%20to%20get%20your%20data%20deleted%20is%20also%20known,'right%20to%20be%20forgotten'." target="_blank">right to erasure</a>. Under GDPR, a data subject is entitled to this right if:
 
 - The personal data no longer serves the purpose for which it was collected or processed
 - The data subject withdraws their consent, and there is no other ground for lawful processing

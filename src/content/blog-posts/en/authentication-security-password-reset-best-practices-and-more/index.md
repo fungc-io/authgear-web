@@ -127,7 +127,7 @@ According to [NIST’s latest password guidelines](https://pages.nist.gov/800-63
 
 ### Don't Forget to Set an Expiration on Access Tokens
 
-A critical oversight in many authentication systems is the lack of expiration for access tokens. Without a defined lifespan, a compromised token can grant an attacker indefinite access to a user's account ([token side hijacking](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html#token-sidejacking)).
+A critical oversight in many authentication systems is the lack of expiration for access tokens. Without a defined lifespan, a compromised token can grant an attacker indefinite access to a user's account ([token side hijacking](https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html)).
 
 Imagine an attacker gaining possession of a valid access token. With no expiration, they have an unlimited window to exploit that token for malicious purposes. This scenario is more common than you might think – your browser likely stores multiple access tokens, presenting potential targets for attackers.
 

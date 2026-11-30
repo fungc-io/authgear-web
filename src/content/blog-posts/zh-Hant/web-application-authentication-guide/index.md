@@ -350,7 +350,7 @@ authgear
 
 <p>別忘了首先匯入 <span class="inline-code">authgear</span>：</p>
 <p><span>import authgear from '@authgear/web';</span></p>
-<p>在上面的代碼中，我們每次頁面加載時都調用 <span class="inline-code">configure</span> 方法。configure 方法接收一個 <a class="inline-code" href="https://authgear.github.io/authgear-sdk-js/docs/web/interfaces/ConfigureOptions/#endpoint" target="_blank">endpoint</a>（您可以在 Authgear 管理員入口網站中看到的預設域名，格式如：<span class="inline-code">https://yourapp.authgear-apps.com</span>）。我們還需提供應用程式的 <a class="inline-code" href="https://authgear.github.io/authgear-sdk-js/docs/web/interfaces/ConfigureOptions/#endpoint" target="_blank">clientID</a> 和 <a href="https://authgear.github.io/authgear-sdk-js/docs/web/interfaces/ConfigureOptions/#sessiontype" class="inline-code">sessionType</a>，後者可以是 <span class="inline-code">"refresh_token"</span>，如果您使用基於 Cookie 的身份驗證，則可以是 <span class="inline-code">"cookie"</span>。</p>
+<p>在上面的代碼中，我們每次頁面加載時都調用 <span class="inline-code">configure</span> 方法。configure 方法接收一個 <a class="inline-code" href="https://authgear.github.io/authgear-sdk-js/docs/web/classes/WebContainer/" target="_blank">endpoint</a>（您可以在 Authgear 管理員入口網站中看到的預設域名，格式如：<span class="inline-code">https://yourapp.authgear-apps.com</span>）。我們還需提供應用程式的 <a class="inline-code" href="https://authgear.github.io/authgear-sdk-js/docs/web/classes/WebContainer/" target="_blank">clientID</a> 和 <a href="https://authgear.github.io/authgear-sdk-js/docs/web/classes/WebContainer/" class="inline-code">sessionType</a>，後者可以是 <span class="inline-code">"refresh_token"</span>，如果您使用基於 Cookie 的身份驗證，則可以是 <span class="inline-code">"cookie"</span>。</p>
 
 接下來，我們使用 .then() 方法進一步處理我們的配置，在其中可以添加成功或失敗配置的代碼。
 
