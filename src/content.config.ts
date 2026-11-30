@@ -8,6 +8,10 @@ const customerStories = defineCollection({
     z.object({
       title: z.string(),
       excerpt: z.string(),
+      // Search-result title and description, when the on-page title or excerpt
+      // is too long for one. Fall back to title and excerpt.
+      metaTitle: z.string().optional(),
+      metaDescription: z.string().optional(),
       companyIndustry: z.string().optional(),
       companyLocation: z.string().optional(),
       companyLogo: image().optional(),
