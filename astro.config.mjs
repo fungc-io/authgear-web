@@ -24,8 +24,10 @@ export default defineConfig({
       // All legacy redirects now live in public/_redirects, so they aren't
       // prerendered and will never appear in the sitemap to begin with.
       // /help-desk/ is an orphan page linked only from the portal — it is
-      // served `noindex`, so keep it out of the sitemap too.
-      filter: (page) => !page.includes('/en/') && !page.includes('/help-desk/'),
+      // served `noindex`, so keep it out of the sitemap too. Same for
+      // /once/license/, a legal page linked from the Authgear Once product.
+      filter: (page) =>
+        !page.includes('/en/') && !page.includes('/help-desk/') && !page.includes('/once/license/'),
     }),
   ],
   vite: { plugins: [tailwindcss()] },
