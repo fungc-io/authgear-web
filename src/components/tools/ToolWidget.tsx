@@ -127,19 +127,19 @@ export default function ToolWidget({ locale, src, iframeTitle, height, policy, i
               ) : (
                 <a href="/" target="_blank" className="tools-banner w-inline-block plausible-event-name--tool-banner-click">
                   <img
-                    src="/images/banner2x.png"
+                    src="/images/banner2x.webp"
                     loading="lazy"
                     width="1280"
                     sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
                     alt=""
-                    srcSet="/images/banner2x-p-500.png 500w, /images/banner2x-p-800.png 800w, /images/banner2x-p-1080.png 1080w, /images/banner2x-p-1600.png 1600w, /images/banner2x-p-2000.png 2000w, /images/banner2x.png 2560w"
+                    srcSet="/images/banner2x-p-500.webp 500w, /images/banner2x-p-800.webp 800w, /images/banner2x-p-1080.webp 1080w, /images/banner2x-p-1600.webp 1600w, /images/banner2x-p-2000.webp 2000w, /images/banner2x.webp 2560w"
                     className="image-100"
                   />
                   <img
-                    src="/images/banner_m2x.png"
+                    src="/images/banner_m2x.webp"
                     loading="lazy"
                     sizes="100vw"
-                    srcSet="/images/banner_m2x-p-500.png 500w, /images/banner_m2x.png 670w"
+                    srcSet="/images/banner_m2x-p-500.webp 500w, /images/banner_m2x.webp 670w"
                     alt=""
                     className="image-100 mobile"
                   />
