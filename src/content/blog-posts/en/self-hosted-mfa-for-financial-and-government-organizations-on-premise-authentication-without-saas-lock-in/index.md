@@ -6,7 +6,7 @@ coverImage: ./cover.webp
 category: industry
 featured: false
 readTime: 6
-metaTitle: "Auth0 Alternatives for Frontline Workforce Authentication"
+metaTitle: "Self-Hosted MFA for Financial and Government Organizations"
 metaDescription: "Compare the leading open-source MFA solutions for enterprise internal applications. Discover self-hosted authentication platforms that support modern MFA for financial institutions, government organizations, and businesses."
 publishedAt: 2026-03-13T13:48:18.471Z
 updatedAt: 2026-03-13T17:55:26.691Z

@@ -4,8 +4,8 @@ excerpt: "Accelerate your strategic passwordless transition by comparing leading
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Top Open-Source Amazon Cognito Alternatives in 2026: Secure & Self-Hosted Options"
-metaDescription: "Explore the best open-source Amazon Cognito alternatives in 2026. Compare features, deployment models, security, and use cases to choose the right identity solution for your team."
+metaTitle: "Open-Source WebAuthn and Passkeys: Authgear vs Keycloak"
+metaDescription: "Compare open-source WebAuthn and FIDO2 platforms for passkey-first apps. See how Authgear and Keycloak handle passkeys, deployment, and security."
 publishedAt: 2026-03-13T13:54:49.400Z
 updatedAt: 2026-03-13T17:55:43.120Z
 draft: false
