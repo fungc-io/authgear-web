@@ -46,6 +46,22 @@ const CLOUD_ACT_POST: Record<string, string> = {
   'zh-Hant': '/post/uk-data-sovereignty-login-identity/',
 };
 
+// The digital-sovereignty guide written for each market. They are separate
+// articles, not translations, so each slug is in its own language.
+const SOVEREIGNTY_GUIDE: Record<string, string> = {
+  de: '/de/post/digitale-souveraenitaet-login-identity-provider/',
+  fr: '/fr/post/souverainete-numerique-authentification/',
+};
+
+// Listed on the English page only: the Dutch guide has no other page in its
+// language to link from, and this gives the French and German guides a link
+// from a strong page too.
+const MARKET_GUIDES = [
+  { lang: 'de', language: 'Deutsch', title: 'Digitale Souveränität beim Login', href: SOVEREIGNTY_GUIDE.de },
+  { lang: 'fr', language: 'Français', title: 'Souveraineté numérique et authentification', href: SOVEREIGNTY_GUIDE.fr },
+  { lang: 'nl', language: 'Nederlands', title: 'Digitale soevereiniteit en inloggen', href: '/nl/post/digitale-soevereiniteit-inloggen/' },
+];
+
 // Certification and licence names stay in English in every locale.
 const trustSignals = ['Apache-2.0', 'ISO 27001', 'SOC 2 Type II'];
 
@@ -152,7 +168,12 @@ const taiwanFaq: { q: string; answer: FaqSegment[] }[] = [
 
 const defaultFaq: { q: string; answer: FaqSegment[] }[] = [
   { q: T('faq1Q'), answer: [T('faq1A')] },
-  { q: T('faq2Q'), answer: [T('faq2A')] },
+  {
+    q: T('faq2Q'),
+    answer: SOVEREIGNTY_GUIDE[locale]
+      ? [T('faq2A'), ' ', { text: T('faq2ALink'), href: SOVEREIGNTY_GUIDE[locale] }]
+      : [T('faq2A')],
+  },
   {
     q: T('faq3Q'),
     answer: [
@@ -457,6 +478,18 @@ const faqLd = {
               href="/sovereignty-self-check/"
               class="dsov-link plausible-event-name--self-check-click plausible-event-location--data-sovereignty"
             >take the 2-minute self-check</a> first.
+          </p>
+        )}
+        {locale === 'en' && (
+          <p class="dsov-faq__more">
+            <strong>Guides for European markets:</strong>{' '}
+            {MARKET_GUIDES.map((guide, i) => (
+              <Fragment>
+                {i > 0 && ' · '}
+                <a href={guide.href} hreflang={guide.lang} lang={guide.lang} class="dsov-link">{guide.title}</a>{' '}
+                ({guide.language})
+              </Fragment>
+            ))}
           </p>
         )}
       </div>

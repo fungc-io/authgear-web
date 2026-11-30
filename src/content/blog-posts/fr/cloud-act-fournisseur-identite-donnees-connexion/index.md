@@ -99,6 +99,8 @@ Les questions à poser à tout fournisseur :
 - Comment traitez-vous les demandes des autorités, et nous en informez-vous ?
 - Pouvons-nous exporter tous les utilisateurs, empreintes de mots de passe comprises, si nous partons ?
 
+Pour une vue d'ensemble qui dépasse le CLOUD Act, consultez notre [guide de la souveraineté numérique pour l'authentification](/fr/post/souverainete-numerique-authentification/).
+
 ## Et Authgear dans tout ça ?
 
 Authgear est développé par une société britannique. Le Royaume-Uni n'est pas les États-Unis, mais il existe un [accord Royaume-Uni–États-Unis sur l'accès aux données](https://www.gov.uk/government/publications/uk-us-data-access-agreement-factsheet/policy-factsheet-on-the-uk-us-data-access-agreement). Il ne vise que la criminalité grave, et son article 4 interdit aux injonctions américaines de cibler des personnes situées au Royaume-Uni. Les utilisateurs situés dans l'UE ne bénéficient pas de cette clause. Un siège britannique ne suffit donc pas, à lui seul, à répondre au CLOUD Act.

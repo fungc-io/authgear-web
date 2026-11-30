@@ -327,6 +327,7 @@
     "faq1A": "Au Royaume-Uni. Authgear est développé et détenu par une entreprise britannique.",
     "faq2Q": "Quelle est la différence entre résidence des données et souveraineté des données ?",
     "faq2A": "La résidence des données désigne l'endroit où les données sont stockées. La souveraineté des données demande en plus qui exploite le système et quel droit s'applique à cette entreprise. Le centre de données d'une entreprise américaine en Europe vous apporte la résidence, pas la souveraineté.",
+    "faq2ALink": "Lire notre guide sur la souveraineté numérique et l'authentification",
     "faq3Q": "Le CLOUD Act américain s'applique-t-il aux données de mes utilisateurs ?",
     "faq3APre": "Cela dépend de qui détient les données. Si vous auto-hébergez Authgear chez un fournisseur britannique ou européen, ou si vous y exploitez un cloud privé, aucune entreprise américaine ne détient les données de vos utilisateurs. ",
     "faq3ALink": "En savoir plus sur le CLOUD Act",

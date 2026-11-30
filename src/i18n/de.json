@@ -327,6 +327,7 @@
     "faq1A": "In Großbritannien. Authgear wird von einem britischen Unternehmen entwickelt und betrieben.",
     "faq2Q": "Was ist der Unterschied zwischen Datenresidenz und Datensouveränität?",
     "faq2A": "Datenresidenz beschreibt, wo die Daten gespeichert sind. Datensouveränität fragt zusätzlich, wer das System betreibt und welches Recht für dieses Unternehmen gilt. Das Rechenzentrum eines US-Unternehmens in Europa bringt Ihnen Residenz, aber keine Souveränität.",
+    "faq2ALink": "Unser Leitfaden zur digitalen Souveränität beim Login",
     "faq3Q": "Gilt der US CLOUD Act für die Daten meiner Nutzer?",
     "faq3APre": "Das hängt davon ab, wer die Daten hält. Wenn Sie Authgear selbst bei einem britischen oder EU-Anbieter hosten oder dort eine Private Cloud betreiben, hält kein US-Unternehmen die Daten Ihrer Nutzer. ",
     "faq3ALink": "Mehr zum CLOUD Act",
