@@ -93,6 +93,15 @@
 /features/biometric-login                                                           /features/biometric-authentication/                                                                                     301
 /zh-hant/features/biometric-login                                                   /zh-hant/features/biometric-authentication/                                                                             301
 
+# Mistyped or retired URLs that other sites link to (Ahrefs broken backlinks,
+# 2026-12): send them to the live page so the links count again.
+/post/what-is-role-based-accesscontrol-rbac-benefits-comparisons-and-best-practices  /post/what-is-role-based-access-control-rbac-benefits-comparisons-and-best-practices/                              301
+/post/what-is-broken-access-control-vulnerability-and-                              /post/what-is-broken-access-control-vulnerability-and-how-to-prevent-it/                                               301
+/post/web-applicationauthentication-guide                                           /post/web-application-authentication-guide/                                                                             301
+/tools/jwt-debugger                                                                 /tools/jwt-jwe-debugger/                                                                                                301
+/privacy-policy                                                                     /data-privacy/                                                                                                          301
+/signup                                                                             https://portal.authgear.com/                                                                                            301
+
 # Pages that exist only in English: redirect /zh-hant/* to the English route so
 # the BaseLayout-emitted zh-Hant hreflang alternate resolves rather than 404s.
 /zh-hant/once/license                                                               /once/license/                                                                                                          301
