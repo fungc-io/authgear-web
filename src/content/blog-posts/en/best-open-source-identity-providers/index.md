@@ -1,9 +1,10 @@
 ---
 title: "Best Open Source Identity Providers (CIAM and SSO) in 2026"
+h1: "Best Open Source SSO and Identity Providers in 2026"
 excerpt: "A fair comparison of eight open source identity providers for single sign-on and customer login in 2026: Keycloak, Authgear, Authentik, Zitadel, Ory, Authelia, SuperTokens and Logto. Licences, protocols, passkeys, hosting and who each one suits."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
-metaTitle: "Best Open Source Identity Providers for SSO & CIAM (2026)"
+metaTitle: "Open Source SSO: 8 Identity Providers Compared (2026)"
 metaDescription: "Compare 8 open source identity providers for SSO and CIAM: Keycloak, Authgear, Authentik, Zitadel, Ory and more. Licences, passkeys, SAML and self-hosting."
 category: industry
 readTime: 13
@@ -21,6 +22,8 @@ faq:
     a: "Yes. Every provider here runs on your own servers, usually with Docker or Kubernetes and a PostgreSQL database. Self-hosting gives you control over where user data lives, but you take on patching, backups, scaling and on-call."
   - q: "What is the difference between open source CIAM and IAM?"
     a: "IAM, or workforce identity, manages employees signing in to internal tools, usually backed by a corporate directory. CIAM, customer identity and access management, manages customers signing up to your own product, so self-service registration, social login, passkeys, branding and scale matter more. Some open source tools cover both; most lean one way."
+  - q: "What is the best open source SSO?"
+    a: "Keycloak is the most widely used open-source SSO server. Authentik and Authelia suit smaller self-hosted setups. For customer-facing apps that need passkeys and OTP without extensions, Authgear. All of them support OIDC; most also support SAML."
 ---
 
 > **tl;dr:** Keycloak is still the default for workforce SSO. For customer login (CIAM), Authgear, Zitadel and Logto give you a ready-made login UI, while Ory and SuperTokens suit teams that build their own. Check the licence: they range from MIT and Apache-2.0 to MPL-2.0 and AGPL-3.0.
@@ -301,7 +304,7 @@ Work through these questions in order.
 
 - [Authentik vs Keycloak: self-hosted SSO compared](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik)
 - [Authgear as a Keycloak alternative](/compare/keycloak-alternative)
-- [Top open source Auth0 alternatives](/post/top-open-source-auth0-alternatives)
+- [Auth0 alternatives: five open source options compared](/post/top-open-source-auth0-alternatives)
 
 ## Frequently Asked Questions
 
@@ -328,3 +331,7 @@ Yes. Every provider here runs on your own servers, usually with Docker or Kubern
 ### What is the difference between open source CIAM and IAM?
 
 IAM, or workforce identity, manages employees signing in to internal tools, usually backed by a corporate directory. CIAM, customer identity and access management, manages customers signing up to your own product, so self-service registration, social login, passkeys, branding and scale matter more. Some open source tools cover both; most lean one way.
+
+### What is the best open source SSO?
+
+Keycloak is the most widely used open-source SSO server. Authentik and Authelia suit smaller self-hosted setups. For customer-facing apps that need passkeys and OTP without extensions, Authgear. All of them support OIDC; most also support SAML.

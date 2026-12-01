@@ -1,5 +1,6 @@
 ---
 title: "Managed Keycloak vs a Private Cloud: What You Actually Get"
+h1: "Managed Keycloak Hosting: Your Options Compared (2026)"
 excerpt: "The Keycloak project doesn't run a cloud service. Here is what you get from each route instead: running it yourself, a third-party Keycloak host, Red Hat build of Keycloak, or a vendor-run private cloud, compared on upgrades, support, region and exit."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
@@ -21,9 +22,13 @@ faq:
     a: "Usually, yes. Keycloak can export realms, clients and users to JSON files, and the hosts we checked describe exports or self-hosting as a way out. Plan for custom themes and extensions, which you will need to bring with you and test on your new setup."
   - q: "What is the difference between managed Keycloak and a private cloud?"
     a: "Managed Keycloak is usually a hosted instance of Keycloak run by a company that didn't build it. A private cloud is a dedicated deployment that the vendor of the product runs for you in a region you choose, so the people who operate it also write the code."
+  - q: "What is the best managed Keycloak hosting provider?"
+    a: "It depends on your region, support needs and budget. Skycloak, Cloud-IAM and Phase Two all host Keycloak and offer EU hosting. Check each one for the region you need, upgrade policy, support hours and how you export your data if you leave."
+  - q: "How much does managed Keycloak cost?"
+    a: "Third-party hosts price by monthly plan. Compare the plan price with what self-hosting costs you, counting your team's time for upgrades and on-call, not only servers. Our Keycloak pricing guide has a cost model you can fill in."
 ---
 
-> **tl;dr:** The Keycloak project doesn't run a cloud. You can run Keycloak yourself, pay a third party to host it, buy Red Hat's supported build and run it yourself, or choose a different product whose own team runs a private cloud for you. The right answer depends on who you want doing upgrades, who you call when login breaks, and where your data has to live.
+> **Short answer:** There's no official managed Keycloak. You can host it yourself, pay a third-party Keycloak host such as Skycloak, Cloud-IAM or Phase Two, or buy Red Hat's build of Keycloak and run it with Red Hat support. Or choose a different open-source product whose own team runs a private cloud for you.
 
 Search for "Keycloak cloud" and you'll find plenty of companies offering to host it. What you won't find is a hosted service from the Keycloak project itself. Keycloak is a [Cloud Native Computing Foundation incubation project](https://www.keycloak.org/), and like most CNCF projects it ships software, not a service.
 
@@ -86,6 +91,18 @@ A company runs Keycloak for you on its infrastructure. You get an admin console 
 Sources: [cloud-iam.com](https://www.cloud-iam.com/), [phasetwo.io](https://phasetwo.io/) and [its hosting plans](https://phasetwo.io/pricing/hosting/), [skycloak.io](https://skycloak.io/), checked 23 October 2026.
 
 Phase Two also stands out for publishing its own [open source Keycloak extensions](https://phasetwo.io/), such as organisations, magic links and webhooks, which it includes in every deployment.
+
+### What the hosts charge
+
+Public entry prices, checked on 23 October 2026:
+
+| Provider | What it sells | Lowest published paid plan |
+|---|---|---|
+| [Cloud-IAM](https://www.cloud-iam.com/pricing/) | Managed Keycloak, hosted in Europe | Starter, from €225 a month |
+| [Phase Two](https://phasetwo.io/pricing/hosting/) | Keycloak hosting, plus enterprise support for self-hosted Keycloak | Starter, $149 a month |
+| [Skycloak](https://skycloak.io/pricing/) | Managed Keycloak | Developer, $29 a month |
+
+Entry plans differ a lot in what they include, especially uptime SLAs, support response times and whether custom themes and extensions are allowed. Higher plans add those, and prices rise steeply with them. Compare like with like, and check the pricing pages, since they change.
 
 **What you get:**
 
@@ -207,3 +224,11 @@ Usually, yes. Keycloak can export realms, clients and users to JSON files, and t
 ### What is the difference between managed Keycloak and a private cloud?
 
 Managed Keycloak is usually a hosted instance of Keycloak run by a company that didn't build it. A private cloud is a dedicated deployment that the vendor of the product runs for you in a region you choose, so the people who operate it also write the code.
+
+### What is the best managed Keycloak hosting provider?
+
+It depends on your region, support needs and budget. Skycloak, Cloud-IAM and Phase Two all host Keycloak and offer EU hosting. Check each one for the region you need, upgrade policy, support hours and how you export your data if you leave.
+
+### How much does managed Keycloak cost?
+
+Third-party hosts price by monthly plan. Compare the plan price with what self-hosting costs you, counting your team's time for upgrades and on-call, not only servers. Our Keycloak pricing guide has a cost model you can fill in.

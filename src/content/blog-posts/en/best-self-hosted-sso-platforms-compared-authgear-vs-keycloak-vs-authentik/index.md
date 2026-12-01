@@ -25,6 +25,10 @@ faq:
     a: "Yes. You can import your Keycloak users with their passwords."
   - q: "Is self-hosted SSO better for GDPR and data sovereignty?"
     a: "Self-hosting lets you decide where user data is stored and who can reach it, which makes GDPR and data residency questions easier to answer. It doesn't make you compliant on its own. You still need the right agreements, security controls and processes."
+  - q: "What is the best self-hosted SSO?"
+    a: "For broad enterprise features and a large community, Keycloak. For a quicker start, a visual flow editor and LDAP, RADIUS or proxy support for older internal apps, Authentik. For customer login with passkeys and OTP built in, and the option to have it run for you, Authgear."
+  - q: "Keycloak vs Authentik: which is easier to get started with?"
+    a: "Authentik, for most teams: it has a quicker start and a visual flow editor. Keycloak suits larger organisations with existing LDAP or Active Directory, complex federation needs and a team comfortable with Java."
 ---
 
 Authentik and Keycloak are the two open-source identity providers most teams shortlist when they want single sign-on (SSO) on their own servers. Both are good. They suit different teams.
@@ -206,3 +210,11 @@ Yes. You can import your Keycloak users with their passwords.
 ### Is self-hosted SSO better for GDPR and data sovereignty?
 
 Self-hosting lets you decide where user data is stored and who can reach it, which makes GDPR and data residency questions easier to answer. It doesn't make you compliant on its own. You still need the right agreements, security controls and processes.
+
+### What is the best self-hosted SSO?
+
+For broad enterprise features and a large community, Keycloak. For a quicker start, a visual flow editor and LDAP, RADIUS or proxy support for older internal apps, Authentik. For customer login with passkeys and OTP built in, and the option to have it run for you, Authgear.
+
+### Keycloak vs Authentik: which is easier to get started with?
+
+Authentik, for most teams: it has a quicker start and a visual flow editor. Keycloak suits larger organisations with existing LDAP or Active Directory, complex federation needs and a team comfortable with Java.

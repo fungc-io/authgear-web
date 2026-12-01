@@ -3,8 +3,8 @@ title: "Keycloak Pricing: What It Really Costs to Run Keycloak"
 excerpt: "Keycloak is free to download, but not free to run. A simple cost model you can fill in, an illustrative worked example, and how support, Red Hat build of Keycloak, third-party hosting and a vendor-run private cloud change the numbers."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
-metaTitle: "Keycloak Pricing: What It Really Costs to Run Keycloak"
-metaDescription: "Is Keycloak free? The licence is, but running it isn't. A fill-in cost model covering infrastructure, upgrades, themes, on-call, support and hosting options."
+metaTitle: "Keycloak Pricing 2026: Free Licence, Real Running Cost"
+metaDescription: "Keycloak is free under Apache-2.0 with no paid tier. What you pay for is running it: servers, upgrades, on-call and support. Fill-in cost model inside."
 category: industry
 readTime: 9
 draft: false
@@ -21,9 +21,13 @@ faq:
     a: "It can be, once you count your team's time. A hosting plan replaces infrastructure work, upgrades and much of the on-call burden. You still maintain your own themes and extensions, so compare the plan price against the people cost it removes, not against server costs alone."
   - q: "What is the cheapest way to run Keycloak?"
     a: "Self-hosting with stock themes, few or no custom extensions, and staying close to the latest release. Every custom theme and extension adds work at each upgrade, and falling several versions behind makes the next upgrade bigger and riskier."
+  - q: "What licence does Keycloak use?"
+    a: "The Apache License 2.0. You can use Keycloak commercially, change it and run it without paying a licence fee, and you don't have to publish your changes."
+  - q: "Is Keycloak free for commercial use?"
+    a: "Yes. Apache-2.0 allows commercial use at no cost. Paid options exist only for support and hosting: Red Hat's build of Keycloak as part of its subscriptions, or third-party hosts."
 ---
 
-> **tl;dr:** Keycloak's licence is free (Apache-2.0). The cost of Keycloak is running it: infrastructure, upgrades, theme and extension upkeep, on-call cover and support. For most teams the people time is bigger than the server bill. Use the model below with your own numbers.
+> **Short answer:** Keycloak costs nothing to license. It's open source under Apache-2.0, with no paid tier and no per-user fee. What costs money is running it: servers and a database, engineering time for upgrades and custom themes, on-call cover, and paid support if you want it. The cost model below adds those up.
 
 "Keycloak pricing" is a slightly odd search, because Keycloak has no price list. It is open source, and there is no paid edition hiding the good features. But teams that run it in production know it isn't free. The cost has moved from a licence to your infrastructure and your engineers.
 
@@ -130,27 +134,9 @@ Red Hat sells a supported build of Keycloak with a published [life cycle](https:
 
 So Red Hat support reduces your risk but not your workload. If you already pay for OpenShift, you may be entitled already.
 
-### Third-party support and hosting
+### Third-party hosting or a private cloud
 
-Several companies host Keycloak for you or support your own deployment. Their public entry prices, checked on 23 October 2026:
-
-| Provider | What it sells | Lowest published paid plan |
-|---|---|---|
-| [Cloud-IAM](https://www.cloud-iam.com/pricing/) | Managed Keycloak, hosted in Europe | Starter, from €225 a month |
-| [Phase Two](https://phasetwo.io/pricing/hosting/) | Keycloak hosting, plus enterprise support for self-hosted Keycloak | Starter, $149 a month |
-| [Skycloak](https://skycloak.io/pricing/) | Managed Keycloak | Developer, $29 a month |
-
-Entry plans differ a lot in what they include, especially uptime SLAs, support response times and whether custom themes and extensions are allowed. Higher plans add those, and prices rise steeply with them. Compare like with like, and check the pricing pages, since they change.
-
-A hosting plan removes most of the infrastructure, upgrade and on-call lines from the model above. It doesn't remove theme and extension upkeep, because your custom code is still yours. For a fuller comparison of hosting routes, see [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud).
-
-## The other route: a vendor-run private cloud
-
-Some teams look at the model above and decide the expensive part isn't Keycloak's servers but the customisation they've built around it. For them, the question becomes whether a different product would need less of it.
-
-[Authgear](/compare/keycloak-alternative) is one such option. It is open source under Apache-2.0 and free to self-host, with every feature in the self-hosted version. Its login UI and modern login methods are built in, and login pages are customised with CSS and HTML rather than theme JARs. If you'd rather not run it at all, we run a private cloud for you in the region you choose, including the UK and the EU. Private cloud and Enterprise support for self-hosted deployments are priced by quote, so contact sales for numbers.
-
-Whatever you choose, compare total cost, not licence cost. A free licence with a quarter of an engineer attached can cost more than a contract, and the reverse is also true.
+Third-party hosts such as Cloud-IAM, Phase Two and Skycloak run Keycloak for you or support your own deployment, and the makers of some other open source products, Authgear included, run a private cloud for you instead. Our guide to [managed Keycloak hosting](/post/managed-keycloak-vs-private-cloud) compares their plans, prices and what each leaves with you.
 
 ## How to keep Keycloak costs down
 
@@ -164,7 +150,7 @@ If Keycloak is the right fit, these habits keep the bill small:
 
 ## Further reading
 
-- [Managed Keycloak vs a private cloud: what you actually get](/post/managed-keycloak-vs-private-cloud)
+- [Managed Keycloak hosting: your options compared](/post/managed-keycloak-vs-private-cloud)
 - [Authentik vs Keycloak: self-hosted SSO compared](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik)
 - Comparisons: [Keycloak vs Auth0](/post/keycloak-vs-auth0), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel)
 - [Best open source identity providers in 2026](/post/best-open-source-identity-providers)
@@ -195,3 +181,11 @@ It can be, once you count your team's time. A hosting plan replaces infrastructu
 ### What is the cheapest way to run Keycloak?
 
 Self-hosting with stock themes, few or no custom extensions, and staying close to the latest release. Every custom theme and extension adds work at each upgrade, and falling several versions behind makes the next upgrade bigger and riskier.
+
+### What licence does Keycloak use?
+
+The Apache License 2.0. You can use Keycloak commercially, change it and run it without paying a licence fee, and you don't have to publish your changes.
+
+### Is Keycloak free for commercial use?
+
+Yes. Apache-2.0 allows commercial use at no cost. Paid options exist only for support and hosting: Red Hat's build of Keycloak as part of its subscriptions, or third-party hosts.

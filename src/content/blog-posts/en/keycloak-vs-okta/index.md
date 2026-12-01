@@ -1,11 +1,12 @@
 ---
 title: "Keycloak vs Okta (and Authgear): Self-Hosted vs SaaS Identity"
+h1: "Keycloak vs Okta: Which Should You Choose in 2026?"
 excerpt: "Keycloak or Okta? A fair comparison of the open-source identity server you run yourself and the SaaS identity platform: licences, hosting, pricing, workforce and customer identity, protocols, support and data sovereignty, with Authgear as a third option."
 coverImage: ./cover.webp
 category: industry
 readTime: 10
-metaTitle: "Keycloak vs Okta (2026): Cost, Hosting and Which to Pick"
-metaDescription: "Keycloak is free but you run it. Okta is SaaS, priced per user. Compare cost, hosting, SSO, SCIM, support and data location, plus an open-source middle option."
+metaTitle: "Keycloak vs Okta: Free Self-Hosted or Per-User SaaS? (2026)"
+metaDescription: "Keycloak is free and you run it. Okta is SaaS, priced per user on a yearly contract. Which fits employee SSO, customer login and UK or EU data needs."
 publishedAt: 2026-10-23
 draft: false
 faq:
@@ -23,9 +24,13 @@ faq:
     a: "Yes. You can import your Keycloak users with their passwords."
   - q: "Is self-hosted identity better for data sovereignty?"
     a: "Self-hosting lets you decide where user data is stored and who can reach it, which makes residency and sovereignty questions easier to answer. It doesn't make you compliant on its own. You still need the right agreements, controls and processes."
+  - q: "Is Okta better than Keycloak?"
+    a: "Neither is better for everyone. Okta is run for you and has a large catalogue of app integrations, but it is priced per user on an annual contract. Keycloak is free under Apache-2.0 and gives you full control, but you host, upgrade and support it yourself."
+  - q: "Which is cheaper, Keycloak or Okta?"
+    a: "Keycloak has no licence fee, so licence costs are lower at any user count. You pay instead for servers, upgrades and the people who run it. Okta charges per user per month, billed annually with a minimum contract, but takes the running work off your team."
 ---
 
-> **tl;dr:** Choose **Keycloak** if you want free, open-source identity on your own servers and have a team to run it. Choose **Okta** if you want workforce single sign-on as a service, with thousands of pre-built app integrations and no servers to manage. Consider **Authgear** for customer-facing and frontline apps where you want open source you can self-host, or have run for you.
+> **Short answer:** Choose Keycloak if you want free, open-source SSO and can run it yourself. Choose Okta Workforce Identity if you want a service someone else runs, with thousands of pre-built app integrations, and can pay per user, billed yearly. For customer login with a small team, an open-source product run for you, such as Authgear, sits between the two.
 
 Keycloak and Okta sit at opposite ends of the identity market. Keycloak is an open-source server you download and run on your own infrastructure. Okta is a SaaS platform you subscribe to. Choosing between them is mostly a choice between self-hosted and SaaS.
 
@@ -87,7 +92,7 @@ Keycloak is the best-known open-source identity and access management server. It
 
 ### What to plan for
 
-- **You run it.** That means people with Java and Kubernetes skills, and time for upgrades. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) shows what that involves, and [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud) covers paying someone else to do it.
+- **You run it.** That means people with Java and Kubernetes skills, and time for upgrades. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) shows what that involves, and our guide to [managed Keycloak](/post/managed-keycloak-vs-private-cloud) covers paying someone else to do it.
 - **Fewer ready-made app connectors.** Any app that speaks OIDC or SAML works, but there's no catalogue of pre-configured SaaS integrations like Okta's.
 - **Login pages are FreeMarker themes** packaged as JARs, which Keycloak's upgrade guide says to re-test after each upgrade. See our [Keycloak custom login page](/post/keycloak-custom-login-page) guide.
 - **Custom logic means Java SPIs** that you build and redeploy.
@@ -138,7 +143,7 @@ Residency is where data sits. Sovereignty also asks who runs the system and whos
 - **Okta.** You can place your org in an EMEA cell, which helps with residency. Okta is a US company, so it falls under the US CLOUD Act, which lets US authorities require US providers to disclose data in their "possession, custody, or control", wherever it is stored. Providers can challenge those orders, and plenty of UK and EU organisations use Okta after their own assessment. It's still worth knowing if your customers or regulator ask.
 - **Authgear.** Self-host it, or have us run a private cloud for you in the UK or EU. Authgear is built by a UK company.
 
-Our guide to [UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity) goes deeper.
+Our guide to [UK data sovereignty](/post/uk-data-sovereignty-login-identity) for login and identity goes deeper.
 
 ## When to choose which
 
@@ -204,3 +209,11 @@ Yes. You can import your Keycloak users with their passwords.
 ### Is self-hosted identity better for data sovereignty?
 
 Self-hosting lets you decide where user data is stored and who can reach it, which makes residency and sovereignty questions easier to answer. It doesn't make you compliant on its own. You still need the right agreements, controls and processes.
+
+### Is Okta better than Keycloak?
+
+Neither is better for everyone. Okta is run for you and has a large catalogue of app integrations, but it is priced per user on an annual contract. Keycloak is free under Apache-2.0 and gives you full control, but you host, upgrade and support it yourself.
+
+### Which is cheaper, Keycloak or Okta?
+
+Keycloak has no licence fee, so licence costs are lower at any user count. You pay instead for servers, upgrades and the people who run it. Okta charges per user per month, billed annually with a minimum contract, but takes the running work off your team.

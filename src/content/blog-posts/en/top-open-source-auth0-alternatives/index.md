@@ -1,15 +1,43 @@
 ---
 title: "Top Open-Source Auth0 Alternatives in 2026, Compared"
+h1: "Auth0 Alternatives in 2026: 5 Open-Source Options Compared"
 excerpt: "Explore the best open-source Auth0 alternatives in 2026. Compare features, deployment models, security, and use cases to choose the right identity solution for your team."
 coverImage: ./cover.webp
 category: industry
 featured: false
-metaTitle: "Open-Source Auth0 Alternatives: 5 Compared for 2026"
-metaDescription: "Authgear, Keycloak, Authentik, ORY and ZITADEL compared: licence, passkeys, MFA, self-hosting and running in a UK or EU region."
+metaTitle: "Auth0 Alternatives (2026): 5 Open-Source Options Compared"
+metaDescription: "The best Auth0 alternatives you can self-host: Authgear, Keycloak, Authentik, Ory and Zitadel compared on licence, passkeys, MFA and UK or EU hosting."
 publishedAt: 2026-01-05T15:47:36.194Z
 updatedAt: 2026-11-26T00:00:00.000Z
 draft: false
+faq:
+  - q: "Are open-source Auth0 alternatives secure?"
+    a: "Yes, when they're configured well and kept up to date. All five are used in production, and their code is open for anyone to review. If you self-host, part of the security is your job: apply updates promptly, protect the database and signing keys, and follow each project's hardening guide."
+  - q: "Do these platforms support SSO?"
+    a: "Yes. All five support OpenID Connect for single sign-on, and most also support SAML. If you sell to enterprises, check SAML support against the identity providers your customers use, such as Okta, Microsoft Entra ID or Google Workspace."
+  - q: "Can I migrate from Auth0 later?"
+    a: "Yes. How much work it takes depends on how much you rely on Auth0-specific features such as Actions and Organizations. Apps that use standard OpenID Connect mostly need new client settings, and Auth0 can export password hashes through a support ticket (not on the Free plan), so users can often keep their passwords."
+  - q: "Do open-source alternatives support multi-factor authentication (MFA)?"
+    a: "Most modern open-source identity providers, including Authgear, Keycloak, and Authentik, support MFA. Teams can implement passwordless login, SMS/OTP, authenticator apps, and WebAuthn passkeys depending on platform capabilities and compliance requirements."
+  - q: "Is Authgear a good Auth0 alternative for small and mid-size teams?"
+    a: "Yes. Authgear is an open-source identity platform that offers both self-hosted and managed deployment options, giving teams the flexibility to choose a setup that fits their scale and budget. Unlike Auth0's MAU-based pricing, self-hosting provides predictable costs without per-user billing. Authgear stands out as a modern, Auth0-like solution built for SaaS teams that want flexibility without added complexity."
+  - q: "Does Authgear work for frontline workers without corporate email?"
+    a: "Yes. Authgear supports SMS and WhatsApp OTP enrollment, allowing users to authenticate with only a phone number. No corporate email, no password, no managed device required. This makes it suitable for frontline users - including store staff, drivers, and seasonal workers - who use personal phones."
+  - q: "Can I control where Authgear stores identity data?"
+    a: "Yes. Self-host it in the region you choose, or we run a private deployment for you there. The portal keeps an audit log of user and admin activity."
+  - q: "Does Authgear support B2B SaaS multi-tenant authentication?"
+    a: "Yes. Authgear supports OAuth 2.0, OpenID Connect, and SAML - covering the authentication protocols required for enterprise customer SSO. It is built for SaaS platforms requiring secure, fast login at scale, with both self-hosted and managed deployment options."
+  - q: "Can Authgear replace Auth0 for passwordless and MFA deployments?"
+    a: "Yes. Authgear supports passkeys (FIDO2/WebAuthn), biometric login, SMS OTP, WhatsApp OTP, and email-based login as primary authentication methods. TOTP authenticator apps are available as a second factor, with account lockout, bot detection, and rate limiting enforced by default."
+  - q: "Can Authgear handle both workforce and customer identities together?"
+    a: "Yes. Authgear enables clear separation between corporate and external identities from a single deployment - managing both internal and external user populations without running two separate identity vendors. This separation reduces risk, limits the impact of compromised accounts, and simplifies governance."
+  - q: "Can I self-host Auth0?"
+    a: "No. Auth0 is a hosted service. Its Private Cloud option is a dedicated instance that Okta operates and manages, not software you install. To self-host, choose an open-source alternative such as Authgear, Keycloak, Authentik, Ory or Zitadel."
+  - q: "What is the best open-source Auth0 alternative?"
+    a: "It depends on your team. Keycloak has the largest community and the most features but takes the most running. Authentik is simpler to operate. Authgear gives you login pages, passkeys and OTP out of the box, and its team can run it for you."
 ---
+
+> **Short answer:** The leading open-source Auth0 alternatives are Authgear, Keycloak, Authentik, Ory and Zitadel. All can be self-hosted, so you choose where user data lives and avoid per-user pricing. Pick Keycloak for the largest community, Authentik for a simple admin UI, Ory for an API-first build, and Authgear for login pages and passkeys built in, self-hosted or run for you.
 
 Managing authentication at scale is rarely simple. SaaS teams must balance security, user experience, compliance, and operational efficiency, all while supporting standards like OAuth, OIDC, and SAML.
 
@@ -26,6 +54,8 @@ Five open-source identity platforms you can run on your own servers. All five su
 <div class="ag-table-wrap"><table class="ag-table"><thead><tr><th></th><th>Licence</th><th>Written in</th><th>Self-hosting</th><th style="white-space:normal">Hosted by the vendor</th><th style="min-width:12rem">Good fit</th></tr></thead><tbody><tr><td>Authgear</td><td><span style="white-space:nowrap">Apache-2.0</span></td><td>Go</td><td>Docker Compose to try, Helm chart for production</td><td>Yes</td><td>Customer and frontline login: passkeys, phone, SMS and WhatsApp codes</td></tr><tr><td>Keycloak</td><td><span style="white-space:nowrap">Apache-2.0</span></td><td>Java</td><td>Yes</td><td>No</td><td>Enterprise IAM, LDAP and Active Directory</td></tr><tr><td>Authentik</td><td>MIT, with enterprise features under a separate licence</td><td>Python and Go</td><td>Yes</td><td>No</td><td>Internal apps and homelabs: visual flows, proxy, RADIUS</td></tr><tr><td>ORY</td><td><span style="white-space:nowrap">Apache-2.0</span></td><td>Go</td><td>Yes, as separate services (Kratos, Hydra, Keto)</td><td>Yes (Ory Network)</td><td>API-first and headless apps</td></tr><tr><td>ZITADEL</td><td><span style="white-space:nowrap">AGPL-3.0</span> (since v3, 2025)</td><td>Go</td><td>Yes</td><td>Yes (ZITADEL Cloud)</td><td>Multi-tenant B2B SaaS</td></tr></tbody></table></div>
 
 Jump to: [Authgear](#1-authgear) · [Keycloak](#2-keycloak) · [Authentik](#3-authentik) · [ORY](#4-ory) · [ZITADEL](#5-zitadel) · [Running it in the UK or EU](#running-it-in-the-uk-or-eu)
+
+Looking beyond Auth0 replacements, including SSO-focused tools such as Authelia? See our comparison of eight [open source identity providers](/post/best-open-source-identity-providers).
 
 ## Why Consider Auth0 Alternatives?
 
@@ -332,40 +362,48 @@ Authgear stands out as a modern, Auth0-like solution built for SaaS teams that w
 
 ### Are open-source Auth0 alternatives secure?
 
-Yes, when configured and maintained correctly. Many are used in enterprise production environments.
+Yes, when they're configured well and kept up to date. All five are used in production, and their code is open for anyone to review. If you self-host, part of the security is your job: apply updates promptly, protect the database and signing keys, and follow each project's hardening guide.
 
 ### Do these platforms support SSO?
 
-Most support OpenID Connect and SAML for single sign-on.
+Yes. All five support OpenID Connect for single sign-on, and most also support SAML. If you sell to enterprises, check SAML support against the identity providers your customers use, such as Okta, Microsoft Entra ID or Google Workspace.
 
 ### Can I migrate from Auth0 later?
 
-Yes, but the complexity depends on how deeply proprietary features are used.
+Yes. How much work it takes depends on how much you rely on Auth0-specific features such as Actions and Organizations. Apps that use standard OpenID Connect mostly need new client settings, and Auth0 can export password hashes through a support ticket (not on the Free plan), so users can often keep their passwords.
 
 ### Do open-source alternatives support multi-factor authentication (MFA)?
 
 Most modern open-source identity providers, including Authgear, Keycloak, and Authentik, support MFA. Teams can implement passwordless login, SMS/OTP, authenticator apps, and WebAuthn passkeys depending on platform capabilities and compliance requirements.
 
-### **Is Authgear a good Auth0 alternative for small and mid-size teams?**
+### Is Authgear a good Auth0 alternative for small and mid-size teams?
 
 Yes. Authgear is an open-source identity platform that offers both self-hosted and managed deployment options, giving teams the flexibility to choose a setup that fits their scale and budget. Unlike Auth0's MAU-based pricing, self-hosting provides predictable costs without per-user billing. Authgear stands out as a modern, Auth0-like solution built for SaaS teams that want flexibility without added complexity.
 
-### **Does Authgear work for frontline workers without corporate email?**
+### Does Authgear work for frontline workers without corporate email?
 
 Yes. Authgear supports SMS and WhatsApp OTP enrollment, allowing users to authenticate with only a phone number. No corporate email, no password, no managed device required. This makes it suitable for frontline users - including store staff, drivers, and seasonal workers - who use personal phones.
 
-### **Can I control where Authgear stores identity data?**
+### Can I control where Authgear stores identity data?
 
 Yes. Self-host it in the region you choose, or we run a private deployment for you there. The portal keeps an audit log of user and admin activity.
 
-### **Does Authgear support B2B SaaS multi-tenant authentication?**
+### Does Authgear support B2B SaaS multi-tenant authentication?
 
 Yes. Authgear supports OAuth 2.0, OpenID Connect, and SAML - covering the authentication protocols required for enterprise customer SSO. It is built for SaaS platforms requiring secure, fast login at scale, with both self-hosted and managed deployment options.
 
-### **Can Authgear replace Auth0 for passwordless and MFA deployments?**
+### Can Authgear replace Auth0 for passwordless and MFA deployments?
 
 Yes. Authgear supports passkeys (FIDO2/WebAuthn), biometric login, SMS OTP, WhatsApp OTP, and email-based login as primary authentication methods. TOTP authenticator apps are available as a second factor, with account lockout, bot detection, and rate limiting enforced by default.
 
-### **Can Authgear handle both workforce and customer identities together?**
+### Can Authgear handle both workforce and customer identities together?
 
 Yes. Authgear enables clear separation between corporate and external identities from a single deployment - managing both internal and external user populations without running two separate identity vendors. This separation reduces risk, limits the impact of compromised accounts, and simplifies governance.
+
+### Can I self-host Auth0?
+
+No. Auth0 is a hosted service. Its Private Cloud option is a dedicated instance that Okta operates and manages, not software you install ([Okta's Auth0 Private Cloud terms](https://okta.com/sites/default/files/2024-06/AUTH0-PLATFORM-PRIVATE-CLOUD-TERMS.pdf)). To self-host, choose an open-source alternative such as Authgear, Keycloak, Authentik, Ory or Zitadel.
+
+### What is the best open-source Auth0 alternative?
+
+It depends on your team. Keycloak has the largest community and the most features but takes the most running. Authentik is simpler to operate. Authgear gives you login pages, passkeys and OTP out of the box, and its team can run it for you.

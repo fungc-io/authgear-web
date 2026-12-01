@@ -1,11 +1,12 @@
 ---
 title: "Keycloak vs Auth0 (and Authgear): Which Should You Choose in 2026?"
+h1: "Keycloak vs Auth0: Which Should You Choose in 2026?"
 excerpt: "Keycloak or Auth0? A fair comparison of the open-source identity server and the hosted customer identity platform: licences, hosting, pricing, protocols, customisation, support and data sovereignty, with Authgear as a third option."
 coverImage: ./cover.webp
 category: industry
 readTime: 10
-metaTitle: "Keycloak vs Auth0 (and Authgear): Which to Choose in 2026"
-metaDescription: "Keycloak vs Auth0 in 2026: licences, hosting, pricing, SAML and SCIM, passkeys, support and UK/EU data sovereignty compared, with Authgear as a third option."
+metaTitle: "Keycloak vs Auth0: Free and Self-Hosted or Hosted per MAU?"
+metaDescription: "Keycloak is free and you host it. Auth0 is hosted and priced by monthly active users. Compare cost, passkeys, SAML, support and UK or EU hosting."
 publishedAt: 2026-10-23
 draft: false
 faq:
@@ -23,9 +24,13 @@ faq:
     a: "Yes. You can import your Keycloak users with their passwords."
   - q: "Does Auth0 let me keep data in the UK or EU?"
     a: "Auth0's public cloud offers UK and EU regions, among others, so tenant data can be hosted there. Auth0 is still run by Okta, a US company, which matters if your buyers ask whose law applies to the vendor as well as where the data sits."
+  - q: "Is Keycloak cheaper than Auth0?"
+    a: "On licence, yes: Keycloak is free and Auth0 is priced by monthly active users. But Keycloak's cost is in running it, so compare Auth0's price with your servers plus the engineering time for upgrades and on-call."
+  - q: "Which is easier to set up, Auth0 or Keycloak?"
+    a: "Auth0, because there are no servers to run: you configure it in a dashboard. Keycloak needs a server, a database and someone to keep it upgraded."
 ---
 
-> **tl;dr:** Choose **Keycloak** if you want free, open-source identity on your own servers and have a team to run it. Choose **Auth0** if you want a hosted service with a large ecosystem and are happy to pay per active user. Consider **Authgear** if you want open source you can self-host, or have run for you, with passkeys and branded login pages built in.
+> **Short answer:** Choose Keycloak if you want open source with no licence fee and can run it yourself. Choose Auth0 if you want hosted customer login and accept pricing by monthly active users. Authgear is open source under the same licence as Keycloak, with passkeys and OTP built in, and our team can run it for you.
 
 Keycloak and Auth0 turn up on the same shortlists, but they are very different products. Keycloak is an open-source server you download and run. Auth0 is a hosted service you sign up for. Comparing them is really a choice about who runs your login system and who you trust with your users' data.
 
@@ -70,7 +75,7 @@ Keycloak is the best-known open-source identity and access management server. It
 
 ### What to plan for
 
-- **You run it.** Upgrades, patching, backups, scaling and on-call are your team's job. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) shows what that involves, and [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud) covers paying someone else to do it.
+- **You run it.** Upgrades, patching, backups, scaling and on-call are your team's job. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) shows what that involves, and our guide to [managed Keycloak](/post/managed-keycloak-vs-private-cloud) covers paying someone else to do it.
 - **Login pages are FreeMarker themes.** Production themes are packaged as JARs, and Keycloak's upgrade guide tells you to re-test them after each upgrade. See our [Keycloak custom login page](/post/keycloak-custom-login-page) guide.
 - **Custom logic means Java.** Extensions are built as Service Provider Interfaces (SPIs) that you compile and redeploy.
 - **Some login methods need extensions.** SMS OTP and magic links aren't built in.
@@ -189,3 +194,11 @@ Yes. You can import your Keycloak users with their passwords.
 ### Does Auth0 let me keep data in the UK or EU?
 
 Auth0's public cloud offers UK and EU regions, among others, so tenant data can be hosted there. Auth0 is still run by Okta, a US company, which matters if your buyers ask whose law applies to the vendor as well as where the data sits.
+
+### Is Keycloak cheaper than Auth0?
+
+On licence, yes: Keycloak is free and Auth0 is priced by monthly active users. But Keycloak's cost is in running it, so compare Auth0's price with your servers plus the engineering time for upgrades and on-call.
+
+### Which is easier to set up, Auth0 or Keycloak?
+
+Auth0, because there are no servers to run: you configure it in a dashboard. Keycloak needs a server, a database and someone to keep it upgraded.
