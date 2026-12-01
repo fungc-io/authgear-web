@@ -7,8 +7,8 @@ test.describe('/compare/keycloak-alternative', () => {
     const resp = await page.goto(PATH);
     expect(resp?.status()).toBe(200);
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-    await expect(page).toHaveTitle('Keycloak Alternatives in 2026: Open Source and Managed');
-    await expect(page.locator('main h1')).toHaveText('Authgear: the open-source Keycloak alternative');
+    await expect(page).toHaveTitle('Best Keycloak Alternative in 2026: Open Source, Less to Run');
+    await expect(page.locator('main h1')).toHaveText('The Open-Source Keycloak Alternative With Less to Run');
     await expect(page.locator('.logo-section img')).toHaveCount(6);
     await expect(page.locator('footer').first()).toBeVisible();
   });
@@ -25,10 +25,18 @@ test.describe('/compare/keycloak-alternative', () => {
     await expect(magic.locator('.compare-table-text-light')).toHaveText('Via community extensions');
   });
 
-  test('sovereignty callout links to the data-sovereignty page; FAQ shows seven answers', async ({ page }) => {
+  test('at-a-glance table lists five alternatives, each linking to a comparison', async ({ page }) => {
     await page.goto(PATH);
-    await expect(page.locator('[data-sovereignty-block] a')).toHaveAttribute('href', '/solutions/data-sovereignty/');
-    await expect(page.locator('.faq-list__item')).toHaveCount(7);
+    const rows = page.locator('[data-glance] tbody tr');
+    await expect(rows).toHaveCount(5);
+    await expect(rows.first().locator('a')).toHaveAttribute('href', '/post/managed-keycloak-vs-private-cloud/');
+  });
+
+  test('sovereignty callout links to the data-sovereignty page and UK guide; FAQ shows nine answers', async ({ page }) => {
+    await page.goto(PATH);
+    await expect(page.locator('[data-sovereignty-block] a.ds-btn')).toHaveAttribute('href', '/solutions/data-sovereignty/');
+    await expect(page.locator('[data-sovereignty-block] p a')).toHaveAttribute('href', '/post/uk-data-sovereignty-login-identity/');
+    await expect(page.locator('.faq-list__item')).toHaveCount(9);
     const ld = await page.locator('script[type="application/ld+json"]').evaluateAll((els) => els.map((el) => el.textContent ?? ''));
     expect(ld.some((s) => s.includes('"FAQPage"'))).toBe(true);
   });
@@ -51,6 +59,9 @@ test.describe('/compare/keycloak-alternative', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expect(page.locator('main h1')).toHaveText(h1);
       await expect(page.locator('[data-sovereignty-block] a')).toHaveAttribute('href', `${prefix}/solutions/data-sovereignty/`);
+      // The at-a-glance block and FAQs 8–9 are English-only until translated.
+      await expect(page.locator('[data-glance]')).toHaveCount(0);
+      await expect(page.locator('.faq-list__item')).toHaveCount(7);
     });
   }
 
