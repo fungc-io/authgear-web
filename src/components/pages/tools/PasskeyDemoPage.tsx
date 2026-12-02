@@ -3,6 +3,7 @@ import { localizedPath } from '@/lib/i18n';
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
 import ToolFaq, { ToolFaqCard, ToolFaqCheckItem } from '@/components/tools/ToolFaq';
@@ -46,6 +47,7 @@ export default function PasskeyDemoPage({ locale }: Props) {
       <ToolWidget locale={locale} iframeTitle={t('iframeTitle')} policy={policy}>
         <PasskeyDemoWidget locale={locale} />
       </ToolWidget>
+      <RelatedGuides locale={locale} slug="passkey-demo" />
       <MoreDevTools locale={locale} currentSlug="passkey-demo" />
       <ToolHowItWorks
         sectionTitle={t('howSectionTitle')}

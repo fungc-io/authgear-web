@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { t as tFn } from '@/i18n';
 import { trackEvent } from '@/lib/plausible';
-import { promoProps } from './campaign/toolCampaign';
+import { promoClasses, promoProps } from './campaign/toolCampaign';
 import { useToolCampaign } from './campaign/useToolCampaign';
 
 type Props = {
@@ -83,8 +83,7 @@ export default function ToolPopup({ locale, tool }: Props) {
         {campaign ? (
           <a
             href={campaign.groupCopy.href}
-            className="tool-popup-button secondary tc-popup-secondary"
-            onClick={() => trackEvent('tool-promo-click', promoProps(campaign, 'popup'))}
+            className={`tool-popup-button secondary tc-popup-secondary ${promoClasses(campaign, 'popup')}`}
             data-testid="tool-campaign-popup-link"
           >
             <div>{campaign.groupCopy.cta} →</div>

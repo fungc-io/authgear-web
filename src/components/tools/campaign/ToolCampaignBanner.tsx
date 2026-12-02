@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
-import { trackEvent } from '@/lib/plausible';
-import { promoProps, type Campaign, type Group, type LocaleCopy } from './toolCampaign';
+import { promoClasses, type Campaign, type Group, type LocaleCopy } from './toolCampaign';
 import './toolCampaign.css';
 
 const Pin = () => (
@@ -236,9 +235,8 @@ export default function ToolCampaignBanner({ campaign, layout = 'inline' }: { ca
   const { copy, groupCopy, group } = campaign;
   return (
     <a
-      className={`tc-banner tc-banner--${group} tc-banner--${layout}`}
+      className={`tc-banner tc-banner--${group} tc-banner--${layout} ${promoClasses(campaign, layout === 'rail' ? 'rail' : 'banner')}`}
       href={groupCopy.href}
-      onClick={() => trackEvent('tool-promo-click', promoProps(campaign, layout === 'rail' ? 'rail' : 'banner'))}
       data-testid={layout === 'rail' ? 'tool-campaign-rail' : 'tool-campaign-banner'}
     >
       <span className="tc-banner__art" aria-hidden="true">

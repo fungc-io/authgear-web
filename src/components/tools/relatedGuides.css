@@ -1,0 +1,13 @@
+/* "Related guides" links on the tool pages (RelatedGuides.tsx). Unlayered on
+   purpose: the Webflow stylesheet underlines every `a` from outside any layer,
+   and an inline text-decoration would also outrank the :hover rule, so both
+   states live here. */
+.tool-related-guide-link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0043e0;
+  text-decoration: none;
+}
+.tool-related-guide-link:hover {
+  text-decoration: underline;
+}

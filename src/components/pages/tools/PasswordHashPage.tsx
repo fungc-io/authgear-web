@@ -3,6 +3,7 @@ import { localizedPath } from '@/lib/i18n';
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolFeatureCards from '@/components/tools/ToolFeatureCards';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
@@ -45,6 +46,7 @@ export default function PasswordHashPage({ locale }: Props) {
       <ToolWidget locale={locale} tool="password-hash-generator" iframeTitle={t('iframeTitle')} policy={policy}>
         <PasswordHashWidget locale={locale} />
       </ToolWidget>
+      <RelatedGuides locale={locale} slug="password-hash-generator" />
       <MoreDevTools locale={locale} currentSlug="password-hash-generator" />
       <ToolFeatureCards
         sectionTitle={t('featureSectionTitle')}

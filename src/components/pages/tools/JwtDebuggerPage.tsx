@@ -3,6 +3,7 @@ import { localizedPath } from "@/lib/i18n";
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolFeatureCards from '@/components/tools/ToolFeatureCards';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
@@ -31,6 +32,7 @@ export default function JwtDebuggerPage({ locale }: Props) {
         height="800px"
         policy={policy}
       />
+      <RelatedGuides locale={locale} slug="jwt-jwe-debugger" />
       <MoreDevTools locale={locale} currentSlug="jwt-jwe-debugger" />
       <ToolFeatureCards
         cards={[

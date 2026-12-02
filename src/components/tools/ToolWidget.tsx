@@ -1,9 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { useEffect, useRef, useState } from 'react';
 import { t as tFn } from '@/i18n';
-import { trackEvent } from '@/lib/plausible';
 import ToolCampaignBanner, { GroupIcon } from './campaign/ToolCampaignBanner';
-import { promoProps } from './campaign/toolCampaign';
+import { promoClasses } from './campaign/toolCampaign';
 import { useToolCampaign } from './campaign/useToolCampaign';
 
 type Props = {
@@ -62,10 +61,6 @@ export default function ToolWidget({ locale, src, iframeTitle, height, policy, i
     };
   }, [campaign, used]);
 
-  const promoClick = (slot: 'note' | 'strip') => () => {
-    if (campaign) trackEvent('tool-promo-click', promoProps(campaign, slot));
-  };
-
   return (
     <section>
       <div className="w-layout-blockcontainer tools-container w-container">
@@ -99,7 +94,7 @@ export default function ToolWidget({ locale, src, iframeTitle, height, policy, i
                 <GroupIcon group={campaign.group} />
                 <span>
                   {campaign.groupCopy.note}{' '}
-                  <a href={campaign.groupCopy.href} onClick={promoClick('note')}>
+                  <a href={campaign.groupCopy.href} className={promoClasses(campaign, 'note')}>
                     {campaign.groupCopy.cta} →
                   </a>
                 </span>
@@ -161,7 +156,7 @@ export default function ToolWidget({ locale, src, iframeTitle, height, policy, i
                     <>
                       {' '}
                       {campaign.copy.strip.lead}{' '}
-                      <a href={campaign.groupCopy.href} className="tc-strip-link" onClick={promoClick('strip')} data-testid="tool-campaign-strip">
+                      <a href={campaign.groupCopy.href} className={`tc-strip-link ${promoClasses(campaign, 'strip')}`} data-testid="tool-campaign-strip">
                         {campaign.copy.strip.cta} →
                       </a>
                     </>

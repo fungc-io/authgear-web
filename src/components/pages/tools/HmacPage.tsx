@@ -2,6 +2,7 @@ import { t as tFn } from '@/i18n';
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
 import ToolFaq, { ToolFaqCard, ToolFaqCheckItem, ToolFaqBestPractices } from '@/components/tools/ToolFaq';
 import ToolPopup from '@/components/tools/ToolPopup';
@@ -43,6 +44,7 @@ export default function HmacPage({ locale }: Props) {
         height="800px"
         policy={policy}
       />
+      <RelatedGuides locale={locale} slug="hmac-signature-generator-verifier" />
       <MoreDevTools locale={locale} currentSlug="hmac-signature-generator-verifier" />
       <section>
         <div className="container-default">
