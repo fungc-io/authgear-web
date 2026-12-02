@@ -1,11 +1,11 @@
 import { localizedPath } from '@/lib/i18n';
-import { trackEvent } from '@/lib/plausible';
 import {
   GUIDES,
   RELATED_GUIDES,
   RELATED_GUIDES_HEADING,
   RELATED_GUIDES_LOCALES,
 } from '@/lib/tools/related-guides';
+import './relatedGuides.css';
 
 type Props = { locale: string; slug: string };
 
@@ -20,7 +20,9 @@ export default function RelatedGuides({ locale, slug }: Props) {
   if (!ids?.length || !lang) return null;
 
   // Inline styles: the Webflow stylesheet is unlayered, so it beats Tailwind's
-  // layered utilities on h2 and a (size, colour, underline, margins).
+  // layered utilities on h2 and a (size, colour, margins). The link styles
+  // live in relatedGuides.css instead — an inline text-decoration would also
+  // override the :hover underline.
   return (
     <section data-testid="tool-related-guides" style={{ padding: '8px 16px 0' }}>
       <div style={{ maxWidth: 1224, margin: '0 auto', textAlign: 'center' }}>
@@ -44,9 +46,13 @@ export default function RelatedGuides({ locale, slug }: Props) {
               <li key={id} style={{ margin: 0 }}>
                 <a
                   href={localizedPath(locale, guide.path)}
-                  className="hover:underline"
-                  style={{ fontSize: 16, fontWeight: 500, color: '#0043e0', textDecoration: 'none' }}
-                  onClick={() => trackEvent('tool-related-guide-click', { tool: slug, guide: id, locale })}
+                  className={[
+                    'tool-related-guide-link',
+                    'plausible-event-name--tool-related-guide-click',
+                    `plausible-event-tool--${slug}`,
+                    `plausible-event-guide--${id}`,
+                    `plausible-event-locale--${locale}`,
+                  ].join(' ')}
                 >
                   {guide.label[lang]} →
                 </a>

@@ -35,7 +35,7 @@ export const GUIDES: Record<GuideId, { path: string; label: Label }> = {
   },
   openSourceIdps: {
     path: '/post/best-open-source-identity-providers',
-    label: { en: 'Open source identity providers for SSO', 'zh-Hant': '開源身分提供者與 SSO' },
+    label: { en: 'Open source identity providers for SSO', 'zh-Hant': '支援 SSO 的開源身分提供者' },
   },
   auth0Alternatives: {
     path: '/post/top-open-source-auth0-alternatives',
