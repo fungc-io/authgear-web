@@ -3,6 +3,7 @@ title: "Keycloak Pricing: What It Really Costs to Run Keycloak"
 excerpt: "Keycloak is free to download, but not free to run. A simple cost model you can fill in, an illustrative worked example, and how support, Red Hat build of Keycloak, third-party hosting and a vendor-run private cloud change the numbers."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
+updatedAt: 2026-12-01
 metaTitle: "Keycloak Pricing 2026: Free Licence, Real Running Cost"
 metaDescription: "Keycloak is free under Apache-2.0 with no paid tier. What you pay for is running it: servers, upgrades, on-call and support. Fill-in cost model inside."
 category: industry

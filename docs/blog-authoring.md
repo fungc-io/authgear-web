@@ -35,7 +35,7 @@ metaTitle: "SEO title (≤60 chars). Falls back to `title` if omitted."
 metaDescription: "SEO description (≤160 chars). Falls back to `excerpt`."
 category: engineering           # must match a slug in src/content/blog-categories/
 readTime: 8                     # minutes (integer, optional)
-updatedAt: 2026-04-22           # last meaningful edit. Defaults to publishedAt.
+updatedAt: 2026-04-22           # last meaningful edit. Defaults to publishedAt. See "Updating a post" below.
 
 # Optional
 h1: "On-page H1 (if different from `title`)"
@@ -52,6 +52,13 @@ faq:
     a: "Yes — see the deployment docs."
 ---
 ```
+
+### Updating a post
+
+When you change what a published post says (its title, `metaTitle`, `metaDescription`, `h1`, body or FAQs), set `updatedAt` to today's date in the same commit. It becomes the page's JSON-LD `dateModified` and its `<lastmod>` in the sitemap, which tells Google the page changed and should be recrawled.
+
+- Change only the date of the file you edited. A translation keeps its own `updatedAt`.
+- Leave it alone for mechanical edits across many posts: fixing link URLs, formatting, image renames. Google ignores `<lastmod>` on sites whose dates change without real content changes.
 
 ## 3. Write the body
 

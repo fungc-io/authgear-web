@@ -8,7 +8,7 @@ featured: false
 metaTitle: "Auth0 Alternatives (2026): 5 Open-Source Options Compared"
 metaDescription: "The best Auth0 alternatives you can self-host: Authgear, Keycloak, Authentik, Ory and Zitadel compared on licence, passkeys, MFA and UK or EU hosting."
 publishedAt: 2026-01-05T15:47:36.194Z
-updatedAt: 2026-11-26T00:00:00.000Z
+updatedAt: 2026-12-01
 draft: false
 faq:
   - q: "Are open-source Auth0 alternatives secure?"

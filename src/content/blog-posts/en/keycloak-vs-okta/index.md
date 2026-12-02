@@ -8,6 +8,7 @@ readTime: 10
 metaTitle: "Keycloak vs Okta: Free Self-Hosted or Per-User SaaS? (2026)"
 metaDescription: "Keycloak is free and you run it. Okta is SaaS, priced per user on a yearly contract. Which fits employee SSO, customer login and UK or EU data needs."
 publishedAt: 2026-10-23
+updatedAt: 2026-12-01
 draft: false
 faq:
   - q: "Is Keycloak a replacement for Okta?"
