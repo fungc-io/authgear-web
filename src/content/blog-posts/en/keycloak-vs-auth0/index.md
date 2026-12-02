@@ -68,7 +68,7 @@ Keycloak is the best-known open-source identity and access management server. It
 
 ### Where Keycloak wins
 
-- **No licence bill.** Apache-2.0 and free to run, however many users you have. The cost is in running it: see [Keycloak pricing](/post/keycloak-pricing).
+- **No licence bill.** Apache-2.0 and free to run, however many users you have. The cost is in running it: see [Keycloak pricing](/post/keycloak-pricing/).
 - **Your data stays on your servers.** You pick the country, the cloud and the people who can reach it.
 - **Enterprise federation.** Built-in LDAP, Active Directory and Kerberos, plus brokering to other SAML and OIDC providers.
 - **Standards keep moving.** Passkeys arrived in the default login forms in 26.3, and the SCIM API became fully supported in 26.8.
@@ -76,8 +76,8 @@ Keycloak is the best-known open-source identity and access management server. It
 
 ### What to plan for
 
-- **You run it.** Upgrades, patching, backups, scaling and on-call are your team's job. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) shows what that involves, and our guide to [managed Keycloak](/post/managed-keycloak-vs-private-cloud) covers paying someone else to do it.
-- **Login pages are FreeMarker themes.** Production themes are packaged as JARs, and Keycloak's upgrade guide tells you to re-test them after each upgrade. See our [Keycloak custom login page](/post/keycloak-custom-login-page) guide.
+- **You run it.** Upgrades, patching, backups, scaling and on-call are your team's job. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide/) shows what that involves, and our guide to [managed Keycloak](/post/managed-keycloak-vs-private-cloud/) covers paying someone else to do it.
+- **Login pages are FreeMarker themes.** Production themes are packaged as JARs, and Keycloak's upgrade guide tells you to re-test them after each upgrade. See our [Keycloak custom login page](/post/keycloak-custom-login-page/) guide.
 - **Custom logic means Java.** Extensions are built as Service Provider Interfaces (SPIs) that you compile and redeploy.
 - **Some login methods need extensions.** SMS OTP and magic links aren't built in.
 - **No official mobile SDK.** Keycloak recommends the AppAuth libraries.
@@ -128,7 +128,7 @@ Data residency is where the data sits. Sovereignty also asks who runs the system
 - **Auth0.** You can pick a UK or EU region, which covers residency. Auth0 is run by Okta, a US company, so it is subject to the US CLOUD Act. That law lets US authorities require US providers to hand over data in their "possession, custody, or control", wherever it is stored. Providers can challenge such orders, and many UK and EU organisations use US services after their own risk assessment. It is still a question your customers or regulator may ask.
 - **Authgear.** Self-host it, or have us run a private cloud for you in the UK or EU. Authgear is built by a UK company.
 
-For a deeper look, read our guide to [UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity).
+For a deeper look, read our guide to [UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity/).
 
 ## When to choose which
 
@@ -136,7 +136,7 @@ For a deeper look, read our guide to [UK data sovereignty for login and identity
 - **Choose Auth0** if you want to ship quickly, value its ecosystem and quickstarts, and your budget can absorb per-user pricing as you grow.
 - **Choose Authgear** if you want open source and control over where data lives, but would rather not maintain themes and extensions, or want the option of someone else running it.
 
-Weighing Okta's workforce product instead? See [Keycloak vs Okta](/post/keycloak-vs-okta).
+Weighing Okta's workforce product instead? See [Keycloak vs Okta](/post/keycloak-vs-okta/).
 
 ## Migrating between them
 
@@ -151,12 +151,12 @@ All three speak OIDC and SAML, so your apps mostly need new client IDs, redirect
 ### Auth0 to Authgear
 
 - Authgear's User Import API accepts bcrypt hashes, so users from an Auth0 hash export can keep their passwords.
-- Our guide on [migrating from Auth0 to an open-source identity provider](/post/how-to-migrate-from-auth0-to-open-source-identity-provider) walks through the steps.
+- Our guide on [migrating from Auth0 to an open-source identity provider](/post/how-to-migrate-from-auth0-to-open-source-identity-provider/) walks through the steps.
 
 ### Keycloak to Authgear
 
 - Keycloak uses Argon2 by default since version 25. We migrate those users with a database-level import, so they keep their passwords. Our [Keycloak migration guide](/post/migrate-from-keycloak/) covers the steps.
-- See the [Keycloak alternative](/compare/keycloak-alternative) page for a side-by-side view, or the [Auth0 alternative](/compare/auth0-alternative) page if you're coming from Auth0.
+- See the [Keycloak alternative](/compare/keycloak-alternative/) page for a side-by-side view, or the [Auth0 alternative](/compare/auth0-alternative/) page if you're coming from Auth0.
 
 ## Bottom line
 
@@ -164,7 +164,7 @@ All three speak OIDC and SAML, so your apps mostly need new client IDs, redirect
 - **Auth0** gives you speed and a big ecosystem, in exchange for per-user pricing and a US vendor.
 - **Authgear** gives you open source and the choice between running it and having it run for you.
 
-Related reading: [Top open-source Auth0 alternatives](/post/top-open-source-auth0-alternatives), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel).
+Related reading: [Top open-source Auth0 alternatives](/post/top-open-source-auth0-alternatives/), [Keycloak vs Okta](/post/keycloak-vs-okta/) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel/).
 
 ## Frequently Asked Questions
 

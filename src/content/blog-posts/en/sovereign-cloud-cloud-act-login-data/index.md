@@ -27,7 +27,7 @@ faq:
 
 "Sovereign cloud" is now on most big cloud providers' homepages, and the CLOUD Act comes up more and more often in procurement questionnaires in the UK, Ireland, the Netherlands and the Nordics. Most articles about both focus on file storage and email. This one is about the system that knows every one of your users: your login. For Dutch readers, we've also written [Digitale soevereiniteit en inloggen](/nl/post/digitale-soevereiniteit-inloggen/) (in Dutch).
 
-If you want the UK legal detail (UK GDPR, the Data (Use and Access) Act 2025 and the UK–US data bridge), read our [guide to UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity). This post takes a wider view for UK and EU readers.
+If you want the UK legal detail (UK GDPR, the Data (Use and Access) Act 2025 and the UK–US data bridge), read our [guide to UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity/). This post takes a wider view for UK and EU readers.
 
 ## What the CLOUD Act is
 
@@ -76,7 +76,7 @@ Then there are the data flows people forget:
 - **Backups and monitoring** may sit with another company or in another region.
 - **Support access** may come from another country, under another country's law.
 
-Encrypting with your own keys helps less here than for files: a login server must read an email address to send a code. If you are new to identity providers, our explainer on [customer identity and access management (CIAM)](/post/what-is-customer-identity-and-access-management-ciam) covers the basics.
+Encrypting with your own keys helps less here than for files: a login server must read an email address to send a code. If you are new to identity providers, our explainer on [customer identity and access management (CIAM)](/post/what-is-customer-identity-and-access-management-ciam/) covers the basics.
 
 ## Three ways to run login
 
@@ -94,7 +94,7 @@ The easiest start, and many offer a UK or EU region for residency. But the vendo
 
 ### 2. Self-hosted open source
 
-You run the login system yourself, on your own hardware or with a UK or European hosting provider. No outside vendor holds your user data, and you pick the email and SMS providers. Our comparison of [open source identity providers](/post/best-open-source-identity-providers) covers the main options. The trade-off is work: upgrades, security patches, backups and on-call are yours. Check the hosting company too. A European vendor running on a US cloud moves the question one layer down rather than answering it.
+You run the login system yourself, on your own hardware or with a UK or European hosting provider. No outside vendor holds your user data, and you pick the email and SMS providers. Our comparison of [open source identity providers](/post/best-open-source-identity-providers/) covers the main options. The trade-off is work: upgrades, security patches, backups and on-call are yours. Check the hosting company too. A European vendor running on a US cloud moves the question one layer down rather than answering it.
 
 ### 3. A private cloud run for you
 
@@ -122,7 +122,7 @@ Not sure which of these you can answer about your own setup? <a href="/sovereign
 - **Private cloud.** We run a dedicated deployment for you in a UK or EU region of your choice.
 - **Built by a UK company.** That is not a CLOUD Act answer on its own. The UK–US Data Access Agreement limits requests that target people in the UK, which does nothing for your users elsewhere in Europe. Self-hosting or a private cloud in your region is what keeps the data under your control.
 
-See the options side by side on our [data sovereignty page](/solutions/data-sovereignty).
+See the options side by side on our [data sovereignty page](/solutions/data-sovereignty/).
 
 ## Frequently Asked Questions
 

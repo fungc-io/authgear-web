@@ -70,8 +70,8 @@ This is how most teams start. You deploy Keycloak's container or the Kubernetes 
 
 **What stays with you:**
 
-- **Upgrades.** Keycloak plans [four minor releases a year](https://www.keycloak.org/2024/10/release-updates), plus patch releases. Each one means reading the [upgrade notes](https://www.keycloak.org/docs/latest/upgrading/index.html), testing and rolling out. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide) has a checklist.
-- **Themes and extensions.** Custom login pages are FreeMarker themes, and custom logic is Java Service Provider Interfaces (SPIs). The upgrade notes regularly ask you to re-test custom themes and extensions; the 26.8 notes, for example, ask you to check that identity provider buttons still display correctly in custom login themes. Our [Keycloak custom login page](/post/keycloak-custom-login-page) guide shows how to keep a theme thin.
+- **Upgrades.** Keycloak plans [four minor releases a year](https://www.keycloak.org/2024/10/release-updates), plus patch releases. Each one means reading the [upgrade notes](https://www.keycloak.org/docs/latest/upgrading/index.html), testing and rolling out. Our [Keycloak upgrade guide](/post/keycloak-upgrade-guide/) has a checklist.
+- **Themes and extensions.** Custom login pages are FreeMarker themes, and custom logic is Java Service Provider Interfaces (SPIs). The upgrade notes regularly ask you to re-test custom themes and extensions; the 26.8 notes, for example, ask you to check that identity provider buttons still display correctly in custom login themes. Our [Keycloak custom login page](/post/keycloak-custom-login-page/) guide shows how to keep a theme thin.
 - **Sizing and on-call.** Keycloak's own [sizing guide](https://www.keycloak.org/high-availability/multi-cluster/concepts-memory-and-cpu-sizing) starts at 1,250 MB of RAM per pod and recommends 150% CPU headroom for spikes. If login goes down at 3am, it's your pager.
 
 **Best for:** teams with a platform or DevOps group that already runs Java services and wants complete control.
@@ -142,7 +142,7 @@ According to [Red Hat's knowledge base](https://access.redhat.com/articles/70442
 
 The last option is to stop looking for a Keycloak host and look for a product whose own team will run it for you. A private cloud is a dedicated deployment, not shared with other customers, that the vendor operates in a region you agree.
 
-This is how [Authgear](/compare/keycloak-alternative) works. It is open source under Apache-2.0, like Keycloak, and you can self-host it with every feature using our Helm chart. If you'd rather not run it, we run a private cloud for you in the region you choose, including the UK and the EU. Login pages are customised with CSS and HTML rather than theme JARs, and Keycloak users can be imported with their passwords.
+This is how [Authgear](/compare/keycloak-alternative/) works. It is open source under Apache-2.0, like Keycloak, and you can self-host it with every feature using our Helm chart. If you'd rather not run it, we run a private cloud for you in the region you choose, including the UK and the EU. Login pages are customised with CSS and HTML rather than theme JARs, and Keycloak users can be imported with their passwords.
 
 **What you get:**
 
@@ -173,7 +173,7 @@ Community support is free and good, but nobody is obliged to answer. Hosts sell 
 
 ### Region choice
 
-For teams in the UK, Ireland, the Netherlands and the Nordics, this often decides the shortlist. Self-hosting lets you use any data centre. All three hosts above offer EU hosting. None listed a UK region by name on the pages we checked, though Phase Two offers custom regions, so ask. For more on why location and operator both matter, see our page on [data sovereignty](/solutions/data-sovereignty).
+For teams in the UK, Ireland, the Netherlands and the Nordics, this often decides the shortlist. Self-hosting lets you use any data centre. All three hosts above offer EU hosting. None listed a UK region by name on the pages we checked, though Phase Two offers custom regions, so ask. For more on why location and operator both matter, see our page on [data sovereignty](/solutions/data-sovereignty/).
 
 ### Exit and portability
 
@@ -181,7 +181,7 @@ Keycloak's [export command](https://www.keycloak.org/server/importExport) writes
 
 ### Cost model
 
-Self-hosting costs infrastructure and people. Hosts charge a monthly plan, scaled by cluster size and support. Red Hat charges a subscription, and you still pay for infrastructure and people. A private cloud is a contract with the vendor. We break this down, with a cost model you can fill in, in [Keycloak pricing: what it really costs to run Keycloak](/post/keycloak-pricing).
+Self-hosting costs infrastructure and people. Hosts charge a monthly plan, scaled by cluster size and support. Red Hat charges a subscription, and you still pay for infrastructure and people. A private cloud is a contract with the vendor. We break this down, with a cost model you can fill in, in [Keycloak pricing: what it really costs to run Keycloak](/post/keycloak-pricing/).
 
 ## Which should you choose?
 
@@ -194,11 +194,11 @@ Keycloak is excellent software, and for workforce single sign-on (SSO) with comp
 
 ## Further reading
 
-- [Keycloak pricing: what it really costs to run Keycloak](/post/keycloak-pricing)
-- [Authentik vs Keycloak: self-hosted SSO compared](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik)
-- Comparisons: [Keycloak vs Auth0](/post/keycloak-vs-auth0), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel)
-- [Best open source identity providers in 2026](/post/best-open-source-identity-providers)
-- [Authgear as a Keycloak alternative](/compare/keycloak-alternative)
+- [Keycloak pricing: what it really costs to run Keycloak](/post/keycloak-pricing/)
+- [Authentik vs Keycloak: self-hosted SSO compared](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik/)
+- Comparisons: [Keycloak vs Auth0](/post/keycloak-vs-auth0/), [Keycloak vs Okta](/post/keycloak-vs-okta/) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel/)
+- [Best open source identity providers in 2026](/post/best-open-source-identity-providers/)
+- [Authgear as a Keycloak alternative](/compare/keycloak-alternative/)
 
 ## Frequently Asked Questions
 

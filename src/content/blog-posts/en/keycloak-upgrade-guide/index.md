@@ -132,7 +132,7 @@ This is where most upgrades actually break.
 - **26.7**: FreeMarker 2.3.32 defaults, and new button layouts on login pages.
 - **26.8**: redesigned identity provider buttons, which can upset themes that override `social-providers.ftl`.
 
-Our guide to the [Keycloak custom login page](/post/keycloak-custom-login-page) shows how to build themes that survive these changes: extend `keycloak.v2`, prefer CSS and messages, and override as few templates as possible.
+Our guide to the [Keycloak custom login page](/post/keycloak-custom-login-page/) shows how to build themes that survive these changes: extend `keycloak.v2`, prefer CSS and messages, and override as few templates as possible.
 
 **Custom providers.** Anything you built on Keycloak's Service Provider Interfaces (SPIs) is Java compiled against one version of Keycloak. Rebuild it against the new version and run its tests. The 26.8.0 notes, for example, say to re-test extensions that use Quarkus-internal APIs after the Quarkus upgrade, and 26.7.0 changed the order in which custom token post-processors run. Read the notes for every version you cross, not just the last one.
 
@@ -191,13 +191,13 @@ The teams that find Keycloak upgrades easy upgrade often:
 - **Keep customisation thin.** Fewer overridden templates and SPIs mean less to re-test.
 - **Script the upgrade.** Build the image, run the compatibility check, deploy to staging, run the login tests, deploy to production.
 
-If that work is more than you want to own (we put numbers on it in [Keycloak pricing](/post/keycloak-pricing)), the options are someone running Keycloak for you, or a different platform. We compare them in [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud).
+If that work is more than you want to own (we put numbers on it in [Keycloak pricing](/post/keycloak-pricing/)), the options are someone running Keycloak for you, or a different platform. We compare them in [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud/).
 
 ## Or migrate off Keycloak
 
 Sometimes the honest answer to "how do we keep upgrading this?" is to move. If you're weighing a Keycloak migration, Authgear is an open-source identity platform under the same Apache-2.0 licence as Keycloak. You can self-host it with every feature, or have us run a private cloud for you in a region you choose. Login pages are styled in a portal editor with full CSS and HTML, so there are no theme templates to re-test.
 
-The part most teams worry about is passwords. Authgear can import your Keycloak users with their passwords, so nobody has to reset. [Migrating from Keycloak](/post/migrate-from-keycloak/) walks through the steps. Both speak OIDC and SAML, so your apps mostly need new client settings. See the [Keycloak alternative page](/compare/keycloak-alternative), or compare the options in [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik). For other products, see [Keycloak vs Auth0](/post/keycloak-vs-auth0), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel).
+The part most teams worry about is passwords. Authgear can import your Keycloak users with their passwords, so nobody has to reset. [Migrating from Keycloak](/post/migrate-from-keycloak/) walks through the steps. Both speak OIDC and SAML, so your apps mostly need new client settings. See the [Keycloak alternative page](/compare/keycloak-alternative/), or compare the options in [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik/). For other products, see [Keycloak vs Auth0](/post/keycloak-vs-auth0/), [Keycloak vs Okta](/post/keycloak-vs-okta/) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel/).
 
 ## Frequently Asked Questions
 
@@ -223,6 +223,6 @@ It depends on whether the new provider can read Keycloak's password hashes. Auth
 
 ## Further reading
 
-- [Keycloak custom login page: themes, limits and alternatives](/post/keycloak-custom-login-page)
-- [Best open-source identity providers](/post/best-open-source-identity-providers)
+- [Keycloak custom login page: themes, limits and alternatives](/post/keycloak-custom-login-page/)
+- [Best open-source identity providers](/post/best-open-source-identity-providers/)
 - Keycloak docs: [Upgrading guide](https://www.keycloak.org/docs/latest/upgrading/index.html) and [Checking if rolling updates are possible](https://www.keycloak.org/server/update-compatibility)
