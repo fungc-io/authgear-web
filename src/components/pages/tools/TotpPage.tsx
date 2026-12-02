@@ -2,6 +2,7 @@ import { t as tFn } from '@/i18n';
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
 import ToolFaq, { ToolFaqCard, ToolFaqCheckItem } from '@/components/tools/ToolFaq';
@@ -41,6 +42,7 @@ export default function TotpPage({ locale }: Props) {
         iframeStyle={{ borderRadius: '16px', border: '1px solid #DBDBDB', width: '100%', height: '600px', minHeight: '600px' }}
         policy={policy}
       />
+      <RelatedGuides locale={locale} slug="totp-authenticator" />
       <MoreDevTools locale={locale} currentSlug="totp-authenticator" />
       <ToolHowItWorks
         containerClass="tools-step-totp horizon-step"

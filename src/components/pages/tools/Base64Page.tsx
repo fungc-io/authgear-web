@@ -1,6 +1,7 @@
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolFeatureCards from '@/components/tools/ToolFeatureCards';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
@@ -20,6 +21,7 @@ export default function Base64Page({ locale }: Props) {
       <ToolWidget locale={locale} iframeTitle={t('iframeTitle')} policy={t('policy')}>
         <Base64Widget locale={locale} />
       </ToolWidget>
+      <RelatedGuides locale={locale} slug="base64-decode-encode" />
       <MoreDevTools locale={locale} currentSlug="base64-decode-encode" />
       <ToolFeatureCards
         cards={[

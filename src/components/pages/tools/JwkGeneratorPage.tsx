@@ -3,6 +3,7 @@ import { localizedPath } from "@/lib/i18n";
 import ToolHero from '@/components/tools/ToolHero';
 import ToolWidget from '@/components/tools/ToolWidget';
 import MoreDevTools from '@/components/tools/MoreDevTools';
+import RelatedGuides from '@/components/tools/RelatedGuides';
 import ToolFeatureCards from '@/components/tools/ToolFeatureCards';
 import ToolHowItWorks from '@/components/tools/ToolHowItWorks';
 import ToolReadyTo from '@/components/tools/ToolReadyTo';
@@ -33,6 +34,7 @@ export default function JwkGeneratorPage({ locale }: Props) {
         height="800px"
         policy={policy}
       />
+      <RelatedGuides locale={locale} slug="jwk-generator" />
       <MoreDevTools locale={locale} currentSlug="jwk-generator" />
       <ToolFeatureCards
         gridClass="_3-card-grid"
