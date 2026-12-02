@@ -4,6 +4,7 @@ h1: "Managed Keycloak Hosting: Your Options Compared (2026)"
 excerpt: "The Keycloak project doesn't run a cloud service. Here is what you get from each route instead: running it yourself, a third-party Keycloak host, Red Hat build of Keycloak, or a vendor-run private cloud, compared on upgrades, support, region and exit."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
+updatedAt: 2026-12-01
 metaTitle: "Managed Keycloak Hosting: Skycloak, Cloud-IAM, Phase Two"
 metaDescription: "There is no official Keycloak cloud. Compare Skycloak, Cloud-IAM, Phase Two, Red Hat build of Keycloak and a vendor-run private cloud on cost and upgrades."
 category: industry

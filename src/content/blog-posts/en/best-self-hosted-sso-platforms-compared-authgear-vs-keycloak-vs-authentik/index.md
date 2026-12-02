@@ -8,7 +8,7 @@ readTime: 10
 metaTitle: "Authentik vs Keycloak (2026): Self-Hosted SSO Compared"
 metaDescription: "Authentik vs Keycloak in 2026: licences, passkeys, MFA, customisation, support and hosting in the UK or EU compared, with Authgear as a third option."
 publishedAt: 2026-02-11T08:47:19.221Z
-updatedAt: 2026-10-23T00:00:00.000Z
+updatedAt: 2026-12-01
 draft: false
 faq:
   - q: "Is Authentik better than Keycloak?"

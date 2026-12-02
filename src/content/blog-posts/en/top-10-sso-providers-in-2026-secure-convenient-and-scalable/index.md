@@ -8,7 +8,7 @@ featured: false
 metaTitle: "10 Best SSO Providers in 2026: SSO Identity Providers Compared"
 metaDescription: "Compare the 10 best SSO identity providers (IdPs) in 2026, from Okta and Entra ID to Auth0 and Authgear: features, pricing, setup effort and best use case."
 publishedAt: 2025-03-05T01:43:26.425Z
-updatedAt: 2026-11-25T00:00:00.000Z
+updatedAt: 2026-12-01
 draft: false
 faq:
   - q: "What is an SSO provider?"

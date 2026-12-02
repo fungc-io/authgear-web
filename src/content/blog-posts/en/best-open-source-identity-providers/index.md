@@ -4,6 +4,7 @@ h1: "Best Open Source SSO and Identity Providers in 2026"
 excerpt: "A fair comparison of eight open source identity providers for single sign-on and customer login in 2026: Keycloak, Authgear, Authentik, Zitadel, Ory, Authelia, SuperTokens and Logto. Licences, protocols, passkeys, hosting and who each one suits."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
+updatedAt: 2026-12-01
 metaTitle: "Open Source SSO: 8 Identity Providers Compared (2026)"
 metaDescription: "Compare 8 open source identity providers for SSO and CIAM: Keycloak, Authgear, Authentik, Zitadel, Ory and more. Licences, passkeys, SAML and self-hosting."
 category: industry

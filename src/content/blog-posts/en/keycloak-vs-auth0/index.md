@@ -8,6 +8,7 @@ readTime: 10
 metaTitle: "Keycloak vs Auth0: Free and Self-Hosted or Hosted per MAU?"
 metaDescription: "Keycloak is free and you host it. Auth0 is hosted and priced by monthly active users. Compare cost, passkeys, SAML, support and UK or EU hosting."
 publishedAt: 2026-10-23
+updatedAt: 2026-12-01
 draft: false
 faq:
   - q: "Is Keycloak better than Auth0?"
