@@ -1,9 +1,9 @@
 import { localizedPath } from '@/lib/i18n';
 import {
   GUIDES,
-  RELATED_GUIDES,
   RELATED_GUIDES_HEADING,
   RELATED_GUIDES_LOCALES,
+  relatedGuidesFor,
 } from '@/lib/tools/related-guides';
 import './relatedGuides.css';
 
@@ -15,9 +15,10 @@ type Props = { locale: string; slug: string };
  * in the HTML. English and zh-Hant only; see src/lib/tools/related-guides.ts.
  */
 export default function RelatedGuides({ locale, slug }: Props) {
-  const ids = RELATED_GUIDES[slug];
   const lang = RELATED_GUIDES_LOCALES.find((l) => l === locale);
-  if (!ids?.length || !lang) return null;
+  if (!lang) return null;
+  const ids = relatedGuidesFor(slug).filter((id) => lang === 'en' || !GUIDES[id].enOnly);
+  if (!ids.length) return null;
 
   // Inline styles: the Webflow stylesheet is unlayered, so it beats Tailwind's
   // layered utilities on h2 and a (size, colour, margins). The link styles

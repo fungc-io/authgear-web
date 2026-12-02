@@ -22,6 +22,12 @@ test.describe('tool pages: related guides', () => {
     const links = page.locator(`${block} a`);
     await expect(links).toHaveCount(3);
     await expect(links.first()).toHaveAttribute('href', '/post/top-open-source-auth0-alternatives/');
+    const isAbove = await page.evaluate(() => {
+      const guides = document.querySelector('[data-testid="tool-related-guides"]');
+      const more = document.querySelector('.more-dev-tool');
+      return !!(guides && more && guides.compareDocumentPosition(more) & Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+    expect(isAbove, 'the guides block precedes More Developer Tools in the DOM').toBe(true);
   });
 
   test('zh-Hant tool pages link to the /zh-hant/ posts', async ({ page }) => {
@@ -30,6 +36,17 @@ test.describe('tool pages: related guides', () => {
       'href',
       '/zh-hant/post/top-open-source-auth0-alternatives/',
     );
+  });
+
+  test('zh-Hant pages skip guides that only exist in English', async ({ page }) => {
+    // keycloakAlternatives points at /compare/keycloak-alternative, which has
+    // no zh-Hant route, so the zh-Hant OIDC page shows two guides, not three.
+    await page.goto('/zh-hant/tools/oidc-discovery-endpoint/');
+    const hrefs = await page.locator(`${block} a`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(hrefs).toEqual([
+      '/zh-hant/post/top-10-sso-providers-in-2026-secure-convenient-and-scalable/',
+      '/zh-hant/post/best-open-source-identity-providers/',
+    ]);
   });
 
   test('other locales and unrelated tools show no block', async ({ page }) => {

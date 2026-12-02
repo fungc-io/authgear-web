@@ -9,9 +9,7 @@
 // zh-Hant tool pages (zh-Hant serves these posts at /zh-hant/post/...). Labels
 // live here rather than in messages/<locale>/common.ts for that reason.
 
-import { TOOL_SLUG_PREFIX } from './toolSlugPrefix';
-
-type ToolSlug = keyof typeof TOOL_SLUG_PREFIX;
+import type { ToolSlug } from './toolSlugPrefix';
 
 export type GuideId =
   | 'ssoProviders'
@@ -28,7 +26,7 @@ export const RELATED_GUIDES_LOCALES = ['en', 'zh-Hant'] as const;
 
 export const RELATED_GUIDES_HEADING: Label = { en: 'Related Guides', 'zh-Hant': '相關指南' };
 
-export const GUIDES: Record<GuideId, { path: string; label: Label }> = {
+export const GUIDES: Record<GuideId, { path: string; label: Label; enOnly?: true }> = {
   ssoProviders: {
     path: '/post/top-10-sso-providers-in-2026-secure-convenient-and-scalable',
     label: { en: 'Best SSO providers compared', 'zh-Hant': '最佳 SSO 供應商比較' },
@@ -54,10 +52,18 @@ export const GUIDES: Record<GuideId, { path: string; label: Label }> = {
     label: { en: 'Keycloak MFA setup guide', 'zh-Hant': 'Keycloak MFA 設定指南' },
   },
   keycloakAlternatives: {
+    // The compare page has no zh-Hant route (NO_ZH_HANT_PATHS), so a Chinese
+    // label would land on the English page; enOnly keeps it off zh-Hant.
     path: '/compare/keycloak-alternative',
     label: { en: 'Keycloak alternatives', 'zh-Hant': 'Keycloak 替代方案' },
+    enOnly: true,
   },
 };
+
+/** Guides for a tool slug (runtime input, e.g. a URL segment); [] when none. */
+export function relatedGuidesFor(slug: string): readonly GuideId[] {
+  return Object.hasOwn(RELATED_GUIDES, slug) ? (RELATED_GUIDES[slug as ToolSlug] ?? []) : [];
+}
 
 /** Which guides each tool shows. Tools not listed show none. */
 export const RELATED_GUIDES: Partial<Record<ToolSlug, readonly GuideId[]>> = {

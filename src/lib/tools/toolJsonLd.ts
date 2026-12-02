@@ -1,5 +1,5 @@
 import { t } from '@/i18n';
-import { TOOL_SLUG_PREFIX } from './toolSlugPrefix';
+import { toolSlugPrefix } from './toolSlugPrefix';
 
 /**
  * One FAQ question for a tool page, expressed as message keys relative to
@@ -145,7 +145,7 @@ const TOOL_JSONLD_DEFS: Record<string, ToolJsonLdDef> = {
  * as a structured-data error in audits without adding anything.
  */
 export function buildToolJsonLd(locale: string, slug: string): object | null {
-  const prefix = TOOL_SLUG_PREFIX[slug];
+  const prefix = toolSlugPrefix(slug);
   const def = TOOL_JSONLD_DEFS[slug];
   if (!prefix || !def) return null;
 
