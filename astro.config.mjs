@@ -5,9 +5,15 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { satteri } from '@astrojs/markdown-satteri';
 import internalLinkSlash from './src/lib/markdown/internal-link-slash.mjs';
+import { blogPostLastmods } from './src/lib/sitemap-lastmod.mjs';
+import { fileURLToPath } from 'node:url';
+
+const SITE = 'https://www.authgear.com';
+// <lastmod> for blog posts, from each post's updatedAt/publishedAt front matter.
+const postLastmods = blogPostLastmods(fileURLToPath(new URL('./src/content/blog-posts', import.meta.url)), SITE);
 
 export default defineConfig({
-  site: 'https://www.authgear.com',
+  site: SITE,
   output: 'server',
   // The Netlify Image CDN only resolves on the Netlify runtime, so
   // disable it under `astro dev` (otherwise every <Image> 404s) and
@@ -28,6 +34,12 @@ export default defineConfig({
       // /once/license/, a legal page linked from the Authgear Once product.
       filter: (page) =>
         !page.includes('/en/') && !page.includes('/help-desk/') && !page.includes('/once/license/'),
+      // Only blog posts get a date; see src/lib/sitemap-lastmod.mjs.
+      serialize(item) {
+        const lastmod = postLastmods.get(item.url);
+        if (lastmod) item.lastmod = lastmod;
+        return item;
+      },
     }),
   ],
   vite: { plugins: [tailwindcss()] },
