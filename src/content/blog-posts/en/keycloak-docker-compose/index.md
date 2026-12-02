@@ -286,7 +286,7 @@ The same rule applies as with Keycloak: the Compose example is for local develop
 
 Two things Keycloak users usually ask:
 
-- **Can I bring my users?** Yes. We migrate your Keycloak users with their passwords, so nobody has to reset.
+- **Can I bring my users?** Yes. We migrate your Keycloak users with their passwords, so nobody has to reset. Here's [how the migration works](/post/migrate-from-keycloak/).
 - **Can I keep login data in the UK or EU?** Yes. Self-host it on infrastructure you choose, or use private cloud: we run it for you in the region you choose. Our [data sovereignty page](/solutions/data-sovereignty/) and [Keycloak alternative page](/compare/keycloak-alternative/) cover both.
 
 **Next step:** follow the [self-hosting tutorial](/post/self-hosted-authentication-docker-kubernetes/) and have Authgear running next to your Keycloak container this afternoon.

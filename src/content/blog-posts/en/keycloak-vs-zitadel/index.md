@@ -157,7 +157,7 @@ For a wider field, see our guide to the [best open source identity providers](/p
 Moving between identity providers is mostly about users, passwords and the apps that depend on them.
 
 - **Keycloak to Zitadel:** Zitadel documents a Keycloak migration. You export a realm, convert it with the `zitadel-tools` CLI and post it to Zitadel's import API, one organisation at a time. Check which password hash algorithms your Zitadel instance can verify before you import.
-- **Keycloak to Authgear:** Authgear can import Keycloak users with their passwords, so they don't need to reset them. Our [Keycloak alternative page](/compare/keycloak-alternative) covers the differences.
+- **Keycloak to Authgear:** Authgear can import Keycloak users with their passwords, so they don't need to reset them. [Migrating from Keycloak](/post/migrate-from-keycloak/) covers the steps, and our [Keycloak alternative page](/compare/keycloak-alternative) covers the differences.
 - **Beyond users:** plan for clients and redirect URIs, roles and groups, linked identity providers, and custom login themes. These rarely map one to one.
 - **Run in parallel:** move one app at a time and keep the old provider running until every client has switched.
 

@@ -197,7 +197,7 @@ If that work is more than you want to own (we put numbers on it in [Keycloak pri
 
 Sometimes the honest answer to "how do we keep upgrading this?" is to move. If you're weighing a Keycloak migration, Authgear is an open-source identity platform under the same Apache-2.0 licence as Keycloak. You can self-host it with every feature, or have us run a private cloud for you in a region you choose. Login pages are styled in a portal editor with full CSS and HTML, so there are no theme templates to re-test.
 
-The part most teams worry about is passwords. Authgear can import your Keycloak users with their passwords, so nobody has to reset. Both speak OIDC and SAML, so your apps mostly need new client settings. See the [Keycloak alternative page](/compare/keycloak-alternative), or compare the options in [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik). For other products, see [Keycloak vs Auth0](/post/keycloak-vs-auth0), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel).
+The part most teams worry about is passwords. Authgear can import your Keycloak users with their passwords, so nobody has to reset. [Migrating from Keycloak](/post/migrate-from-keycloak/) walks through the steps. Both speak OIDC and SAML, so your apps mostly need new client settings. See the [Keycloak alternative page](/compare/keycloak-alternative), or compare the options in [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik). For other products, see [Keycloak vs Auth0](/post/keycloak-vs-auth0), [Keycloak vs Okta](/post/keycloak-vs-okta) and [Keycloak vs Zitadel](/post/keycloak-vs-zitadel).
 
 ## Frequently Asked Questions
 

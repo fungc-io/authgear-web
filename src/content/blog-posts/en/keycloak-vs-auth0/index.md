@@ -155,7 +155,7 @@ All three speak OIDC and SAML, so your apps mostly need new client IDs, redirect
 
 ### Keycloak to Authgear
 
-- Keycloak uses Argon2 by default since version 25. We migrate those users with a database-level import, so they keep their passwords.
+- Keycloak uses Argon2 by default since version 25. We migrate those users with a database-level import, so they keep their passwords. Our [Keycloak migration guide](/post/migrate-from-keycloak/) covers the steps.
 - See the [Keycloak alternative](/compare/keycloak-alternative) page for a side-by-side view, or the [Auth0 alternative](/compare/auth0-alternative) page if you're coming from Auth0.
 
 ## Bottom line

@@ -152,7 +152,7 @@ This is how [Authgear](/compare/keycloak-alternative) works. It is open source u
 
 **What stays with you:**
 
-- **A migration.** Your apps need new client settings and you need to move users. Both products speak OIDC and SAML, so it's mostly configuration, but it is still a project.
+- **A migration.** Your apps need new client settings and you need to move users. Both products speak OIDC and SAML, so it's mostly configuration, but it is still a project. Our [Keycloak migration guide](/post/migrate-from-keycloak/) walks through it.
 - **A different product.** Check that it covers what you use Keycloak for. Keycloak still has more history with deep LDAP, Active Directory and Kerberos federation across many enterprise directories.
 
 **Best for:** teams building customer-facing apps who want someone accountable for the whole thing, in a region they choose.
