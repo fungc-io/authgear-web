@@ -65,7 +65,7 @@ Keycloak is the most established open source identity and access management serv
 - **Stack:** Java on Quarkus. Version 26.8 shipped on 1 October 2026.
 - **Multi-tenancy:** Each realm is a separate set of users, clients and settings. Organisations, fully supported since 26.0, model business customers inside one realm. In 26.8, one identity provider can be linked to several organisations.
 - **Protocols:** OIDC, OAuth 2.0 and SAML 2.0, plus identity brokering to other providers. The SCIM API moved from preview to supported in 26.8.
-- **Login UI:** FreeMarker templates, packaged as themes. Keycloak's upgrade guide tells you to re-test custom themes after each upgrade. Our [Keycloak custom login page](/post/keycloak-custom-login-page) guide and [Keycloak upgrade guide](/post/keycloak-upgrade-guide) cover both.
+- **Login UI:** FreeMarker templates, packaged as themes. Keycloak's upgrade guide tells you to re-test custom themes after each upgrade. Our [Keycloak custom login page](/post/keycloak-custom-login-page/) guide and [Keycloak upgrade guide](/post/keycloak-upgrade-guide/) cover both.
 - **Databases:** PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, Oracle and Amazon Aurora PostgreSQL, among others.
 
 ### Where Keycloak wins
@@ -76,7 +76,7 @@ Keycloak is the most established open source identity and access management serv
 
 ### Watch-outs
 
-- No managed service from the project. Hosted Keycloak comes from third parties; see [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud).
+- No managed service from the project. Hosted Keycloak comes from third parties; see [managed Keycloak vs a private cloud](/post/managed-keycloak-vs-private-cloud/).
 - SMS OTP and magic links need community extensions.
 - Custom logic means writing Java Service Provider Interfaces (SPIs) and redeploying.
 
@@ -150,18 +150,18 @@ Zitadel vs Keycloak comes down to the job you need done:
 - **Strict open source policy against copyleft:** Keycloak or Authgear.
 - **Data must stay in the UK or EU:** all three can be self-hosted there. Zitadel Cloud offers EU and Swiss regions, and Authgear offers a private cloud in the UK or EU. Remember that hosting location and the provider's legal jurisdiction are separate questions.
 
-For a wider field, see our guide to the [best open source identity providers](/post/best-open-source-identity-providers), or the [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik) comparison if you are focused on self-hosted SSO.
+For a wider field, see our guide to the [best open source identity providers](/post/best-open-source-identity-providers/), or the [Authentik vs Keycloak](/post/best-self-hosted-sso-platforms-compared-authgear-vs-keycloak-vs-authentik/) comparison if you are focused on self-hosted SSO.
 
 ## Migration notes
 
 Moving between identity providers is mostly about users, passwords and the apps that depend on them.
 
 - **Keycloak to Zitadel:** Zitadel documents a Keycloak migration. You export a realm, convert it with the `zitadel-tools` CLI and post it to Zitadel's import API, one organisation at a time. Check which password hash algorithms your Zitadel instance can verify before you import.
-- **Keycloak to Authgear:** Authgear can import Keycloak users with their passwords, so they don't need to reset them. Our [Keycloak alternative page](/compare/keycloak-alternative) covers the differences.
+- **Keycloak to Authgear:** Authgear can import Keycloak users with their passwords, so they don't need to reset them. [Migrating from Keycloak](/post/migrate-from-keycloak/) covers the steps, and our [Keycloak alternative page](/compare/keycloak-alternative/) covers the differences.
 - **Beyond users:** plan for clients and redirect URIs, roles and groups, linked identity providers, and custom login themes. These rarely map one to one.
 - **Run in parallel:** move one app at a time and keep the old provider running until every client has switched.
 
-If you are also weighing a commercial option, see [Keycloak vs Auth0](/post/keycloak-vs-auth0) or [Keycloak vs Okta](/post/keycloak-vs-okta). For what running Keycloak costs, see [Keycloak pricing](/post/keycloak-pricing).
+If you are also weighing a commercial option, see [Keycloak vs Auth0](/post/keycloak-vs-auth0/) or [Keycloak vs Okta](/post/keycloak-vs-okta/). For what running Keycloak costs, see [Keycloak pricing](/post/keycloak-pricing/).
 
 ## Frequently Asked Questions
 
