@@ -13,7 +13,7 @@ Source of truth for how the Authgear marketing website is built today.
 
 **Content**
 - Astro Content Collections under `src/content/` — markdown (`content` type) for long-form, JSON (`data` type) for taxonomies
-- zod schemas in `src/content/config.ts` validate every entry at build time
+- zod schemas in `src/content.config.ts` validate every entry at build time
 - `astro:assets` optimises images referenced from frontmatter and markdown
 
 **Infrastructure**
@@ -100,7 +100,7 @@ Every page is static. Nothing runs at request time — redirects and cache heade
 
 ## Content collections
 
-All CMS data lives in the repo as local files. Each collection has a zod schema in `src/content/config.ts`.
+All CMS data lives in the repo as local files. Each collection has a zod schema in `src/content.config.ts`.
 
 ### `blog-posts` (content, markdown)
 

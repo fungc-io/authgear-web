@@ -20,7 +20,7 @@ authgear-web/
 ### Page Model
 
 1. **Static marketing pages** — Astro components under `src/pages/` and `src/components/pages/`.
-2. **Content-collection pages** — blog posts, customer stories, login gallery, what's new items, and integrations live under `src/content/{collection}/` as markdown + JSON, validated with zod schemas in `src/content/config.ts`.
+2. **Content-collection pages** — blog posts, customer stories, login gallery, what's new items, and integrations live under `src/content/{collection}/` as markdown + JSON, validated with zod schemas in `src/content.config.ts`.
 3. **Runtime code** — every page is prerendered; there is no request-time middleware. Legacy `/zh*` paths redirect via forced (`301!`) rules in `public/_redirects`. The sitemap is generated at build time by `@astrojs/sitemap` (`/sitemap-index.xml` + `/sitemap-0.xml`; `/sitemap.xml` is 301-aliased via `public/_redirects`). Contact form submissions go to Netlify Forms.
 
 ### Routing / i18n
@@ -56,7 +56,7 @@ None required for the contact form — submissions are handled by Netlify Forms 
 - **Set `updatedAt` whenever you change what a post says.** Any edit to a post's title, `metaTitle`, `metaDescription`, `h1`, body or FAQs sets `updatedAt` in its front matter to today's date (`YYYY-MM-DD`), in the same commit. That date is the page's JSON-LD `dateModified` and its `<lastmod>` in the sitemap (`src/lib/sitemap-lastmod.mjs`), which Google uses to decide what to recrawl.
   - Each locale's file has its own `updatedAt`: edit the date of the file you changed, not its translations.
   - Don't bump it for mechanical, site-wide edits (fixing link URLs or redirects, formatting, image renames, reordering front matter). Google stops trusting `<lastmod>` on sites whose dates move without real changes.
-- **Customer stories**, **login gallery**, **what's new**, **integrations**: same pattern under `src/content/{collection}/`. Schemas in `src/content/config.ts`.
+- **Customer stories**, **login gallery**, **what's new**, **integrations**: same pattern under `src/content/{collection}/`. Schemas in `src/content.config.ts`.
 - **Images**: follow [`docs/images.md`](docs/images.md) for every image you add. Files in `public/images/` are sent to visitors byte for byte (no CDN resizing) and cached for a year, so:
   - WebP for photos, screenshots and soft-shadow art. Real-vector SVG for logos and icons. Never an SVG that wraps a base64 bitmap. PNG/JPG only for OG/social images and favicons.
   - Size the file to the largest CSS width it renders at × 2, checking tablet widths, where split rows go full width. Add `-p-800`/`-p-1080` variants with `srcset` + an accurate `sizes` for anything wider than ~800 px.

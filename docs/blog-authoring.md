@@ -20,7 +20,7 @@ src/content/blog-posts/en/my-post-slug/
 
 ## 2. Write the frontmatter
 
-Every field listed below is validated by zod on build. See `src/content/config.ts` for the authoritative schema.
+Every field listed below is validated by zod on build. See `src/content.config.ts` for the authoritative schema.
 
 ```yaml
 ---
