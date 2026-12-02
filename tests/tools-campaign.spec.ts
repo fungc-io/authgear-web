@@ -81,15 +81,27 @@ test.describe('tool campaign in a campaign time zone', () => {
     });
   }
 
-  test('promo clicks send tool-promo-click with slot, group, tool and locale', async ({ page }) => {
+  test('promo links carry tool-promo-click tagged-event classes with slot, group, tool and locale', async ({ page }) => {
+    // Clicks are tracked by script.tagged-events.js reading these classes (it
+    // holds navigation until the event is sent), not by an onClick call, so
+    // the classes are the contract to test.
     await open(page, '/tools/base64-decode-encode/', IN_CAMPAIGN);
-    await page.getByTestId('tool-campaign-rail').click();
-    await page.getByTestId('tool-campaign-card').click();
-    const clicks = (await events(page)).filter((e) => e.name === 'tool-promo-click').map((e) => e.props);
-    expect(clicks).toEqual([
-      { slot: 'rail', group: 'D', tool: 'base64-decode-encode', locale: 'en' },
-      { slot: 'card', group: 'D', tool: 'base64-decode-encode', locale: 'en' },
-    ]);
+    for (const [testId, slot] of [
+      ['tool-campaign-rail', 'rail'],
+      ['tool-campaign-card', 'card'],
+      ['tool-campaign-strip', 'strip'],
+    ] as const) {
+      const cls = (await page.getByTestId(testId).getAttribute('class')) ?? '';
+      for (const c of [
+        'plausible-event-name--tool-promo-click',
+        `plausible-event-slot--${slot}`,
+        'plausible-event-group--D',
+        'plausible-event-tool--base64-decode-encode',
+        'plausible-event-locale--en',
+      ]) {
+        expect(cls, `${testId} should carry ${c}`).toContain(c);
+      }
+    }
   });
 
   test('popup shows the campaign version and sends tool-promo-view', async ({ page }) => {

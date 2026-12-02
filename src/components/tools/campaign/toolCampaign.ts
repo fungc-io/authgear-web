@@ -270,7 +270,23 @@ export function resolveCampaign(opts: {
   return { group, tool, locale, copy, groupCopy: copy.groups[group] };
 }
 
-/** Plausible props for `tool-promo-view` and `tool-promo-click`. */
+/** Plausible props for `tool-promo-view` (fired from an effect, not a link). */
 export function promoProps(c: Campaign, slot?: Slot): Record<string, string> {
   return { ...(slot ? { slot } : {}), group: c.group, tool: c.tool, locale: c.locale };
+}
+
+/**
+ * Tagged-events classes for `tool-promo-click` on a same-tab promo link.
+ * `script.tagged-events.js` holds the navigation until the event is sent;
+ * an onClick → window.plausible() call loses the event whenever the browser
+ * aborts it mid-navigation.
+ */
+export function promoClasses(c: Campaign, slot: Slot): string {
+  return [
+    'plausible-event-name--tool-promo-click',
+    `plausible-event-slot--${slot}`,
+    `plausible-event-group--${c.group}`,
+    `plausible-event-tool--${c.tool}`,
+    `plausible-event-locale--${c.locale}`,
+  ].join(' ');
 }

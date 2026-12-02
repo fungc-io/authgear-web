@@ -1,9 +1,8 @@
 import { t as tFn } from '@/i18n';
 import { TOOLS } from '@/lib/tools/tools-registry';
 import { localizedPath } from '@/lib/i18n';
-import { trackEvent } from '@/lib/plausible';
 import { GroupIcon } from './campaign/ToolCampaignBanner';
-import { promoProps } from './campaign/toolCampaign';
+import { promoClasses } from './campaign/toolCampaign';
 import { useToolCampaign } from './campaign/useToolCampaign';
 
 type Props = { locale: string; currentSlug?: string };
@@ -21,8 +20,7 @@ export default function MoreDevTools({ locale, currentSlug }: Props) {
             {campaign && (
               <a
                 href={campaign.copy.card.href}
-                className="more-tools w-inline-block tc-card-promo"
-                onClick={() => trackEvent('tool-promo-click', promoProps(campaign, 'card'))}
+                className={`more-tools w-inline-block tc-card-promo ${promoClasses(campaign, 'card')}`}
                 data-testid="tool-campaign-card"
               >
                 <div className="svg-card-image-container" style={{ color: '#0043e0' }}>
