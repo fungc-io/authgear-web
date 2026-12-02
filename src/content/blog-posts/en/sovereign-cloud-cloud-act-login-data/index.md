@@ -25,7 +25,7 @@ faq:
 
 *This article explains the rules in plain English. It is not legal advice. Talk to your data protection officer or a lawyer about your own situation.*
 
-"Sovereign cloud" is now on most big cloud providers' homepages, and the CLOUD Act comes up more and more often in procurement questionnaires in the UK, Ireland, the Netherlands and the Nordics. Most articles about both focus on file storage and email. This one is about the system that knows every one of your users: your login.
+"Sovereign cloud" is now on most big cloud providers' homepages, and the CLOUD Act comes up more and more often in procurement questionnaires in the UK, Ireland, the Netherlands and the Nordics. Most articles about both focus on file storage and email. This one is about the system that knows every one of your users: your login. For Dutch readers, we've also written [Digitale soevereiniteit en inloggen](/nl/post/digitale-soevereiniteit-inloggen/) (in Dutch).
 
 If you want the UK legal detail (UK GDPR, the Data (Use and Access) Act 2025 and the UK–US data bridge), read our [guide to UK data sovereignty for login and identity](/post/uk-data-sovereignty-login-identity). This post takes a wider view for UK and EU readers.
 
