@@ -43,12 +43,15 @@
   overflow-wrap: break-word;
 }
 
-/* Below 480px the Webflow export tries to stack the footer link columns with
-   grid-template-columns, but the wrapper is display:flex so that declaration is
-   inert. The columns stay flex: 1 1 0 and pack three-across at ~106px, which
-   squeezes labels and orphans the fourth column full-width on its own row.
-   Force one column per row instead. */
-@media screen and (max-width: 479px) {
+/* Below 768px the Webflow export leaves the footer link wrappers flex: 1 1 0
+   inside a wrapping flex row, so how many pack per row depends on min-content:
+   below ~550px each wrapper gets its own row (two readable ~200px lists), but
+   from there to 767px two wrappers share a row and each list squeezes to
+   ~105px, wrapping labels over three lines. (Below 480px the export tries to
+   stack them with grid-template-columns, inert on a display:flex wrapper.)
+   Force one wrapper per row across the whole range instead; below 480px the
+   Webflow 479px query additionally stacks the two lists inside each wrapper. */
+@media screen and (max-width: 767px) {
   .footer-menu-navigation-wrapper.workshop > .footer-menu-links-wrapper {
     flex: 1 1 100%;
     max-width: 100%;
