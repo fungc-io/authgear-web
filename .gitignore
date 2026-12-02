@@ -23,6 +23,7 @@ npm-debug.log*
 # test output
 test-results/
 playwright-report/
+.playwright-mcp/
 
 # editor
 .vscode/
