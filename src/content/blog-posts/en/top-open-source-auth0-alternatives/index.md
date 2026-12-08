@@ -8,7 +8,7 @@ featured: false
 metaTitle: "Auth0 Alternatives (2026): 5 Open-Source Options Compared"
 metaDescription: "The best Auth0 alternatives you can self-host: Authgear, Keycloak, Authentik, Ory and Zitadel compared on licence, passkeys, MFA and UK or EU hosting."
 publishedAt: 2026-01-05T15:47:36.194Z
-updatedAt: 2026-12-01
+updatedAt: 2026-12-08
 draft: false
 faq:
   - q: "Are open-source Auth0 alternatives secure?"
@@ -26,11 +26,11 @@ faq:
   - q: "Can I control where Authgear stores identity data?"
     a: "Yes. Self-host it in the region you choose, or we run a private deployment for you there. The portal keeps an audit log of user and admin activity."
   - q: "Does Authgear support B2B SaaS multi-tenant authentication?"
-    a: "Yes. Authgear supports OAuth 2.0, OpenID Connect, and SAML - covering the authentication protocols required for enterprise customer SSO. It is built for SaaS platforms requiring secure, fast login at scale, with both self-hosted and managed deployment options."
+    a: "Yes. You can set up organisations inside one Authgear project, so each business customer gets its own SSO connection and its own roles. Those connections use OIDC or SAML, and Authgear runs self-hosted or as a managed service."
   - q: "Can Authgear replace Auth0 for passwordless and MFA deployments?"
     a: "Yes. Authgear supports passkeys (FIDO2/WebAuthn), biometric login, SMS OTP, WhatsApp OTP, and email-based login as primary authentication methods. TOTP authenticator apps are available as a second factor, with account lockout, bot detection, and rate limiting enforced by default."
   - q: "Can Authgear handle both workforce and customer identities together?"
-    a: "Yes. Authgear enables clear separation between corporate and external identities from a single deployment - managing both internal and external user populations without running two separate identity vendors. This separation reduces risk, limits the impact of compromised accounts, and simplifies governance."
+    a: "Yes. One Authgear deployment can run separate projects, for example one for staff and one for customers. Each project has its own users, login methods and settings, so the two groups stay apart without a second identity vendor."
   - q: "Can I self-host Auth0?"
     a: "No. Auth0 is a hosted service. Its Private Cloud option is a dedicated instance that Okta operates and manages, not software you install. To self-host, choose an open-source alternative such as Authgear, Keycloak, Authentik, Ory or Zitadel."
   - q: "What is the best open-source Auth0 alternative?"
@@ -390,7 +390,7 @@ Yes. Self-host it in the region you choose, or we run a private deployment for y
 
 ### Does Authgear support B2B SaaS multi-tenant authentication?
 
-Yes. Authgear supports OAuth 2.0, OpenID Connect, and SAML - covering the authentication protocols required for enterprise customer SSO. It is built for SaaS platforms requiring secure, fast login at scale, with both self-hosted and managed deployment options.
+Yes. You can set up organisations inside one Authgear project, so each business customer gets its own SSO connection and its own roles. Those connections use OIDC or SAML, and Authgear runs self-hosted or as a managed service.
 
 ### Can Authgear replace Auth0 for passwordless and MFA deployments?
 
@@ -398,7 +398,7 @@ Yes. Authgear supports passkeys (FIDO2/WebAuthn), biometric login, SMS OTP, What
 
 ### Can Authgear handle both workforce and customer identities together?
 
-Yes. Authgear enables clear separation between corporate and external identities from a single deployment - managing both internal and external user populations without running two separate identity vendors. This separation reduces risk, limits the impact of compromised accounts, and simplifies governance.
+Yes. One Authgear deployment can run separate projects, for example one for staff and one for customers. Each project has its own users, login methods and settings, so the two groups stay apart without a second identity vendor.
 
 ### Can I self-host Auth0?
 
