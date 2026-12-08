@@ -25,8 +25,6 @@ faq:
     a: "Yes. Authgear supports SMS and WhatsApp OTP enrollment, allowing users to authenticate with only a phone number. No corporate email, no password, no managed device required. This makes it suitable for frontline users - including store staff, drivers, and seasonal workers - who use personal phones."
   - q: "Can I control where Authgear stores identity data?"
     a: "Yes. Self-host it in the region you choose, or we run a private deployment for you there. The portal keeps an audit log of user and admin activity."
-  - q: "Does Authgear support B2B SaaS multi-tenant authentication?"
-    a: "Yes. You can set up organisations inside one Authgear project, so each business customer gets its own SSO connection and its own roles. Those connections use OIDC or SAML, and Authgear runs self-hosted or as a managed service."
   - q: "Can Authgear replace Auth0 for passwordless and MFA deployments?"
     a: "Yes. Authgear supports passkeys (FIDO2/WebAuthn), biometric login, SMS OTP, WhatsApp OTP, and email-based login as primary authentication methods. TOTP authenticator apps are available as a second factor, with account lockout, bot detection, and rate limiting enforced by default."
   - q: "Can Authgear handle both workforce and customer identities together?"
@@ -387,10 +385,6 @@ Yes. Authgear supports SMS and WhatsApp OTP enrollment, allowing users to authen
 ### Can I control where Authgear stores identity data?
 
 Yes. Self-host it in the region you choose, or we run a private deployment for you there. The portal keeps an audit log of user and admin activity.
-
-### Does Authgear support B2B SaaS multi-tenant authentication?
-
-Yes. You can set up organisations inside one Authgear project, so each business customer gets its own SSO connection and its own roles. Those connections use OIDC or SAML, and Authgear runs self-hosted or as a managed service.
 
 ### Can Authgear replace Auth0 for passwordless and MFA deployments?
 
