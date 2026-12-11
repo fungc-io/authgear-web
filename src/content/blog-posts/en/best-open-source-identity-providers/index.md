@@ -4,7 +4,7 @@ h1: "Best Open Source SSO and Identity Providers in 2026"
 excerpt: "A fair comparison of eight open source identity providers for single sign-on and customer login in 2026: Keycloak, Authgear, Authentik, Zitadel, Ory, Authelia, SuperTokens and Logto. Licences, protocols, passkeys, hosting and who each one suits."
 coverImage: ./cover.webp
 publishedAt: 2026-10-23
-updatedAt: 2026-12-01
+updatedAt: 2026-12-11
 metaTitle: "Open Source SSO: 8 Identity Providers Compared (2026)"
 metaDescription: "Compare 8 open source identity providers for SSO and CIAM: Keycloak, Authgear, Authentik, Zitadel, Ory and more. Licences, passkeys, SAML and self-hosting."
 category: industry
@@ -102,6 +102,8 @@ The most established open source identity and access management server. A CNCF p
 - Custom logic means Java Service Provider Interfaces (SPIs) you build and redeploy.
 
 **Best for:** larger organisations with directories to federate and a platform team that can own a Java service.
+
+Already on Keycloak and weighing a move? See [Keycloak alternatives](/compare/keycloak-alternative/), from hosted Keycloak to other open source identity providers.
 
 ## Authgear
 
