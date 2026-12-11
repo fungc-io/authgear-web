@@ -1616,9 +1616,9 @@
     "dataSovereigntyLink": "See your options"
   },
   "KeycloakAlternative": {
-    "metaTitle": "Best Keycloak Alternative in 2026: Open Source, Less to Run",
-    "metaDescription": "Looking for a Keycloak alternative? Compare hosted Keycloak, Authentik, Zitadel, Auth0 and Authgear: open source with passkeys, self-hosted or run for you.",
-    "heroTitle": "The Open-Source Keycloak Alternative With Less to Run",
+    "metaTitle": "Keycloak Alternatives in 2026: Open Source and Managed",
+    "metaDescription": "Keycloak alternatives, from hosted Keycloak like Skycloak to Authgear: open source under Apache-2.0, login and passkeys built in. Self-host it or we run it.",
+    "heroTitle": "Authgear: the open-source Keycloak alternative",
     "heroDescription": "The same Apache-2.0 licence and the freedom to self-host, with modern login built in and a team you can call. Run it yourself, or let us run it for you.",
     "glanceTitle": "Keycloak alternatives at a glance",
     "shortAnswer": "The main Keycloak alternatives are a hosted Keycloak (Skycloak, Cloud-IAM, Phase Two), another open-source identity provider (Authentik, Zitadel, Authgear) or a hosted service such as Auth0. Authgear is open source under Apache-2.0, like Keycloak, with login pages, passkeys and OTP built in. Self-host it, or have our team run it in your region.",
